@@ -39,23 +39,38 @@ export interface VisibleRect {
 }
 
 /**
- * 平移边界钳制（经典地图约束）：地图大于可见区域时边缘与窗口齐平（不露海面空隙）；
- * 地图小于可见区域时强制居中。拖拽越界释放时回弹到此合法位置，地图不会丢失在窗口外。
+ * 平移边界钳制（松手时调用）：
+ * - 只要地图与可视区域仍有明显重叠（用户还在看地图，包括看北海道等边缘），
+ *   就保持用户当前视图，不做任何回弹；
+ * - 只有当地图被拖到几乎/完全离开可视区域（看不见地图了）时，
+ *   才回到当前缩放比例下的居中视图（k=1 且视口与 VIEW_BOX 对齐时即 {x:0,y:0}）。
  */
+export const PAN_KEEP_OVERLAP_RATIO = 0.1;
+
 export function clampPan<T extends { k: number; x: number; y: number }>(v: T, vis: VisibleRect): T {
-  const axis = (t: number, vbMin: number, vbSize: number, visMin: number, visSize: number) => {
-    const mapSize = vbSize * v.k;
-    const mapMin = vbMin * v.k + t;
-    const clamped =
-      mapSize >= visSize
-        ? Math.min(visMin, Math.max(visMin + visSize - mapSize, mapMin))
-        : visMin + (visSize - mapSize) / 2;
-    return clamped - vbMin * v.k;
-  };
+  // 缩放平移后的地图包围盒（屏幕坐标）
+  const mapMinX = VIEW_BOX.x * v.k + v.x;
+  const mapMinY = VIEW_BOX.y * v.k + v.y;
+  const mapW = VIEW_BOX.w * v.k;
+  const mapH = VIEW_BOX.h * v.k;
+
+  // 与可视区域的交集
+  const ox = Math.max(0, Math.min(mapMinX + mapW, vis.minX + vis.w) - Math.max(mapMinX, vis.minX));
+  const oy = Math.max(0, Math.min(mapMinY + mapH, vis.minY + vis.h) - Math.max(mapMinY, vis.minY));
+
+  // 任一轴上重叠长度低于「该轴地图尺寸与视口尺寸中较小者」的阈值比例 → 视为地图丢失，回中心。
+  // 用 min(mapW, vis.w) 而非 mapW：高缩放时地图远大于视口，按地图尺寸算会过严，
+  // 导致看边缘（如北海道）被误判为丢失而弹回中心。
+  const lost =
+    ox < Math.min(mapW, vis.w) * PAN_KEEP_OVERLAP_RATIO ||
+    oy < Math.min(mapH, vis.h) * PAN_KEEP_OVERLAP_RATIO;
+  if (!lost) return v;
+
+  // 回到当前 k 下的居中视图：地图中心对齐视口中心
   return {
     ...v,
-    x: axis(v.x, VIEW_BOX.x, VIEW_BOX.w, vis.minX, vis.w),
-    y: axis(v.y, VIEW_BOX.y, VIEW_BOX.h, vis.minY, vis.h),
+    x: (vis.minX + vis.w / 2) - (VIEW_BOX.x + VIEW_BOX.w / 2) * v.k,
+    y: (vis.minY + vis.h / 2) - (VIEW_BOX.y + VIEW_BOX.h / 2) * v.k,
   };
 }
 

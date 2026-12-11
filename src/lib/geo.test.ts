@@ -56,18 +56,20 @@ describe('拖拽边界钳制 clampPan', () => {
   it('居中视图不被改变', () => {
     expect(clampPan({ k: 1, x: 0, y: 0 }, vis)).toEqual({ k: 1, x: 0, y: 0 });
   });
-  it('极端偏移被拉回合法范围（边缘与窗口齐平）', () => {
-    const v = clampPan({ k: 2, x: 99999, y: -99999 }, vis);
-    const mapMinX = VIEW_BOX.x * 2 + v.x;
-    const mapMinY = VIEW_BOX.y * 2 + v.y;
-    expect(mapMinX).toBeCloseTo(vis.minX, 0); // 右拖过头 → 左缘齐平窗口左边
-    expect(mapMinY).toBeCloseTo(vis.minY + vis.h - VIEW_BOX.h * 2, 0); // 上拖过头 → 底缘齐平窗口下边
+  it('视口内朝边缘平移（如向上看北海道）保持不变', () => {
+    // k=1 时地图与视口同尺寸，向上平移一截看地图上缘（北海道方向）
+    const v = { k: 1, x: 0, y: VIEW_BOX.h * 0.3 };
+    const c = clampPan(v, vis);
+    expect(c.x).toBeCloseTo(v.x, 6);
+    expect(c.y).toBeCloseTo(v.y, 6);
   });
-  it('地图小于窗口时强制居中', () => {
-    const v = clampPan({ k: 0.8, x: 5000, y: -5000 }, vis);
-    const mapMinX = VIEW_BOX.x * 0.8 + v.x;
-    const mapCenterX = mapMinX + (VIEW_BOX.w * 0.8) / 2;
-    expect(mapCenterX).toBeCloseTo(vis.minX + vis.w / 2, 0);
+  it('放大后朝边缘的合法偏移保持不变（高缩放看边缘不弹回）', () => {
+    // k=4：地图远大于视口，平移到右下角边缘（视口仍被地图铺满）
+    const k = 4;
+    const v = { k, x: -VIEW_BOX.w * (k - 1), y: -VIEW_BOX.h * (k - 1) };
+    const c = clampPan(v, vis);
+    expect(c.x).toBeCloseTo(v.x, 6);
+    expect(c.y).toBeCloseTo(v.y, 6);
   });
   it('缩放后聚焦目标仍合法（不被钳制改位）', () => {
     const [wx, wy] = spotXY(byId('kyoto'));
@@ -76,5 +78,14 @@ describe('拖拽边界钳制 clampPan', () => {
     const c = clampPan(v, vis);
     expect(Math.abs(c.x - v.x)).toBeLessThan(0.001);
     expect(Math.abs(c.y - v.y)).toBeLessThan(0.001);
+  });
+  it('地图被拖到几乎/完全离开可视区域时，回到当前 k 的居中视图', () => {
+    // k=1 且视口与 VIEW_BOX 对齐 → 居中即 {x:0,y:0}
+    expect(clampPan({ k: 1, x: 99999, y: -99999 }, vis)).toEqual({ k: 1, x: 0, y: 0 });
+    // k=2 → 地图中心对齐视口中心
+    const k = 2;
+    const c = clampPan({ k, x: 99999, y: 99999 }, vis);
+    expect(c.x).toBeCloseTo((vis.minX + vis.w / 2) - (VIEW_BOX.x + VIEW_BOX.w / 2) * k, 6);
+    expect(c.y).toBeCloseTo((vis.minY + vis.h / 2) - (VIEW_BOX.y + VIEW_BOX.h / 2) * k, 6);
   });
 });

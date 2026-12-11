@@ -8,7 +8,7 @@
     "latitude": 43.0642,
     "longitude": 141.3469,
     "category": "城市与雪国",
-    "description": "北海道的门户，冬季是雪祭的舞台。夏季的大通公园绿意盎然，札幌电视塔与远处藻岩山构成经典天际线。",
+    "description": "北海道的门户城市。每年二月，大通公园化身雪与冰的祭典舞台，巨型雪雕与冰雕沿公园长廊排开，是札幌最著名的冬日活动。夏季的大通公园绿意盎然，啤酒花园与花坛点缀其间，札幌电视塔与远处藻岩山的夜景构成经典天际线。从新千岁机场乘JR快速列车约40分钟即可抵达市中心，交通十分便利。冬季来访请备好防滑鞋与保暖衣物，雪祭期间住宿紧张，建议尽早预订。",
     "illustration": "sapporo",
     "thumbnail": "",
     "gallery": [],
@@ -22,7 +22,9 @@
     "tags": [
       "雪祭",
       "大通公园",
-      "札幌电视塔"
+      "札幌电视塔",
+      "藻岩山夜景",
+      "新千岁机场"
     ],
     "themes": [
       "scenic"
@@ -32,17 +34,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Hokkaido's gateway city and stage of the winter Snow Festival. In summer Odori Park turns lush green, with the Sapporo TV Tower and distant Mt. Moiwa forming a classic skyline.",
-    "descriptionJa": "北海道の玄関口で、冬は雪まつりの舞台。夏の大通公園は緑にあふれ、さっぽろテレビ塔と遠くの藻岩山が絵になる景観を作ります。",
+    "descriptionEn": "Hokkaido's gateway city. Every February, Odori Park becomes the stage of the Sapporo Snow Festival, with giant snow and ice sculptures lining the park's long promenade. In summer the same park turns lush green, with beer gardens and flowerbeds, while the Sapporo TV Tower and the night view from Mt. Moiwa form the city's classic skyline. From New Chitose Airport, a JR rapid train reaches the center in about 40 minutes. If you visit in winter, bring warm, non-slip footwear — and book accommodation early for the Snow Festival, when hotels fill up fast.",
+    "descriptionJa": "北海道の玄関口。毎年2月、大通公園はさっぽろ雪まつりの舞台となり、巨大な雪像と氷像が並びます。夏の大通公園は緑にあふれ、ビアガーデンと花壇が彩り、さっぽろテレビ塔と藻岩山の夜景が街の象徴的な景観を作ります。新千歳空港からJR快速で約40分とアクセスも良好です。冬の訪問には防寒と滑りにくい靴を。雪まつり期間は宿が早く埋まるため、予約はお早めに。",
     "tagsEn": [
       "Snow Festival",
       "Odori Park",
-      "Sapporo TV Tower"
+      "Sapporo TV Tower",
+      "Moiwa night view",
+      "New Chitose Airport"
     ],
     "tagsJa": [
       "雪まつり",
       "大通公園",
-      "さっぽろテレビ塔"
+      "さっぽろテレビ塔",
+      "藻岩山の夜景",
+      "新千歳空港"
     ]
   },
   {
@@ -54,7 +60,7 @@
     "latitude": 43.3421,
     "longitude": 142.387,
     "category": "自然田园",
-    "description": "七月薰衣草花田铺满丘陵，紫色花浪与远处十胜岳连峰相接，是北海道夏季最具代表性的风景。",
+    "description": "北海道夏季田园风光的代表。七月薰衣草进入盛放期，紫色花浪从丘陵一路铺向远处十胜岳连峰，富田农场等花田农场是经典观赏地。冬季则变身粉雪滑雪胜地，四季皆有看点。从札幌乘JR或巴士约两小时可达，多数旅人选择自驾或参加一日游串联美瑛。薰衣草花期集中在六月底至八月上旬，七月下旬前后最盛，行前建议确认花况再安排行程。",
     "illustration": "furano",
     "thumbnail": "",
     "gallery": [],
@@ -68,7 +74,9 @@
     "tags": [
       "薰衣草",
       "四季彩之丘",
-      "十胜岳"
+      "十胜岳",
+      "富田农场",
+      "滑雪胜地"
     ],
     "themes": [
       "scenic"
@@ -78,17 +86,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "In July, lavender fields blanket the hills — waves of purple meeting the distant Tokachidake range, the quintessential summer landscape of Hokkaido.",
-    "descriptionJa": "7月にはラベンダー畑が丘を覆い、紫の波が遠くの十勝岳連峰と接します。北海道の夏を象徴する風景です。",
+    "descriptionEn": "The quintessential summer landscape of Hokkaido. In July the lavender reaches full bloom, waves of purple rolling from the hills toward the distant Tokachidake range, with Farm Tomita among the classic viewing spots. In winter the same hills become a powder-snow ski destination, so every season has its draw. From Sapporo, it's about two hours by JR train or bus; most travelers rent a car or join a day tour to combine Furano with nearby Biei. Lavender season runs from late June to early August, peaking around late July — check bloom conditions before you go.",
+    "descriptionJa": "北海道の夏を代表する田園風景。7月にラベンダーが見頃を迎え、紫の波が丘から遠くの十勝岳連峰へ広がります。ファーム富田などが定番の鑑賞スポットです。冬はパウダースノーのスキー地に変わり、四季それぞれの魅力があります。札幌からJRかバスで約2時間。多くの旅人はレンタカーか日帰りツアーで美瑛と合わせて巡ります。ラベンダーは6月下旬から8月上旬、7月下旬がピーク。出発前に開花状況を確認しましょう。",
     "tagsEn": [
       "Lavender fields",
       "Shikisai-no-Oka",
-      "Mt. Tokachidake"
+      "Mt. Tokachidake",
+      "Farm Tomita",
+      "Ski resort"
     ],
     "tagsJa": [
       "ラベンダー畑",
       "四季彩の丘",
-      "十勝岳"
+      "十勝岳",
+      "ファーム富田",
+      "スキーリゾート"
     ]
   },
   {
@@ -100,7 +112,7 @@
     "latitude": 38.3719,
     "longitude": 141.0616,
     "category": "海岸美景",
-    "description": "仙台湾内松树覆盖的二百余座小岛散落海面，与天桥立、宫岛并称日本三景。乘船巡游是经典方式。",
+    "description": "仙台湾内松树覆盖的二百余座小岛散落海面，与天桥立、宫岛并称日本三景。乘巡游船穿行岛间是经典游法，瑞严寺的桃山建筑与五大堂同样值得细看。从仙台站乘JR仙石线约半小时即达，是东北之旅最轻松的一日游选择。想拍全景可登上双观山等四大展望台，从高处俯瞰群岛与海湾，别有一番气象。",
     "illustration": "matsushima",
     "thumbnail": "",
     "gallery": [],
@@ -114,7 +126,9 @@
     "tags": [
       "日本三景",
       "巡游船",
-      "瑞巌寺"
+      "瑞巌寺",
+      "四大展望台",
+      "仙台一日游"
     ],
     "themes": [
       "scenic"
@@ -124,17 +138,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "More than 200 pine-clad islands scattered across Sendai Bay — one of Japan's Three Views, alongside Ama-no-Hashidate and Miyajima. A sightseeing cruise is the classic way to enjoy it.",
-    "descriptionJa": "松に覆われた200余りの小島が仙台湾に点在し、天橋立・宮島と並ぶ日本三景の一つ。遊覧船で巡るのが定番です。",
+    "descriptionEn": "More than 200 pine-clad islands scattered across Sendai Bay — one of Japan's Three Views, alongside Ama-no-Hashidate and Miyajima. A sightseeing cruise weaving between the islands is the classic way to experience it, while Zuigan-ji's Momoyama-era architecture and the Godaido hall reward a closer look. From Sendai Station, the JR Senseki Line gets you there in about half an hour, making it one of Tohoku's easiest day trips. For the full panorama, climb to one of the four lookout hills, such as Otakamori, and take in the archipelago from above.",
+    "descriptionJa": "松に覆われた200余りの小島が仙台湾に点在し、天橋立・宮島と並ぶ日本三景の一つ。島々の間を遊覧船で巡るのが定番の楽しみ方で、瑞巌寺の桃山建築や五大堂も見応えがあります。仙台駅からJR仙石線で約30分と、東北旅行で最も気軽な日帰り先です。全景を望むなら、大高森など四大展望台から群島を見下ろすのも一興です。",
     "tagsEn": [
       "Three Views of Japan",
       "Sightseeing cruise",
-      "Zuigan-ji Temple"
+      "Zuigan-ji Temple",
+      "Four lookouts",
+      "Sendai day trip"
     ],
     "tagsJa": [
       "日本三景",
       "遊覧船",
-      "瑞巌寺"
+      "瑞巌寺",
+      "四大展望台",
+      "仙台日帰り"
     ]
   },
   {
@@ -146,7 +164,7 @@
     "latitude": 35.6895,
     "longitude": 139.6917,
     "category": "都市",
-    "description": "首都的城市群落。东京塔与现代高楼并列，浅草寺的提灯与涩谷的十字路口同在一张地图上。",
+    "description": "日本首都，传统与未来在同一张地图上叠印。浅草寺的大提灯与雷门是江户风情的入口，涩谷的十字路口与东京塔则展示都市的脉动，新宿御苑与上野公园为闹市留出绿洲。从羽田或成田机场均有铁路直达市区，地铁网络四通八达。建议购买可充值的交通IC卡，并尽量避开工作日早晚高峰时段乘车。",
     "illustration": "tokyo",
     "thumbnail": "",
     "gallery": [],
@@ -160,7 +178,9 @@
     "tags": [
       "东京塔",
       "浅草",
-      "涩谷"
+      "涩谷",
+      "新宿御苑",
+      "羽田机场"
     ],
     "themes": [
       "scenic"
@@ -170,17 +190,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "The capital's cityscape, where Tokyo Tower stands among modern skyscrapers. Senso-ji's giant lantern and Shibuya's scramble crossing share the same map.",
-    "descriptionJa": "首都の都市群。東京タワーと現代の高層ビルが並び、浅草寺の提灯と渋谷のスクランブル交差点が同じ地図の上にあります。",
+    "descriptionEn": "Japan's capital, where tradition and the future share one map. The great lantern of Senso-ji and Kaminarimon gate open a window onto Edo-era charm, while Shibuya's scramble crossing and Tokyo Tower show the city's pulse; Shinjuku Gyoen and Ueno Park keep green oases amid the bustle. Both Haneda and Narita airports connect directly to the center by rail, and the subway network reaches everywhere. A rechargeable IC travel card makes getting around easy — and try to avoid weekday rush hours on the trains.",
+    "descriptionJa": "日本の首都。伝統と未来が同じ地図の上に重なります。浅草寺の大提灯と雷門は江戸情緒の入口で、渋谷のスクランブル交差点や東京タワーは都市の鼓動を示します。新宿御苑や上野公園が喧騒の中の緑のオアシスです。羽田・成田両空港から鉄道で都心に直結し、地下鉄網は街の隅々まで届きます。チャージ式の交通ICカードが便利。平日のラッシュアワーの乗車は避けるのが賢明です。",
     "tagsEn": [
       "Tokyo Tower",
       "Asakusa",
-      "Shibuya"
+      "Shibuya",
+      "Shinjuku Gyoen",
+      "Haneda Airport"
     ],
     "tagsJa": [
       "東京タワー",
       "浅草",
-      "渋谷"
+      "渋谷",
+      "新宿御苑",
+      "羽田空港"
     ]
   },
   {
@@ -192,7 +216,7 @@
     "latitude": 35.5,
     "longitude": 138.7653,
     "category": "自然地标",
-    "description": "富士五湖中观赏富士山最经典的一湖。清晨无风时，雪冠与湖面倒影构成日本最具识别度的画面。",
+    "description": "富士五湖中观赏富士山最经典的一湖。清晨无风时，雪冠与湖面倒影构成日本最具识别度的画面，即著名的「逆富士」。秋季湖畔红叶回廊与春樱同样迷人，缆车登天上山可俯瞰全湖。从东京新宿乘高速巴士约两小时直达，也有富士急行线铁路可选。想拍到倒影请赶早前往，上午风起后湖面易起波纹。",
     "illustration": "fuji",
     "thumbnail": "",
     "gallery": [],
@@ -206,7 +230,9 @@
     "tags": [
       "富士五湖",
       "逆富士",
-      "红叶回廊"
+      "红叶回廊",
+      "天上山缆车",
+      "新宿高速巴士"
     ],
     "themes": [
       "scenic"
@@ -216,17 +242,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "The classic lake for viewing Mt. Fuji among the Five Lakes. On windless mornings, the snowcap and its reflection — the 'reverse Fuji' — create Japan's most iconic image.",
-    "descriptionJa": "富士五湖の中で富士山を眺める定番の湖。風のない朝には、雪冠と湖面の逆さ富士が日本を象徴する光景を作ります。",
+    "descriptionEn": "The classic lake for viewing Mt. Fuji among the Five Lakes. On windless mornings, the snowcap and its mirror image — the famous 'reverse Fuji' — create Japan's most iconic view. Autumn brings the fiery Momiji Corridor along the shore, spring brings cherry blossoms, and the Mt. Fuji Panoramic Ropeway lifts you over the whole lake. Highway buses run direct from Shinjuku in Tokyo in about two hours, with the Fujikyu railway line as an alternative. For the reflection photo, go early: once the morning breeze picks up, the lake surface ripples.",
+    "descriptionJa": "富士五湖の中で富士山を眺める定番の湖。風のない朝には、雪冠と湖面の逆さ富士が日本で最も象徴的な光景を作ります。秋は湖畔の紅葉回廊、春は桜が美しく、カチカチ山ロープウェイからは全湖を見渡せます。東京・新宿から高速バスで約2時間の直行便があり、富士急行線も利用できます。逆さ富士を狙うなら早朝がおすすめ。朝風が吹くと湖面に波が立ちます。",
     "tagsEn": [
       "Five Lakes of Fuji",
       "Reverse Fuji",
-      "Momiji Corridor"
+      "Momiji Corridor",
+      "Panoramic Ropeway",
+      "Shinjuku highway bus"
     ],
     "tagsJa": [
       "富士五湖",
       "逆さ富士",
-      "紅葉回廊"
+      "紅葉回廊",
+      "カチカチ山ロープウェイ",
+      "新宿高速バス"
     ]
   },
   {
@@ -238,7 +268,7 @@
     "latitude": 36.2576,
     "longitude": 136.9066,
     "category": "山间村落",
-    "description": "合掌造茅草屋顶的山间村落，世界文化遗产。冬日积雪覆盖屋顶时，整座村庄像水彩画一样安静。",
+    "description": "合掌造茅草屋顶的山间村落，世界文化遗产。冬日积雪覆盖屋顶时，整座村庄如水彩画般安静，冬季限定的点灯活动更是热门（需提前抽签或预约）。登上荻町城迹展望台可俯瞰全村全景。从高山或金泽乘巴士约一小时可达，冬季道路可能结冰，建议搭乘公共交通而非自驾。村内多为石板路，请穿防滑好走的鞋。",
     "illustration": "shirakawago",
     "thumbnail": "",
     "gallery": [],
@@ -252,7 +282,9 @@
     "tags": [
       "合掌造",
       "世界遗产",
-      "合掌造集落"
+      "合掌造集落",
+      "冬季点灯",
+      "城迹展望台"
     ],
     "themes": [
       "scenic"
@@ -262,17 +294,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "A mountain village of gassho-zukuri farmhouses with steep thatched roofs, a UNESCO World Heritage site. When snow settles on the roofs in winter, the whole village turns quiet as a watercolor.",
-    "descriptionJa": "急勾配の茅葺き屋根を持つ合掌造りの山里で、世界文化遺産。冬に屋根へ雪が積もると、村全体が水彩画のように静かになります。",
+    "descriptionEn": "A mountain village of gassho-zukuri farmhouses with steep thatched roofs, inscribed as a UNESCO World Heritage site. When snow settles on the roofs in winter, the whole village turns quiet as a watercolor, and the seasonal light-up events are hugely popular (advance reservation or lottery applies). Climb to the Ogimachi Castle Ruins viewpoint for the classic panorama of the village. Buses connect from Takayama or Kanazawa in about an hour; in winter, roads can ice over, so public transport is safer than driving. The lanes are stone-paved — wear sturdy, non-slip shoes.",
+    "descriptionJa": "急勾配の茅葺き屋根の合掌造り集落で、世界文化遺産。冬に雪が屋根に積もると村全体が水彩画のように静かになり、期間限定のライトアップは人気です（事前の予約・抽選が必要）。荻町城跡展望台からは集落の全景を一望できます。高山や金沢からバスで約1時間。冬は路面凍結の恐れがあるため、車より公共交通が安心です。石畳の道が多いので、滑りにくい歩きやすい靴がおすすめです。",
     "tagsEn": [
       "Gassho-zukuri",
       "World Heritage",
-      "Gassho hamlet"
+      "Gassho hamlet",
+      "Winter light-up",
+      "Castle-ruins viewpoint"
     ],
     "tagsJa": [
       "合掌造り",
       "世界遺産",
-      "合掌造り集落"
+      "合掌造り集落",
+      "冬のライトアップ",
+      "城跡展望台"
     ]
   },
   {
@@ -284,7 +320,7 @@
     "latitude": 35.0116,
     "longitude": 135.7681,
     "category": "历史古都",
-    "description": "十一世纪起的千年古都。五重塔、红叶与寺院庭园交织，岚山竹林与清水寺分处城市东西两翼。",
+    "description": "千年古都，寺院庭园与四季山色交织。清水寺的木造舞台、伏见稻荷的千本鸟居、岚山的竹林与渡月桥分处城市各处，五重塔与町屋小巷保留着旧日格局。春季樱花与秋季红叶是最热闹的季节，住宿需尽早预订。从关西机场乘JR特急或从东京乘新干线均可直达。热门景点建议清晨开门时段前往，可避开人潮。",
     "illustration": "kyoto",
     "thumbnail": "",
     "gallery": [],
@@ -298,7 +334,9 @@
     "tags": [
       "五重塔",
       "岚山",
-      "清水寺"
+      "清水寺",
+      "伏见稻荷",
+      "红叶季"
     ],
     "themes": [
       "scenic"
@@ -308,17 +346,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "The thousand-year-old former capital. Five-story pagodas, autumn maples and temple gardens interweave, with the Arashiyama bamboo grove and Kiyomizu-dera anchoring the city's east and west.",
-    "descriptionJa": "千年の都。五重塔、紅葉、寺院の庭が織りなし、嵐山の竹林と清水寺が東西の両翼を担います。",
+    "descriptionEn": "The thousand-year-old former capital, where temple gardens weave through four seasons of mountain color. Kiyomizu-dera's wooden stage, Fushimi Inari's thousand torii gates, and Arashiyama's bamboo grove and Togetsukyo Bridge anchor different corners of the city, while five-story pagodas and machiya lanes preserve the old grid. Spring cherry blossoms and autumn maples are the busiest seasons — book lodging well ahead. Direct JR express trains run from Kansai Airport and shinkansen from Tokyo. At popular sights, arrive at opening time in the early morning to stay ahead of the crowds.",
+    "descriptionJa": "千年の都。寺院の庭園と四季の山色が織りなします。清水寺の舞台、伏見稲荷の千本鳥居、嵐山の竹林と渡月橋が街の各所に点在し、五重塔と町家の路地が古い町並みを今に伝えます。春の桜と秋の紅葉が最も賑わう季節で、宿泊は早めの予約を。関西空港からJR特急、東京から新幹線で直結します。人気スポットは開門直後の早朝に訪れると人混みを避けられます。",
     "tagsEn": [
       "Five-story pagoda",
       "Arashiyama",
-      "Kiyomizu-dera"
+      "Kiyomizu-dera",
+      "Fushimi Inari",
+      "Autumn maples"
     ],
     "tagsJa": [
       "五重塔",
       "嵐山",
-      "清水寺"
+      "清水寺",
+      "伏見稲荷",
+      "紅葉"
     ]
   },
   {
@@ -330,7 +372,7 @@
     "latitude": 34.6937,
     "longitude": 135.5023,
     "category": "都市与城迹",
-    "description": "关西的商业中心，大阪城居于护城河畔的公园高地。道顿堀的霓虹与环球影城让这座城市昼夜都热闹。",
+    "description": "关西的商业与美食中心。大阪城天守阁居于护城河环绕的公园高地，春季樱花环绕尤为动人；道顿堀的霓虹招牌与格力高跑者人像是打卡地标，章鱼烧与串炸的香气飘满街区。日本环球影城位于临海区域，适合安排一整天。从关西机场乘JR或南海电铁约四十分钟至一小时可达市区。美食街多为现金小店，建议随身备些现金。",
     "illustration": "osaka",
     "thumbnail": "",
     "gallery": [],
@@ -344,7 +386,9 @@
     "tags": [
       "大阪城",
       "道顿堀",
-      "USJ"
+      "USJ",
+      "章鱼烧",
+      "关西机场"
     ],
     "themes": [
       "scenic"
@@ -354,17 +398,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Kansai's commercial center, with Osaka Castle rising on a park hill above its moat. Dotonbori's neon and Universal Studios Japan keep the city lively day and night.",
-    "descriptionJa": "関西の商業の中心。堀に面した公園の高台に大阪城がそびえます。道頓堀のネオンとユニバーサル・スタジオ・ジャパンが昼も夜も街をにぎわせます。",
+    "descriptionEn": "Kansai's hub of commerce and street food. Osaka Castle's keep rises on a moat-ringed park hill, at its loveliest when spring cherry blossoms frame it; Dotonbori's neon signs and the Glico running man are the classic photo spots, with the aroma of takoyaki and kushikatsu filling the streets. Universal Studios Japan sits on the waterfront and deserves a full day. From Kansai Airport, JR and Nankai trains reach the city in roughly 40 minutes to an hour. Many food stalls are small cash-only operations, so keep some yen on hand.",
+    "descriptionJa": "関西の商業と食の中心。堀に囲まれた公園の高台に大阪城天守閣がそびえ、春は桜に囲まれて格別です。道頓堀のネオンとグリコの看板は定番の撮影スポットで、たこ焼きと串カツの香りが街に満ちます。ユニバーサル・スタジオ・ジャパンは海側にあり、1日かけて楽しみたい場所。関西空港からJRか南海電車で約40分〜1時間で市内へ。屋台の多くは現金のみの小さな店なので、現金を少し持っておくと安心です。",
     "tagsEn": [
       "Osaka Castle",
       "Dotonbori",
-      "USJ"
+      "USJ",
+      "Takoyaki",
+      "Kansai Airport"
     ],
     "tagsJa": [
       "大阪城",
       "道頓堀",
-      "USJ"
+      "USJ",
+      "たこ焼き",
+      "関西空港"
     ]
   },
   {
@@ -376,7 +424,7 @@
     "latitude": 34.6851,
     "longitude": 135.8048,
     "category": "历史古都",
-    "description": "日本最早的常设首都。奈良公园的鹿群与东大寺大佛并存，石灯笼和五重塔藏在杉树之间。",
+    "description": "日本最早的常设首都，比京都更古老的寺院与庭园在此留存。奈良公园的鹿群被视为神使，与东大寺大佛、春日大社的石灯笼共存于杉树林间，兴福寺五重塔是城市地标。从京都或大阪乘电车约35至45分钟即达，非常适合一日游。喂鹿请购买专用的鹿饼，收好纸张与塑料袋——鹿会误以为是食物。",
     "illustration": "nara",
     "thumbnail": "",
     "gallery": [],
@@ -390,7 +438,9 @@
     "tags": [
       "奈良鹿",
       "东大寺",
-      "兴福寺"
+      "兴福寺",
+      "春日大社",
+      "奈良公园"
     ],
     "themes": [
       "scenic"
@@ -400,17 +450,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Japan's first permanent capital. Free-roaming deer share Nara Park with the Great Buddha of Todai-ji, while stone lanterns and a five-story pagoda hide among the cedars.",
-    "descriptionJa": "日本初の常設の都。奈良公園の鹿たちが東大寺の大仏と共存し、石灯籠と五重塔が杉の間に隠れています。",
+    "descriptionEn": "Japan's first permanent capital, home to temples and gardens older than Kyoto's. The deer of Nara Park, regarded as divine messengers, share the grounds with the Great Buddha of Todai-ji and the stone lanterns of Kasuga Taisha among the cedars, while Kofuku-ji's five-story pagoda marks the skyline. From Kyoto or Osaka, trains take roughly 35 to 45 minutes, making it an easy day trip. If you feed the deer, buy the dedicated crackers — and tuck away maps and plastic bags, as the deer may mistake them for food.",
+    "descriptionJa": "京都より古い寺社と庭園が残る、日本初の常設の都。神の使いとされる奈良公園の鹿たちが、東大寺の大仏や春日大社の石灯籠と杉の森に共存し、興福寺の五重塔が街のランドマークです。京都・大阪から電車で約35〜45分と、日帰りに最適です。鹿に餌をあげるなら専用の鹿せんべいを。紙やビニール袋は食べ物と間違えられるのでしまっておきましょう。",
     "tagsEn": [
       "Nara deer",
       "Todai-ji",
-      "Kofuku-ji"
+      "Kofuku-ji",
+      "Kasuga Taisha",
+      "Nara Park"
     ],
     "tagsJa": [
       "奈良の鹿",
       "東大寺",
-      "興福寺"
+      "興福寺",
+      "春日大社",
+      "奈良公園"
     ]
   },
   {
@@ -422,7 +476,7 @@
     "latitude": 34.2777,
     "longitude": 132.32,
     "category": "海岸美景",
-    "description": "弥山脚下的海上严岛神社大鸟居随潮汐涨落。若宫岛与广岛并称日本三景，是濑户内海的象征。",
+    "description": "弥山脚下的海上严岛神社大鸟居随潮汐变换姿态：满潮时浮于海面，退潮时立于滩涂，可步行至鸟居近前。与松岛、天桥立并称日本三景，是濑户内海的象征。从广岛站乘JR至宫岛口再转渡轮约十分钟登岛，也可从广岛和平纪念公园一带乘船直达。行前请查好潮汐表，满潮与干潮各看一次最理想。",
     "illustration": "miyajima",
     "thumbnail": "",
     "gallery": [],
@@ -436,7 +490,9 @@
     "tags": [
       "海上鸟居",
       "严岛神社",
-      "弥山"
+      "弥山",
+      "红叶谷",
+      "宫岛渡轮"
     ],
     "themes": [
       "scenic"
@@ -446,17 +502,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "The great torii of Itsukushima Shrine rises from the sea at the foot of Mt. Misen — floating at high tide, standing on mudflats at low tide. With Matsushima and Ama-no-Hashidate it completes Japan's Three Views.",
-    "descriptionJa": "弥山の麓、海上に立つ厳島神社の大鳥居。満潮には水に浮かび、干潮には干潟に立ちます。松島・天橋立と並ぶ日本三景の一つです。",
+    "descriptionEn": "The great torii of Itsukushima Shrine rises from the sea at the foot of Mt. Misen, changing character with the tide: floating on the water at high tide, standing on the mudflats at low tide, when you can walk right up to it. With Matsushima and Ama-no-Hashidate it completes Japan's Three Views, an emblem of the Seto Inland Sea. From Hiroshima Station, take the JR line to Miyajimaguchi and a ten-minute ferry across; boats also run from near the Peace Memorial Park. Check the tide table before you go — catching both high and low tide is ideal.",
+    "descriptionJa": "弥山の麓、海上に立つ厳島神社の大鳥居は潮の干満で表情を変えます。満潮には水に浮かび、干潮には干潟に立って間近まで歩けます。松島・天橋立と並ぶ日本三景で、瀬戸内海の象徴です。広島駅からJRで宮島口へ、渡船で約10分。平和記念公園方面から直行船も出ています。出発前に潮見表を確認し、満潮と干潮の両方を見られると理想的です。",
     "tagsEn": [
       "Floating torii",
       "Itsukushima Shrine",
-      "Mt. Misen"
+      "Mt. Misen",
+      "Momijidani Park",
+      "Miyajima ferry"
     ],
     "tagsJa": [
       "海上鳥居",
       "厳島神社",
-      "弥山"
+      "弥山",
+      "紅葉谷",
+      "宮島フェリー"
     ]
   },
   {
@@ -468,7 +528,7 @@
     "latitude": 33.5902,
     "longitude": 130.4017,
     "category": "都市与海湾",
-    "description": "九州门户，博多湾畔的福冈塔是白色帆形地标。屋台夜市与太宰府的梅花季构成另一面城市性格。",
+    "description": "九州门户，博多站是新干线的终点也是起点。博多湾畔的福冈塔是白色帆形地标，大濠公园的湖畔适合散步骑行；夜晚的屋台排档是福冈的灵魂，明太子与豚骨拉面是必尝味道。太宰府天满宫的梅花季在早春，参道梅枝饼同样有名。屋台座位少且多为现金交易，想去请趁早并备好零钱。",
     "illustration": "fukuoka",
     "thumbnail": "",
     "gallery": [],
@@ -482,7 +542,9 @@
     "tags": [
       "福冈塔",
       "博多湾",
-      "屋台"
+      "屋台",
+      "太宰府",
+      "博多站"
     ],
     "themes": [
       "scenic"
@@ -492,17 +554,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Kyushu's gateway city, where the sail-shaped Fukuoka Tower marks Hakata Bay. Yatai food stalls and the plum blossoms of Dazaifu give the city another character.",
-    "descriptionJa": "九州の玄関口。博多湾畔の福岡タワーは帆型のランドマーク。屋台と太宰府の梅が、この街の別の顔を作ります。",
+    "descriptionEn": "Kyushu's gateway, where Hakata Station is both terminus and starting point of the shinkansen. The sail-shaped Fukuoka Tower marks Hakata Bay, and Ohori Park's lakeside is made for strolls and cycling. At night the yatai food stalls are the city's soul — mentaiko and tonkotsu ramen are must-tries. At Dazaifu Tenmangu, plum blossom season comes in early spring, and the umegae mochi on the approach road is famous in its own right. Yatai seating is limited and mostly cash-only, so go early and carry small bills.",
+    "descriptionJa": "九州の玄関口。博多駅は新幹線の終点であり始点です。博多湾畔の福岡タワーは帆型のランドマークで、大濠公園の湖畔は散歩やサイクリングに最適。夜の屋台は福岡の魂であり、明太子と豚骨ラーメンは必食です。太宰府天満宮の梅は早春が見頃で、参道の梅ヶ枝餅も有名です。屋台は席が少なく現金のみが多いため、早めに行って小銭を用意しましょう。",
     "tagsEn": [
       "Fukuoka Tower",
       "Hakata Bay",
-      "Yatai stalls"
+      "Yatai stalls",
+      "Dazaifu",
+      "Hakata Station"
     ],
     "tagsJa": [
       "福岡タワー",
       "博多湾",
-      "屋台"
+      "屋台",
+      "太宰府",
+      "博多駅"
     ]
   },
   {
@@ -514,7 +580,7 @@
     "latitude": 26.2124,
     "longitude": 127.6809,
     "category": "海岛城市",
-    "description": "冲绳的县厅所在地。首里城的朱红城楼与红瓦屋顶、碧蓝海岸与老街并存，是南岛的入口。",
+    "description": "冲绳的县厅所在地，南岛之旅的入口。首里城的朱红城楼与琉球红瓦是琉球王国的记忆，正殿曾于2019年火灾后重建中，行前建议确认开放状况。国际通的商店街汇集特产与小吃，玉泉洞与知念岬等近郊景点适合半日游。从那霸机场乘单轨电车（Yui Rail）即可直达市区，前往离岛则多从泊港出发。紫外线强烈，防晒用品必不可少。",
     "illustration": "naha",
     "thumbnail": "",
     "gallery": [],
@@ -528,7 +594,9 @@
     "tags": [
       "首里城",
       "国际通",
-      "珊瑚海岸"
+      "珊瑚海岸",
+      "Yui Rail单轨电车",
+      "泊港"
     ],
     "themes": [
       "scenic"
@@ -538,17 +606,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Okinawa's prefectural capital. The vermilion halls and red-tile roofs of Shuri Castle, a turquoise coast and old shopping streets — the gateway to the southern islands.",
-    "descriptionJa": "沖縄の県庁所在地。朱い首里城と赤瓦の屋根、青い海岸と昔ながらの商店街が並び、南の島々への玄関口です。",
+    "descriptionEn": "Okinawa's prefectural capital and the gateway to the southern islands. The vermilion halls and red-tile roofs of Shuri Castle carry the memory of the Ryukyu Kingdom — the main hall is being rebuilt after the 2019 fire, so check its current status before visiting. Kokusai-dori's shopping street gathers souvenirs and snacks, while nearby spots like Gyokusendo Cave and Chinen Peninsula make easy half-day trips. The Yui Rail monorail runs straight from Naha Airport into the city, and ferries to the outlying islands leave mostly from Tomari Port. The sun is fierce here — pack proper sun protection.",
+    "descriptionJa": "沖縄の県庁所在地で、南の島々への玄関口。朱い首里城と赤瓦の屋根は琉球王国の記憶です。正殿は2019年の火災後に再建中のため、訪問前に最新情報を確認しましょう。国際通りの商店街にはお土産と軽食が集まり、玉泉洞や知念岬など近郊は半日観光に最適です。那覇空港からはゆいレールで市内へ直結し、離島への船は主に泊ふ頭から出ます。日差しが強いので、日焼け対策は必須です。",
     "tagsEn": [
       "Shuri Castle",
       "Kokusai-dori",
-      "Coral coast"
+      "Coral coast",
+      "Yui Rail monorail",
+      "Tomari Port"
     ],
     "tagsJa": [
       "首里城",
       "国際通り",
-      "珊瑚の海岸"
+      "珊瑚の海岸",
+      "ゆいレール",
+      "泊ふ頭"
     ]
   },
   {
@@ -560,7 +632,7 @@
     "latitude": 43.589,
     "longitude": 142.473,
     "category": "自然田园",
-    "description": "丘陵上拼布般的农田色块随季节变化，金黄的小麦、紫色的薰衣草与青池的钴蓝，构成北海道的田园明信片。",
+    "description": "丘陵上拼布般的农田色块随季节变化：夏季金黄小麦与绿色马铃薯田交错，四季彩之丘的花田层层铺展；青池的钴蓝水面与白桦并木是北海道最上镜的角落之一。冬季雪原与树冰又是另一番景象。从旭川乘JR约半小时可达，镇内景点分散，租自行车、电动车或参加观光巴士最为方便。青池清晨常有晨雾，倒影最美。",
     "illustration": "biei",
     "thumbnail": "",
     "gallery": [],
@@ -574,7 +646,9 @@
     "tags": [
       "拼布之路",
       "青池",
-      "白桦并木"
+      "白桦并木",
+      "四季彩之丘",
+      "旭川"
     ],
     "themes": [
       "scenic"
@@ -584,17 +658,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Patchwork fields roll over the hills in seasonal colors — golden wheat, purple lavender and the cobalt Blue Pond — a countryside postcard of Hokkaido.",
-    "descriptionJa": "丘の上にパッチワークのように広がる農地。金の小麦、紫のラベンダー、青い池が季節ごとに色を変える、北海道の田園絵葉書です。",
+    "descriptionEn": "Patchwork fields roll over the hills in shifting seasonal colors: golden wheat and green potato rows alternate in summer, the flower terraces of Shikisai-no-Oka unfold in bands, and the cobalt Blue Pond and rows of birches make one of Hokkaido's most photogenic corners. Winter turns the same hills into snowfields with frost-covered trees. From Asahikawa, JR trains take about half an hour, but the sights are scattered — renting a bicycle, an e-bike, or joining a sightseeing bus is the easiest way around. At the Blue Pond, morning mist often makes the reflections at their best.",
+    "descriptionJa": "丘の上にパッチワークのように広がる農地は季節ごとに色を変えます。夏は金の小麦と緑の畑が交互に並び、四季彩の丘の花畑が帯状に広がります。コバルトブルーの青い池と白樺並木は北海道で最も写真映えする場所の一つです。冬は雪原と樹氷の世界に変わります。旭川からJRで約30分ですが、観光地は点在しているため、レンタサイクルや電動アシスト自転車、観光バスが便利です。青い池は朝霧の出る早朝が最も美しく映ります。",
     "tagsEn": [
       "Patchwork Road",
       "Blue Pond",
-      "Birch rows"
+      "Birch rows",
+      "Shikisai-no-Oka",
+      "Asahikawa"
     ],
     "tagsJa": [
       "パッチワークの路",
       "青い池",
-      "白樺並木"
+      "白樺並木",
+      "四季彩の丘",
+      "旭川"
     ]
   },
   {
@@ -606,7 +684,7 @@
     "latitude": 40.47,
     "longitude": 140.882,
     "category": "自然湖泊",
-    "description": "火山口形成的双湖，御仓半岛如龙脊伸入湖心。奥入濑溪流穿过原始森林，是日本最壮观的溪流步道之一。",
+    "description": "火山口形成的破火山口湖，御仓半岛如龙脊伸入湖心，湖畔的乙女之像是经典地标。奥入濑溪流从子之口流向烧山，约十四公里的步道沿原始森林与十四处瀑布蜿蜒，是日本最壮观的溪流步道之一，秋季红叶尤为动人。可从青森或八户乘巴士前往，也有新干线停站「三泽」转乘的选择。溪流步道建议单程步行、乘巴士返回，省力又尽兴。",
     "illustration": "towada",
     "thumbnail": "",
     "gallery": [],
@@ -620,7 +698,9 @@
     "tags": [
       "奥入濑溪流",
       "御仓半岛",
-      "乙女之像"
+      "乙女之像",
+      "红叶",
+      "青森"
     ],
     "themes": [
       "scenic"
@@ -630,17 +710,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "A twin-lake caldera lake; the Otome Peninsula stretches into the water like a dragon's spine. The Oirase Stream runs through primeval forest, one of Japan's finest gorge walks.",
-    "descriptionJa": "火口にできた双子のような湖で、乙女半島が竜の背のように湖へ伸びます。原生林を流れる奥入瀬渓流は日本屈指の渓流散策路です。",
+    "descriptionEn": "A caldera lake born of a volcanic crater, with the Nakayama Peninsula reaching into the water like a dragon's spine and the famous Maidens statue on the shore. The Oirase Stream flows from Nenokuchi to Yakeyama, its roughly 14-kilometer trail winding through primeval forest past a series of waterfalls — one of Japan's finest gorge walks, at its most beautiful in autumn color. Buses run from Aomori or Hachinohe, with a shinkansen connection via Misawa Station. A smart plan for the stream: walk one way and catch the bus back.",
+    "descriptionJa": "火口にできたカルデラ湖。中山半島が竜の背のように湖へ伸び、湖畔の乙女の像が有名です。奥入瀬渓流は子ノ口から焼山まで約14キロ続き、原生林と滝の連なりに沿う遊歩道は日本屈指の渓流散策路で、秋の紅葉が特に見事です。青森や八戸からバスでアクセスでき、新幹線の三沢駅経由も選べます。渓流は片道を歩いてバスで戻るのが賢いプランです。",
     "tagsEn": [
       "Oirase Stream",
       "Otome Peninsula",
-      "Maiden statue"
+      "Maiden statue",
+      "Autumn foliage",
+      "Aomori"
     ],
     "tagsJa": [
       "奥入瀬渓流",
       "乙女半島",
-      "乙女の像"
+      "乙女の像",
+      "紅葉",
+      "青森"
     ]
   },
   {
@@ -652,7 +736,7 @@
     "latitude": 38.99,
     "longitude": 141.11,
     "category": "历史遗迹",
-    "description": "奥州藤原氏的都城，中尊寺金色堂是日本现存最古老的漆金建筑，平泉的寺院与庭园已被列为世界文化遗产。",
+    "description": "奥州藤原氏营造的平安末期佛教都城，寺院与庭园已列入世界文化遗产。中尊寺金色堂以金色漆饰与螺钿工艺闻名，是日本现存最古老的此类建筑；毛越寺的净土庭园以大泉池为中心，遗构与复原研究价值极高。从一之关站乘JR东北本线约十分钟即达，寺际之间步行可串联。金色堂内禁止拍照，请用眼睛慢慢欣赏。",
     "illustration": "hiraizumi",
     "thumbnail": "",
     "gallery": [],
@@ -666,7 +750,9 @@
     "tags": [
       "中尊寺金色堂",
       "毛越寺",
-      "世界遗产"
+      "世界遗产",
+      "净土庭园",
+      "一之关"
     ],
     "themes": [
       "scenic"
@@ -676,17 +762,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Capital of the Oshu Fujiwara clan; Chuson-ji's Golden Hall is Japan's oldest surviving lacquered-gold building. Hiraizumi's temples and gardens are a UNESCO World Heritage site.",
-    "descriptionJa": "奥州藤原氏の都。中尊寺金色堂は現存する日本最古の漆金建築で、平泉の寺院と庭園は世界文化遺産です。",
+    "descriptionEn": "A Buddhist capital built by the Oshu Fujiwara clan in the late Heian period, its temples and gardens now a UNESCO World Heritage site. Chuson-ji's Golden Hall, gleaming with gold lacquer and mother-of-pearl inlay, is Japan's oldest surviving building of its kind, while Motsu-ji's Pure Land garden centers on the great Oizumi Pond and preserves remarkable archaeological traces. From Ichinoseki Station, the JR Tohoku Line takes about ten minutes, and the temples are close enough to walk between. Photography inside the Golden Hall is not permitted — take your time and simply look.",
+    "descriptionJa": "奥州藤原氏が築いた平安末期の仏教都市で、寺院と庭園は世界文化遺産です。中尊寺金色堂は金漆と螺鈿の輝きで知られる現存日本最古の建築で、毛越寺の浄土庭園は大泉池を中心に貴重な遺構を伝えます。一ノ関駅からJR東北本線で約10分。寺々は徒歩で巡れる距離にあります。金色堂内は撮影禁止なので、ゆっくり目で楽しんでください。",
     "tagsEn": [
       "Chuson-ji Golden Hall",
       "Motsu-ji Temple",
-      "World Heritage"
+      "World Heritage",
+      "Pure Land garden",
+      "Ichinoseki"
     ],
     "tagsJa": [
       "中尊寺金色堂",
       "毛越寺",
-      "世界遺産"
+      "世界遺産",
+      "浄土庭園",
+      "一ノ関"
     ]
   },
   {
@@ -698,7 +788,7 @@
     "latitude": 40.26,
     "longitude": 140.56,
     "category": "在地吉祥物",
-    "description": "日本犬的代表秋田犬发祥于大馆。卷尾、三角耳与红项圈是辨识特征，忠犬八公的故乡也在这里。",
+    "description": "日本犬的代表秋田犬发祥于大馆，卷尾、三角立耳与厚实被毛是辨识特征，忠犬八公的故乡也在这里，市内立有八公与主人的铜像。秋田犬会馆展示血统与历史，部分设施可近距离接触秋田犬，深受爱犬人欢迎。从秋田站乘奥羽线约一小时可达大馆。秋田犬体型大且性格沉稳，接触时请遵循工作人员指引，切勿随意投喂。",
     "illustration": "akitadog",
     "thumbnail": "",
     "gallery": [],
@@ -712,7 +802,9 @@
     "tags": [
       "秋田犬",
       "忠犬八公",
-      "大馆"
+      "大馆",
+      "秋田犬会馆",
+      "八公铜像"
     ],
     "themes": [
       "scenic"
@@ -722,17 +814,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Odate is the birthplace of the Akita, Japan's emblematic native dog — curled tail, triangular ears and a red collar. Hachiko the faithful dog also came from here.",
-    "descriptionJa": "日本犬を代表する秋田犬のふるさと大館。巻き尾と三角の耳、赤い首輪が特徴で、忠犬ハチ公の出身地でもあります。",
+    "descriptionEn": "Odate is the birthplace of the Akita, Japan's emblematic native dog — curled tail, pricked triangular ears and a thick double coat. It is also the hometown of Hachiko the faithful dog, commemorated by a statue of dog and master in the city. The Akita Dog Museum traces the breed's history and lineage, and some facilities let you meet Akitas up close, a favorite with dog lovers. From Akita Station, the JR Ou Line reaches Odate in about an hour. Akitas are large and calm — when meeting them, follow the staff's guidance and never feed them on your own.",
+    "descriptionJa": "日本犬を代表する秋田犬のふるさと大館。巻き尾、三角の立ち耳、厚い被毛が特徴で、忠犬ハチ公の出身地でもあります。市内にはハチ公と飼い主の銅像が立っています。秋田犬会館では歴史や血統を学べ、秋田犬と直接触れ合える施設も人気です。秋田駅からJR奥羽線で約1時間。秋田犬は大型で穏やかな性格ですが、触れ合う際はスタッフの指示に従い、勝手に餌をあげないでください。",
     "tagsEn": [
       "Akita dog",
       "Hachiko",
-      "Odate"
+      "Odate",
+      "Akita Dog Museum",
+      "Hachiko statue"
     ],
     "tagsJa": [
       "秋田犬",
       "忠犬ハチ公",
-      "大館"
+      "大館",
+      "秋田犬会館",
+      "ハチ公像"
     ]
   },
   {
@@ -744,7 +840,7 @@
     "latitude": 38.571,
     "longitude": 140.523,
     "category": "温泉街",
-    "description": "大正浪漫风的木造旅馆沿银山川两岸而建，夜晚灯笼亮起时如宫崎骏动画中的汤屋场景。",
+    "description": "大正浪漫风的木造旅馆沿银山川两岸而建，瓦斯路灯与飞檐在雪夜里泛着暖光，如宫崎骏动画中的汤屋场景。银山川上游有旧银矿洞遗迹，可顺访散步道。从东京乘山形新干线至大石田站，再转巴士约40分钟可达。冬季雪景最负盛名，但道路易结冰，请穿防滑鞋。想体验夜晚灯笼亮起的完整氛围，住一晚旅馆远胜当日往返。",
     "illustration": "ginzan",
     "thumbnail": "",
     "gallery": [],
@@ -758,7 +854,9 @@
     "tags": [
       "大正浪漫",
       "温泉旅馆街",
-      "夜景"
+      "夜景",
+      "雪景",
+      "大石田站"
     ],
     "themes": [
       "scenic"
@@ -768,17 +866,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Taisho-era wooden ryokan line both banks of the Ginzan River. When the lanterns light up at night, the street looks like the bathhouse from a Ghibli film.",
-    "descriptionJa": "大正浪漫の木造旅館が銀山川の両岸に並びます。夜に灯籠がともると、ジブリ映画の湯屋のような景色になります。",
+    "descriptionEn": "Taisho-era wooden ryokan line both banks of the Ginzan River, their eaves and gas lamps glowing warm on snowy evenings — the very image of the bathhouse from a Ghibli film. Upstream, the old silver-mine tunnels and a riverside walking path make a pleasant detour. From Tokyo, take the Yamagata Shinkansen to Oishida Station and a bus of about 40 minutes. The winter snowscapes are the most famous, but paths ice over easily, so wear non-slip footwear. To fully savor the lantern-lit night, staying at a ryokan beats a day trip by far.",
+    "descriptionJa": "大正浪漫の木造旅館が銀山川の両岸に並び、ガス灯と軒の灯りが雪夜にほのかにともります。ジブリ映画の湯屋そのものの光景です。上流には旧銀山の坑道跡と川沿いの散策路もあり。東京から山形新幹線で大石田駅下車、バスで約40分です。冬の雪景色が最も有名ですが、道は凍結しやすいので滑りにくい靴を。灯りのともる夜を味わうなら、日帰りより一泊が断然おすすめです。",
     "tagsEn": [
       "Taisho romance",
       "Ryokan street",
-      "Night lights"
+      "Night lights",
+      "Snowscape",
+      "Oishida Station"
     ],
     "tagsJa": [
       "大正浪漫",
       "旅館街",
-      "夜景"
+      "夜景",
+      "雪景色",
+      "大石田駅"
     ]
   },
   {
@@ -790,7 +892,7 @@
     "latitude": 36.758,
     "longitude": 139.621,
     "category": "历史神社",
-    "description": "德川家康的陵寝，朱红与金饰交织的阳明门是日本国宝。眠猫、三猿雕刻与红叶季同为日光的标志。",
+    "description": "德川家康的陵寝，朱红与金饰交织的阳明门是日本国宝，五百余尊雕刻遍布门楣。眠猫与三猿雕刻是必看细节，轮王寺与德川家光陵庙大猷院同在社寺区域内。十月下旬至十一月上旬的中禅寺湖红叶季是日光最美的时候，华严瀑布亦在近旁。从东京浅草乘东武铁道约两小时直达。社寺区域多为石阶，请穿好走的鞋。",
     "illustration": "nikko",
     "thumbnail": "",
     "gallery": [],
@@ -804,7 +906,9 @@
     "tags": [
       "东照宫",
       "阳明门",
-      "眠猫"
+      "眠猫",
+      "中禅寺湖",
+      "东武铁道"
     ],
     "themes": [
       "scenic"
@@ -814,17 +918,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Tokugawa Ieyasu's mausoleum, where the vermilion-and-gold Yomeimon Gate is a national treasure. The Sleeping Cat, the three wise monkeys and autumn maples complete Nikko.",
-    "descriptionJa": "徳川家康の霊廟。朱と金の陽明門は国宝で、眠り猫や三猿の彫刻、紅葉とともに日光を象徴します。",
+    "descriptionEn": "The mausoleum of Tokugawa Ieyasu, where the vermilion-and-gold Yomeimon Gate — a national treasure — carries over 500 carvings across its eaves. The Sleeping Cat and the three wise monkeys are the must-see details, and Rinno-ji Temple and Ieyasu's grandson's mausoleum, Taiyu-in, share the same shrine-temple district. From late October to early November, the maples around Lake Chuzenji put on Nikko's finest show, with Kegon Falls nearby. From Asakusa in Tokyo, the Tobu railway runs direct in about two hours. The grounds are mostly stone steps — wear comfortable shoes.",
+    "descriptionJa": "徳川家康の霊廟。朱と金の陽明門は国宝で、500を超える彫刻が軒を飾ります。眠り猫と三猿は必見の細部で、輪王寺や大猷院も同じ社寺域にあります。10月下旬から11月上旬、中禅寺湖の紅葉が日光で最も美しい季節で、華厳の滝も近くです。東京・浅草から東武鉄道で約2時間の直通。境内は石段が多いので、歩きやすい靴でどうぞ。",
     "tagsEn": [
       "Toshogu Shrine",
       "Yomeimon Gate",
-      "Sleeping Cat"
+      "Sleeping Cat",
+      "Lake Chuzenji",
+      "Tobu railway"
     ],
     "tagsJa": [
       "東照宮",
       "陽明門",
-      "眠り猫"
+      "眠り猫",
+      "中禅寺湖",
+      "東武鉄道"
     ]
   },
   {
@@ -836,7 +944,7 @@
     "latitude": 35.319,
     "longitude": 139.551,
     "category": "历史古都",
-    "description": "露天而坐的青铜大佛已有七百多年历史，松林与海风环抱。镰仓是湘南海岸与武家都城叠印之地。",
+    "description": "高德院露天而坐的青铜大佛已有七百多年历史，松林与海风环抱，是镰仓最上镜的地标。长谷寺的紫阳花在六月梅雨季沿坡道盛放，江之岛与湘南海岸在电车沿线展开。乘江之电慢行于民宅与海之间，本身就是镰仓的经典体验。从东京乘JR横须贺线约一小时可达镰仓站。六月紫阳花季人多拥挤，建议平日前往。",
     "illustration": "kamakura",
     "thumbnail": "",
     "gallery": [],
@@ -850,7 +958,9 @@
     "tags": [
       "镰仓大佛",
       "长谷寺",
-      "江之岛"
+      "江之岛",
+      "江之电",
+      "紫阳花"
     ],
     "themes": [
       "scenic"
@@ -860,17 +970,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "The outdoor bronze Great Buddha has sat here for over 700 years, embraced by pines and sea breeze. Kamakura layers a shogun's capital over the Shonan coast.",
-    "descriptionJa": "野外に坐す青銅の大仏は700年以上ここに座し、松林と海風に抱かれています。鎌倉は湘南の海岸と武家の都が重なる場所です。",
+    "descriptionEn": "The outdoor bronze Great Buddha of Kotoku-in has sat here for over 700 years, embraced by pines and sea breeze — Kamakura's most photographed landmark. At Hase-dera, hydrangeas bloom along the hillside paths in the June rainy season, while Enoshima and the Shonan coast unfold along the railway. Riding the Enoden streetcar as it slips between houses and the sea is itself a classic Kamakura experience. From Tokyo, the JR Yokosuka Line reaches Kamakura in about an hour. The June hydrangea season draws big crowds — a weekday visit is far more relaxed.",
+    "descriptionJa": "高徳院の露天の青銅大仏は700年以上ここに座し、松林と海風に抱かれた鎌倉で最も写真に撮られるランドマークです。長谷寺では6月の梅雨に紫陽花が坂道に咲き、江の島と湘南海岸が沿線に広がります。民家と海の間を走る江ノ電に乗ること自体が鎌倉の定番体験です。東京からJR横須賀線で約1時間。6月の紫陽花シーズンは混雑するため、平日の訪問がゆったり楽しめます。",
     "tagsEn": [
       "Great Buddha",
       "Hase-dera",
-      "Enoshima"
+      "Enoshima",
+      "Enoden railway",
+      "Hydrangeas"
     ],
     "tagsJa": [
       "鎌倉大仏",
       "長谷寺",
-      "江の島"
+      "江の島",
+      "江ノ電",
+      "紫陽花"
     ]
   },
   {
@@ -882,7 +996,7 @@
     "latitude": 36.578,
     "longitude": 137.623,
     "category": "自然高山",
-    "description": "春季室堂的积雪回廊高达数米，雪墙夹道如白色峡谷。缆车、隧道巴士与黑部水库串联起北阿尔卑斯的纵贯。",
+    "description": "立山黑部阿尔卑斯路线纵贯北阿尔卑斯，需换乘缆车、高原巴士与隧道无轨电车等多种交通工具，本身就是旅途的乐趣。春季室堂的雪之大谷积雪可达数米高，雪墙夹道如白色峡谷，是全线最著名的景观；夏季高山花卉、秋季红叶各有风姿。路线冬季封线，通常于四月中旬前后开放至十一月下旬。可从富山侧或信浓大町侧进出，建议购买全线通票。高山天气多变，即使春季也请备好保暖衣物。",
     "illustration": "tateyama",
     "thumbnail": "",
     "gallery": [],
@@ -896,7 +1010,9 @@
     "tags": [
       "雪之大谷",
       "室堂",
-      "黑部水库"
+      "黑部水库",
+      "阿尔卑斯路线",
+      "富山"
     ],
     "themes": [
       "scenic"
@@ -906,17 +1022,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "In spring, the snow corridor at Murodo towers metres high — a white canyon between snow walls. Cable cars, tunnel buses and the Kurobe Dam link the Northern Alps in one crossing.",
-    "descriptionJa": "春の室堂では、雪の壁に挟まれた「雪の大谷」が何メートルもそびえます。ロープウェイやトンネルバス、黒部ダムが北アルプスを縦断します。",
+    "descriptionEn": "The Tateyama Kurobe Alpine Route crosses the Northern Alps using a chain of cable cars, Highland buses and tunnel trolleys — the transfers themselves are half the fun. In spring, the Snow Corridor at Murodo rises several metres high, a white canyon between snow walls and the route's most famous sight; summer brings alpine flowers and autumn brilliant color. The route closes in winter, typically operating from mid-April to late November. Enter from the Toyama side or the Shinano-Omachi side, and a through-ticket covering the whole route is the practical choice. Mountain weather changes fast — pack warm layers even in spring.",
+    "descriptionJa": "立山黒部アルペンルートはロープウェイ、高原バス、トロリーバスなどを乗り継いで北アルプスを縦断します。乗り継ぎ自体が旅の楽しみです。春の室堂では雪の大谷が数メートルにもそびえ、白い峡谷のような全線で最も有名な光景になります。夏は高山植物、秋は紅葉とそれぞれ趣があります。冬季は閉鎖され、例年4月中旬から11月下旬の運行です。富山側・信濃大町側のどちらからでも出入りでき、全区間の乗車券が便利です。山の天気は変わりやすいので、春でも防寒を忘れずに。",
     "tagsEn": [
       "Snow Corridor",
       "Murodo",
-      "Kurobe Dam"
+      "Kurobe Dam",
+      "Alpine Route",
+      "Toyama"
     ],
     "tagsJa": [
       "雪の大谷",
       "室堂",
-      "黒部ダム"
+      "黒部ダム",
+      "アルペンルート",
+      "富山"
     ]
   },
   {
@@ -928,7 +1048,7 @@
     "latitude": 36.561,
     "longitude": 136.656,
     "category": "历史庭园",
-    "description": "日本三大庭园之一，冬日以绳索吊起的雪吊松最具辨识度。飞来峰的喷泉与古城遗址同在园内。",
+    "description": "日本三大庭园之一，回游式庭园的池泉、茶亭与假山四季皆有可观。冬日以绳索吊起的雪吊松最具辨识度，是北国雪景与庭园美学的结合；琴柱灯籠与霞池是经典取景点。园旁的金泽城公园与近江町市场、东茶屋街可步行串联成一日路线。从东京乘北陆新干线约两个半小时直达金泽。冬季园内路面可能结冰，请留意脚下安全。",
     "illustration": "kanazawa",
     "thumbnail": "",
     "gallery": [],
@@ -942,7 +1062,9 @@
     "tags": [
       "雪吊",
       "飞来峰",
-      "近江町市场"
+      "近江町市场",
+      "金泽城",
+      "东茶屋街"
     ],
     "themes": [
       "scenic"
@@ -952,17 +1074,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "One of Japan's Three Great Gardens; its signature is the rope-hung 'snow hangers' propping the pines in winter. The Kotoji lantern and castle remains stand together in the garden.",
-    "descriptionJa": "日本三名園の一つ。冬の雪吊り松が象徴的で、琴柱灯籠と城跡が園内に並びます。",
+    "descriptionEn": "One of Japan's Three Great Gardens, a strolling garden whose ponds, teahouses and artificial hills reward every season. Its signature is the winter 'yukitsuri' — ropes strung from tall poles like umbrellas to protect the pines from snow, a marriage of snowy-country practicality and garden aesthetics. The Kotoji lantern and Kasumigaike Pond are the classic photo spots. Adjacent Kanazawa Castle Park, the Omicho Market and the Higashi Chaya district link easily into a day's walk. The Hokuriku Shinkansen runs direct from Tokyo in about two and a half hours. In winter, garden paths can be icy — watch your step.",
+    "descriptionJa": "日本三名園の一つで、池泉・茶亭・築山が四季それぞれに見応えある回遊式庭園です。冬の雪吊りが象徴的で、傘状に張られた縄が松を雪から守る、北国ならではの庭園美学です。琴柱灯籠と霞ヶ池が定番の撮影スポット。隣接する金沢城公園、近江町市場、東茶屋街は徒歩で一日コースに組み合わせられます。東京から北陸新幹線で約2時間半の直結です。冬は園内が凍結することもあるので足元にご注意を。",
     "tagsEn": [
       "Snow hangers",
       "Kotoji lantern",
-      "Omicho Market"
+      "Omicho Market",
+      "Kanazawa Castle",
+      "Higashi Chaya"
     ],
     "tagsJa": [
       "雪吊り",
       "琴柱灯籠",
-      "近江町市場"
+      "近江町市場",
+      "金沢城",
+      "東茶屋街"
     ]
   },
   {
@@ -974,7 +1100,7 @@
     "latitude": 36.246,
     "longitude": 137.646,
     "category": "自然山岳",
-    "description": "梓川清流穿过穗高连峰的怀抱，河童桥是经典观景点。春季新绿与秋季红叶的山色在湖面投下倒影。",
+    "description": "海拔约1500米的山岳度假地，梓川清流穿过穗高连峰与烧岳的怀抱，河童桥是眺望穗高岳的经典观景点，大正池的晨雾与枯木倒影同样动人。春季新绿与秋季红叶是最佳季节，冬季封山（通常十一月中旬至四月下旬）。私家车禁止进入，需在泽渡或平汤等停车场换乘巴士。清晨的河童桥人少雾美，是摄影者最爱的时段。",
     "illustration": "kamikochi",
     "thumbnail": "",
     "gallery": [],
@@ -988,7 +1114,9 @@
     "tags": [
       "梓川",
       "穗高连峰",
-      "河童桥"
+      "河童桥",
+      "大正池",
+      "泽渡停车场"
     ],
     "themes": [
       "scenic"
@@ -998,17 +1126,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "The Azusa River runs clear through the embrace of the Hotaka peaks, with Kappabashi Bridge the classic viewpoint. Fresh spring green and autumn color reflect in the still water.",
-    "descriptionJa": "梓川の清流が穂高連峰の懐を流れ、河童橋が定番の展望点。春の新緑と秋の紅葉が静かな水面に映ります。",
+    "descriptionEn": "A mountain resort at about 1,500 meters, where the clear Azusa River runs through the embrace of the Hotaka peaks and Mt. Yakedake. Kappabashi Bridge is the classic viewpoint for the Hotaka range, and Taisho Pond's morning mist and sunken dead trees are equally haunting. Fresh spring green and autumn color are the best seasons; the valley closes to visitors in winter, usually from mid-November to late April. Private cars are not allowed — park at Sawando or Hirayu and take the shuttle bus. Early morning at Kappabashi, with fewer people and lingering mist, is a photographer's favorite hour.",
+    "descriptionJa": "標高約1500メートルの山岳リゾート。梓川の清流が穂高連峰と焼岳の懐を流れます。河童橋は穂高岳を望む定番の展望点で、大正池の朝霧と枯木のシルエットも印象的です。春の新緑と秋の紅葉がベストシーズンで、冬は例年11月中旬から4月下旬まで閉鎖されます。マイカー規制のため、沢渡や平湯の駐車場からシャトルバスを利用します。早朝の河童橋は人も少なく霧が美しく、写真家に人気の時間帯です。",
     "tagsEn": [
       "Azusa River",
       "Mt. Hotaka",
-      "Kappabashi Bridge"
+      "Kappabashi Bridge",
+      "Taisho Pond",
+      "Sawando parking"
     ],
     "tagsJa": [
       "梓川",
       "穂高連峰",
-      "河童橋"
+      "河童橋",
+      "大正池",
+      "沢渡駐車場"
     ]
   },
   {
@@ -1020,7 +1152,7 @@
     "latitude": 34.455,
     "longitude": 136.719,
     "category": "历史神社",
-    "description": "日本神社之宗，内宫的宇治桥与五十铃川在千年常绿林中每二十年以式年迁宫重建。",
+    "description": "日本神社之宗，内宫（皇大神宫）祭祀天照大神，宇治桥与五十铃川的清流在千年常绿林中静默流淌。每二十年的式年迁宫将殿宇依古法重建，传承千年的营造技艺。参道上的おかげ横丁与托福横丁保留江户至明治风情，赤福饼与伊势乌冬是必尝名物。从名古屋乘近铁特急约一个半小时可达。参拜路线通常先外宫后内宫，两地间有巴士连接。",
     "illustration": "ise",
     "thumbnail": "",
     "gallery": [],
@@ -1034,7 +1166,9 @@
     "tags": [
       "内宫",
       "五十铃川",
-      "式年迁宫"
+      "式年迁宫",
+      "托福横丁",
+      "近铁"
     ],
     "themes": [
       "scenic"
@@ -1044,17 +1178,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "The head shrine of Japanese Shinto; the Uji Bridge and the Isuzu River in the evergreen forest are rebuilt every twenty years in the Shikinen Sengu ritual.",
-    "descriptionJa": "日本神社界の総本山。常緑の森の中の宇治橋と五十鈴川は、20年ごとの式年遷宮で建て替わります。",
+    "descriptionEn": "The head shrine of Japanese Shinto. The Inner Shrine (Naiku) enshrines Amaterasu, the sun goddess, where the Uji Bridge and the clear Isuzu River flow quietly through centuries-old evergreen forest. Every twenty years, the Shikinen Sengu ritual rebuilds the sanctuary buildings by traditional methods, keeping the craft alive for over a millennium. The approach streets of Okage-yokocho preserve Edo-to-Meiji charm, with Akafuku mochi and Ise udon as the must-try treats. From Nagoya, the Kintetsu limited express takes about an hour and a half. The customary order is Outer Shrine first, then Inner, with buses linking the two.",
+    "descriptionJa": "日本神社界の総本山。内宮（皇大神宮）は天照大御神を祀り、宇治橋と五十鈴川の清流が常緑の森に静かに流れます。20年ごとの式年遷宮では伝統工法で社殿を建て替え、千年以上の技を受け継いでいます。参道のおかげ横丁は江戸から明治の情緒を残し、赤福餅と伊勢うどんが名物です。名古屋から近鉄特急で約1時間半。参拝は外宮から内宮の順が慣わしで、両宮の間はバスで結ばれています。",
     "tagsEn": [
       "Inner Shrine",
       "Isuzu River",
-      "Shikinen Sengu"
+      "Shikinen Sengu",
+      "Okage-yokocho",
+      "Kintetsu railway"
     ],
     "tagsJa": [
       "内宮",
       "五十鈴川",
-      "式年遷宮"
+      "式年遷宮",
+      "おかげ横丁",
+      "近鉄"
     ]
   },
   {
@@ -1066,7 +1204,7 @@
     "latitude": 33.673,
     "longitude": 135.889,
     "category": "自然瀑布",
-    "description": "落差 133 米的生瀑从青山崖壁直泻池中，青岸渡寺的三重塔与瀑布同框是熊野古道的经典构图。",
+    "description": "落差133米、日本屈指的巨瀑，一之瀑从青山崖壁直泻瀑潭，水声轰鸣、水雾扑面。青岸渡寺的三重塔与瀑布同框是熊野古道的经典构图，也是纪伊山地世界文化遗产的核心景观之一。从纪伊胜浦站乘巴士约半小时可达，可顺访那智大社与熊野那智参诣道。观瀑台离瀑潭很近，水雾较大，请留意相机与衣物防潮。",
     "illustration": "nachi",
     "thumbnail": "",
     "gallery": [],
@@ -1080,7 +1218,9 @@
     "tags": [
       "三重塔",
       "熊野古道",
-      "青岸渡寺"
+      "青岸渡寺",
+      "那智大社",
+      "纪伊胜浦"
     ],
     "themes": [
       "scenic"
@@ -1090,17 +1230,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "A 133-metre fall drops straight from the green cliff into the pool below. Seiganto-ji's three-story pagoda framed with the falls is the classic view of the Kumano Kodo pilgrimage.",
-    "descriptionJa": "落差133メートルの那智の滝が青山の崖から池へ直落します。青岸渡寺の三重塔と滝の同框は熊野古道の定番構図です。",
+    "descriptionEn": "One of Japan's mightiest falls, dropping 133 metres in a single leap from the green cliff into the pool below — the roar and spray reach you before the view does. Seiganto-ji's three-story pagoda framed with the falls is the classic composition of the Kumano Kodo pilgrimage and a core sight of the Kii Mountains World Heritage area. From Kii-Katsuura Station, a bus takes about half an hour, with Nachi Taisha shrine and the old pilgrimage trail nearby. The viewing platform sits close to the basin, so expect spray — protect your camera and clothes.",
+    "descriptionJa": "落差133メートルを一気に落とす日本屈指の名瀑。青山の崖から瀑壺へ直落し、その轟音と飛沫が先に迎えてくれます。青岸渡寺の三重塔と滝を収める構図は熊野古道の定番で、紀伊山地の世界遺産の中核的な景観です。紀伊勝浦駅からバスで約30分で、那智大社や熊野那智参詣道も併せて訪れられます。観瀑台は瀑壺に近く飛沫が多いので、カメラや服の防水にご注意を。",
     "tagsEn": [
       "Three-story pagoda",
       "Kumano Kodo",
-      "Seiganto-ji"
+      "Seiganto-ji",
+      "Nachi Taisha",
+      "Kii-Katsuura"
     ],
     "tagsJa": [
       "三重塔",
       "熊野古道",
-      "青岸渡寺"
+      "青岸渡寺",
+      "那智大社",
+      "紀伊勝浦"
     ]
   },
   {
@@ -1112,7 +1256,7 @@
     "latitude": 35.541,
     "longitude": 134.227,
     "category": "自然地形",
-    "description": "绵延约 16 公里的日本最大沙丘群，骆驼漫步与滑沙是招牌体验，远处大山常年积雪为沙漠添了背景。",
+    "description": "绵延约16公里的日本最大沙丘群，风纹沙脊与深达数十米的凹地展现沙漠般的地貌。骆驼漫步与滑沙是招牌体验，附近的沙之美术馆每年以不同国家的沙雕为主题办展。远处大山常年积雪，为沙海添了背景。从鸟取站乘巴士约20分钟可达。夏季沙面灼热、冬季海风凛冽，请备好防晒或防风衣物，穿不进沙的鞋最省心。",
     "illustration": "tottori",
     "thumbnail": "",
     "gallery": [],
@@ -1126,7 +1270,9 @@
     "tags": [
       "沙丘",
       "大山",
-      "沙之美术馆"
+      "沙之美术馆",
+      "骆驼漫步",
+      "鸟取站"
     ],
     "themes": [
       "scenic"
@@ -1136,17 +1282,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Japan's largest dune field stretches some 16 kilometres along the coast. Camel walks and sandboarding are signature experiences, with snow-capped Mt. Daisen watching from behind.",
-    "descriptionJa": "海岸沿いに約16キロ続く日本最大の砂丘群。ラクダ歩きやサンドボードが定番で、背後には雪を頂く大山が見えます。",
+    "descriptionEn": "Japan's largest dune field stretches some 16 kilometres along the coast, its wind-rippled ridges and deep hollows creating a desert-like landscape. Camel rides and sandboarding are the signature experiences, and the nearby Sand Museum exhibits elaborate sand sculpture art with a different country theme each year. Snow-capped Mt. Daisen watches from behind, a striking backdrop to the sea of sand. From Tottori Station, a bus takes about 20 minutes. In summer the sand burns hot and in winter the sea wind bites — bring sun protection or windproof layers, and closed shoes that keep the sand out.",
+    "descriptionJa": "海岸沿いに約16キロ続く日本最大の砂丘群。風紋の描く砂稜と深い凹地が砂漠のような地形を作ります。ラクダ乗りとサンドボードが定番の体験で、近くの砂の美術館では毎年異なる国をテーマにした砂像を展示します。背後には雪を頂く大山が見え、砂の海の背景となります。鳥取駅からバスで約20分。夏は砂が熱く、冬は海風が冷たいので、日焼け対策か防風着を。砂が入らない靴がおすすめです。",
     "tagsEn": [
       "Sand dunes",
       "Mt. Daisen",
-      "Sand Museum"
+      "Sand Museum",
+      "Camel rides",
+      "Tottori Station"
     ],
     "tagsJa": [
       "鳥取砂丘",
       "大山",
-      "砂の美術館"
+      "砂の美術館",
+      "ラクダ乗り",
+      "鳥取駅"
     ]
   },
   {
@@ -1158,7 +1308,7 @@
     "latitude": 34.483,
     "longitude": 134.185,
     "category": "海岸自然",
-    "description": "退潮时海面下浮现的沙洲小径连接大小岛屿，仅在干潮前后数小时出现。牵手走过，据信能幸福降临。",
+    "description": "退潮时海面下浮现的沙洲小径连接大小岛屿，仅在干潮前后数小时出现，牵手走过据信能获得幸福，是情侣的圣地。小豆岛还是日本橄榄栽培的发祥地，橄榄公园的风车与白墙希腊风建筑同样上镜；寒霞溪的溪谷缆车以秋色闻名。可从高松、冈山或姬路乘渡轮登岛，岛上巴士班次有限，租车或自驾更方便。行前务必查好当日潮汐时刻。",
     "illustration": "shodoshima",
     "thumbnail": "",
     "gallery": [],
@@ -1172,7 +1322,9 @@
     "tags": [
       "天使之路",
       "橄榄公园",
-      "寒霞溪"
+      "寒霞溪",
+      "渡轮",
+      "潮汐"
     ],
     "themes": [
       "scenic"
@@ -1182,17 +1334,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "At low tide a sandbar path emerges connecting the islands, visible only for a few hours around ebb tide. Legend says lovers who cross hand in hand will be blessed with happiness.",
-    "descriptionJa": "干潮時にだけ海面下から姿を現す砂州の小径で、引き潮の数時間だけ現れます。手をつないで渡ると幸せになるといわれます。",
+    "descriptionEn": "At low tide a sandbar path emerges from the sea, linking the small islands — visible only for a few hours around ebb tide. Legend says couples who cross it hand in hand will be blessed with happiness, making it a pilgrimage for lovers. Shodoshima is also the birthplace of olive cultivation in Japan: the windmill and whitewashed Mediterranean-style buildings of Olive Park are wonderfully photogenic, and the Kankakei gorge ropeway is famous for autumn color. Ferries run from Takamatsu, Okayama or Himeji; island buses are infrequent, so a rental car is the easiest way around. Be sure to check the day's tide table before you go.",
+    "descriptionJa": "干潮時にだけ海面から現れる砂州の小道が小島々をつなぎます。引き潮の前後数時間だけ姿を見せる、まぼろしの道です。手をつないで渡ると幸せになれるという言い伝えから、カップルの聖地となっています。小豆島は日本のオリーブ栽培発祥の地でもあり、オリーブ公園の風車と白壁の建物も写真映えします。寒霞渓のロープウェイは秋の紅葉で有名です。高松・岡山・姫路からフェリーで渡り、島内はバスが少ないためレンタカーが便利。訪問前に必ず潮見表を確認しましょう。",
     "tagsEn": [
       "Angel Road",
       "Olive Park",
-      "Kankakei Gorge"
+      "Kankakei Gorge",
+      "Ferry access",
+      "Tide schedule"
     ],
     "tagsJa": [
       "天使の散歩道",
       "オリーブ公園",
-      "寒霞渓"
+      "寒霞渓",
+      "フェリー",
+      "潮見表"
     ]
   },
   {
@@ -1203,8 +1359,8 @@
     "prefectureCode": 45,
     "latitude": 32.712,
     "longitude": 131.31,
-    "category": "自然峡谷",
-    "description": "火山熔岩冷却形成的 V 字峡谷，翡翠色的五濑川与真名井瀑布相接。划一只小船，在岩壁间看瀑成帘。",
+    "category": "自然地层",
+    "description": "阿苏火山熔岩冷却形成的V字峡谷，柱状节理的岩壁高达数十米，翡翠色的五濑川穿行其间，真名井瀑布从崖顶垂落如帘。租一只小船划到瀑布下仰望，是高千穗最经典的体验。附近的天岩户神社与天安河原是日本神话的舞台。从延冈站乘巴士约一个半小时可达。旺季租船排队较长，建议尽早抵达或避开周末。",
     "illustration": "takachiho",
     "thumbnail": "",
     "gallery": [],
@@ -1218,7 +1374,9 @@
     "tags": [
       "游船",
       "真名井瀑布",
-      "天岩户"
+      "天岩户",
+      "柱状节理",
+      "延冈"
     ],
     "themes": [
       "scenic"
@@ -1228,17 +1386,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "A V-shaped gorge cut through cooled lava rock, where the emerald Gokase River meets the Manai Falls. Paddle a small boat between the cliffs and gaze up at the falls like a curtain.",
-    "descriptionJa": "冷えた溶岩が刻んだV字峡谷。翡翠色の五ヶ瀬川と真名井の滝が出会います。小舟を漕いで岩壁の間から滝を眺めます。",
+    "descriptionEn": "A V-shaped gorge carved from cooled Aso lava, its columnar-jointed cliffs rising tens of metres above the emerald Gokase River, with Manai Falls dropping from the rim like a curtain. Renting a rowboat and drifting beneath the falls is the classic Takachiho experience. Nearby Amanoiwato Shrine and Amanoyasukawara are stages of Japan's founding myths. From Nobeoka Station, buses take about an hour and a half. Boat-rental queues grow long in peak season — arrive early or aim for a weekday.",
+    "descriptionJa": "阿蘇の溶岩が冷えてできたV字峡谷。柱状節理の岩壁が数十メートルそびえ、翡翠色の五ヶ瀬川が流れ、真名井の滝が縁から簾のように落ちます。貸しボートで滝の下まで漕ぎ、仰ぎ見るのが高千穂の定番体験です。近くの天岩戸神社と天安河原は日本神話の舞台です。延岡駅からバスで約1時間半。繁忙期はボートの待ち時間が長くなるため、早めの到着か平日狙いがおすすめです。",
     "tagsEn": [
       "Rowboat",
       "Manai Falls",
-      "Amanoiwato"
+      "Amanoiwato",
+      "Columnar cliffs",
+      "Nobeoka"
     ],
     "tagsJa": [
       "貸しボート",
       "真名井の滝",
-      "天岩戸"
+      "天岩戸",
+      "柱状節理",
+      "延岡"
     ]
   },
   {
@@ -1250,7 +1412,7 @@
     "latitude": 32.806,
     "longitude": 130.707,
     "category": "城堡与吉祥物",
-    "description": "黑墙白檐的熊本城是日本三大名城之一，县吉祥物熊本熊以红腮与圆耳风靡全国，在熊本市内随处可见。",
+    "description": "黑墙白檐的熊本城是日本三大名城之一，2016年地震后部分石垣与建筑受损，修复工程持续推进中，特设的参观通道可近距离观看修复现场，别具意义。县吉祥物熊本熊以红腮与圆耳风靡全国，在熊本市内的商店与车站随处可见其身影。从博多乘新干线约半小时可达熊本站。城内坡道与石阶较多，且修复区域可能调整开放范围，行前请查询官方最新信息。",
     "illustration": "kumamoto",
     "thumbnail": "",
     "gallery": [],
@@ -1264,7 +1426,9 @@
     "tags": [
       "熊本熊",
       "熊本城",
-      "武士之城"
+      "武士之城",
+      "修复参观",
+      "新干线"
     ],
     "themes": [
       "scenic"
@@ -1274,17 +1438,21 @@
       "license": "致敬性描绘 kumamon",
       "url": ""
     },
-    "descriptionEn": "Kumamoto Castle, with its black walls and white trim, is one of Japan's three great castles. Prefectural mascot Kumamon — round ears and red cheeks — is famous nationwide and all over the city.",
-    "descriptionJa": "黒壁白檐の熊本城は日本三大名城の一つ。県のマスコット・くまモンは丸い耳と赤い頬で全国的に人気があり、市内至る所で見かけます。",
+    "descriptionEn": "Kumamoto Castle, with its black walls and white trim, is one of Japan's three great castles. The 2016 earthquakes damaged parts of its stone walls and buildings, and restoration is ongoing — the special walkway lets you view the repair work up close, a moving sight in its own right. Prefectural mascot Kumamon, with his round ears and red cheeks, is beloved nationwide and appears all over the city's shops and stations. From Hakata, the shinkansen reaches Kumamoto in about half an hour. The castle grounds involve many slopes and stone steps, and open areas may change with the restoration — check the official site for the latest information.",
+    "descriptionJa": "黒壁に白い漆喰の熊本城は日本三大名城の一つです。2016年の地震で石垣や建物の一部が被災し、復旧工事が続いています。特設の見学通路から修復の様子を間近に見られるのは、この城ならではの経験です。県のマスコット・くまモンは丸い耳と赤い頬で全国的に人気で、市内の店や駅のあちこちで見かけます。博多から新幹線で約30分。城内は坂と石段が多く、復旧に伴い見学範囲が変わることもあるため、最新情報を公式サイトで確認しましょう。",
     "tagsEn": [
       "Kumamon",
       "Kumamoto Castle",
-      "Samurai castle"
+      "Samurai castle",
+      "Restoration viewing",
+      "Shinkansen access"
     ],
     "tagsJa": [
       "くまモン",
       "熊本城",
-      "武士の城"
+      "武士の城",
+      "復旧見学",
+      "新幹線"
     ]
   },
   {
@@ -1296,7 +1464,7 @@
     "latitude": 33.284,
     "longitude": 131.496,
     "category": "温泉街",
-    "description": "泉源数量与涌出量居日本首位。海地狱的钴蓝温泉与血池地狱的朱红池水蒸汽缭绕，是别府的地狱巡礼。",
+    "description": "泉源数量与涌出量居日本首位的温泉之都，全城蒸汽升腾，别具一格。海地狱的钴蓝池水与血池地狱的朱红热泥是「地狱巡礼」的代表作，白池地狱与鬼石坊主地狱等各具奇观；铁轮地区的砂蒸浴让人埋进热砂中出汗放松。从博多乘特急「音速」约两小时，或从大分机场乘巴士直达。地狱温泉水温极高，请勿触碰池水，带孩子的旅人请留意安全。",
     "illustration": "beppu",
     "thumbnail": "",
     "gallery": [],
@@ -1310,7 +1478,9 @@
     "tags": [
       "地狱温泉",
       "海地狱",
-      "砂蒸浴"
+      "砂蒸浴",
+      "血池地狱",
+      "铁轮"
     ],
     "themes": [
       "scenic"
@@ -1320,17 +1490,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Beppu has Japan's greatest number and volume of hot springs. The cobalt Umi Jigoku and vermilion Chinoike Jigoku steam on the famous 'hell tour'.",
-    "descriptionJa": "源泉数と湧出量で日本一の別府。海地獄のコバルトブルーと血の池地獄の朱い池が蒸気を上げ、「地獄めぐり」の舞台です。",
+    "descriptionEn": "Japan's hot-spring capital, first in the country for both the number of springs and the volume of hot water — steam rises across the whole city. The cobalt Umi Jigoku and the vermilion Chinoike Jigoku are the stars of the famous 'hell tour', with the milky Shiraike and the bubbling Oniishibozu each offering their own spectacle. In the Kannawa district, you can be buried in naturally heated sand for a unique sand-bath. From Hakata, the Sonic limited express takes about two hours, and buses run direct from Oita Airport. The hell ponds are scalding — never touch the water, and keep a close eye on children.",
+    "descriptionJa": "源泉数と湧出量ともに日本一の温泉都市で、街全体に湯けむりが立ちのぼります。コバルトブルーの海地獄と朱い血の池地獄は「地獄めぐり」の代表格で、白池地獄や鬼石坊主地獄もそれぞれ奇妙な光景を見せてくれます。鉄輪では天然の熱砂に埋まる砂蒸し風呂が人気です。博多から特急ソニックで約2時間、大分空港から直行バスも出ています。地獄の湯は非常に高温なので絶対に触れず、お子様連れの方は十分ご注意ください。",
     "tagsEn": [
       "Hell springs",
       "Umi Jigoku",
-      "Sand baths"
+      "Sand baths",
+      "Chinoike Jigoku",
+      "Kannawa"
     ],
     "tagsJa": [
       "地獄温泉",
       "海地獄",
-      "砂蒸し"
+      "砂蒸し",
+      "血の池地獄",
+      "鉄輪"
     ]
   },
   {
@@ -1342,7 +1516,7 @@
     "latitude": 31.584,
     "longitude": 130.657,
     "category": "自然火山",
-    "description": "鹿儿岛湾中央仍在喷发的活火山，喷烟与熔岩流是日常风景。轮渡十五分钟即可登岛，遇上樱岛萝卜的话个头惊人。",
+    "description": "鹿儿岛湾中央仍在活动的活火山，喷烟与火山灰是鹿儿岛人的日常风景，锦江湾对岸望去即是经典构图。轮渡约十五分钟登岛，岛上有熔岩海岸散步道、足汤与汤之平展望所，可近观火山口方向。樱岛萝卜与小蜜柑是岛上名物。火山活动状况随时可能变化，行前请确认最新的喷火警戒级别与限制区域，火山灰日建议佩戴口罩。",
     "illustration": "sakurajima",
     "thumbnail": "",
     "gallery": [],
@@ -1356,7 +1530,9 @@
     "tags": [
       "活火山",
       "樱岛渡轮",
-      "锦江湾"
+      "锦江湾",
+      "汤之平展望所",
+      "足汤"
     ],
     "themes": [
       "scenic"
@@ -1366,17 +1542,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "A still-erupting volcano in the middle of Kagoshima Bay, where ash plumes and lava flows are everyday scenery. A 15-minute ferry reaches the island — and try the giant Sakurajima radishes.",
-    "descriptionJa": "鹿児島湾の真ん中で今も噴火する活火山。噴煙と溶岩流は日常の風景で、フェリーで15分。巨大な桜島大根も名物です。",
+    "descriptionEn": "A still-active volcano in the middle of Kagoshima Bay — ash plumes and drifting volcanic dust are part of daily life here, and the view across Kinko Bay from Kagoshima is the classic shot. A ferry of about fifteen minutes reaches the island, where lava-coast walking paths, free foot baths and the Yunohira lookout await. The giant Sakurajima radish and tiny komikan oranges are local specialties. Volcanic activity can change at any time — check the current eruption alert level and restricted areas before visiting, and consider a mask on ash-heavy days.",
+    "descriptionJa": "鹿児島湾の真ん中で今も活動を続ける活火山。噴煙と降灰は鹿児島っ子の日常の風景で、錦江湾を隔てて望む姿が定番の構図です。フェリーで約15分の渡島で、溶岩海岸の遊歩道、無料の足湯、湯之平展望所があります。桜島大根と小みかんは島の名物です。火山活動は状況が変わるため、訪問前に最新の噴火警戒レベルと立入制限区域を確認し、降灰の日にはマスクがあると安心です。",
     "tagsEn": [
       "Active volcano",
       "Sakurajima Ferry",
-      "Kinko Bay"
+      "Kinko Bay",
+      "Yunohira lookout",
+      "Foot bath"
     ],
     "tagsJa": [
       "活火山",
       "桜島フェリー",
-      "錦江湾"
+      "錦江湾",
+      "湯之平展望所",
+      "足湯"
     ]
   },
   {
@@ -1388,7 +1568,7 @@
     "latitude": 24.341,
     "longitude": 124.156,
     "category": "海岛自然",
-    "description": "八重山诸岛的门户，川平湾的祖母绿海水与珊瑚礁闻名。登岛望向西表岛的原始丛林，是南国离岛的据点。",
+    "description": "八重山诸岛的门户，川平湾的祖母绿海水与珊瑚礁闻名全日本，虽禁止游泳，但玻璃底船可观赏海底珊瑚与热带鱼。岛上还有米原的原始红树林与御神崎的日落灯塔，登岛望向西表岛的原始丛林轮廓。从那霸乘飞机约一小时，也有直航班机从本州各大城市抵达。紫外线极强，浮潜请选择有向导的正规行程，并注意保护珊瑚礁。",
     "illustration": "ishigaki",
     "thumbnail": "",
     "gallery": [],
@@ -1402,7 +1582,9 @@
     "tags": [
       "川平湾",
       "西表岛",
-      "珊瑚礁"
+      "珊瑚礁",
+      "玻璃底船",
+      "八重山"
     ],
     "themes": [
       "scenic"
@@ -1412,17 +1594,21 @@
       "license": "Original",
       "url": ""
     },
-    "descriptionEn": "Gateway to the Yaeyama Islands; Kabira Bay's emerald sea and coral reefs are famed. From here, look across to the primeval jungle of Iriomote Island.",
-    "descriptionJa": "八重山諸島の玄関口。川平湾のエメラルド色の海とサンゴ礁が有名で、西表島の原始林を望む南の島々の拠点です。",
+    "descriptionEn": "Gateway to the Yaeyama Islands. Kabira Bay's emerald water and coral reefs are among the most famous seascapes in Japan — swimming is not allowed, but glass-bottom boats reveal the coral and tropical fish below. The island also offers the primeval mangroves of Yonehara, the sunset lighthouse of Cape Uganzaki, and views across to the jungle silhouette of Iriomote. Flights from Naha take about an hour, with direct services from major cities on the mainland. The sun is intense — for snorkeling, choose a properly guided tour and take care not to damage the coral.",
+    "descriptionJa": "八重山諸島の玄関口。川平湾のエメラルドの海とサンゴ礁は日本で最も有名な海景の一つです。遊泳は禁止されていますが、グラスボートでサンゴと熱帯魚を観察できます。島には米原の原生マングローブ、御神崎の灯台と夕日、そして西表島のジャングルのシルエットを望む景色があります。那覇から飛行機で約1時間、本州から直行便もあります。日差しが非常に強いため、シュノーケルはガイド付きのツアーを選び、サンゴ礁を傷つけないようご注意ください。",
     "tagsEn": [
       "Kabira Bay",
       "Iriomote Island",
-      "Coral reefs"
+      "Coral reefs",
+      "Glass-bottom boat",
+      "Yaeyama Islands"
     ],
     "tagsJa": [
       "川平湾",
       "西表島",
-      "サンゴ礁"
+      "サンゴ礁",
+      "グラスボート",
+      "八重山諸島"
     ]
   }
 ]

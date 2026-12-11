@@ -755,6 +755,11 @@ export const CATEGORY_I18N: Record<string, Record<Locale, string>> = {
     de: 'Schlucht', fr: 'Gorge', es: 'Garganta', pt: 'Garganta',
     ar: 'وادٍ ضيق', ko: '협곡', it: 'Gola', ru: 'Ущелье', th: 'หุบเขา',
   },
+  自然地层: {
+    zh: '自然地层', en: 'Natural Formations', ja: '地層',
+    de: 'Gesteinsformationen', fr: 'Formations naturelles', es: 'Formaciones naturales', pt: 'Formações naturais',
+    ar: 'تكوينات طبيعية', ko: '지층', it: 'Formazioni naturali', ru: 'Природные образования', th: 'ธรณีสัณฐานธรรมชาติ',
+  },
   自然火山: {
     zh: '自然火山', en: 'Volcano', ja: '火山',
     de: 'Vulkan', fr: 'Volcan', es: 'Volcán', pt: 'Vulcão',

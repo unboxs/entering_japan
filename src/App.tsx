@@ -9,6 +9,7 @@ import { UI, LOCALES_ORDER, LOCALE_NAMES, THEME_I18N, detectLocale, localizedCat
 import type { UIStrings } from './i18n/dict';
 import type { Locale } from './data/types';
 import { localizedDescription, localizedName, localizedTags } from './data/types';
+import { localizedRegionIntro } from './lib/regionIntro';
 import { fetchAllWeather, weatherByPrefecture } from './lib/weather';
 import type { Condition, SpotWeather } from './lib/weather';
 import themes from './data/themes.json';
@@ -316,6 +317,11 @@ export default function App() {
               )}
             </div>
             </div>
+            <p className="region-intro">
+              {activeRegion === 'all'
+                ? t.introBody
+                : localizedRegionIntro(activeRegion, locale)}
+            </p>
             <h3>
               {t.spotListTitle}（{visibleSpots.length}）
             </h3>

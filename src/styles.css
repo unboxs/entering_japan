@@ -32,6 +32,18 @@ body {
   height: 100dvh;
 }
 
+/* ---------- 区域简介 ---------- */
+.region-intro {
+  margin: 10px 2px 12px;
+  padding: 10px 14px;
+  border-inline-start: 3px solid var(--line);
+  background: var(--card);
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.7;
+  border-radius: 6px;
+}
+
 /* ---------- 顶栏 ---------- */
 .topbar {
   display: flex;

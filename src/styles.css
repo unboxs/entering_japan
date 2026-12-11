@@ -592,17 +592,203 @@ body {
 
 /* ---------- 窄屏 ---------- */
 @media (max-width: 880px) {
+  /* iPhone 安全区：仅窄屏生效，桌面保持原样 */
+  .app {
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    overflow: hidden;
+  }
+  .topbar {
+    padding: 8px 12px 6px;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  .topbar > div:first-child {
+    min-width: 0;
+    flex: 1 1 auto;
+  }
   .topbar h1 {
-    font-size: 23px;
+    font-size: 17px;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
+  .topbar h1 .en {
+    margin-left: 8px;
+    letter-spacing: 0.12em;
+  }
+  .subtitle,
+  .hint {
+    display: none;
+  }
+  .topbar-right {
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+  .theme-chip {
+    font-size: 11px;
+    padding: 4px 8px;
+    white-space: nowrap;
+  }
+  .lang-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
   .layout {
-    grid-template-columns: 1fr;
-    grid-template-rows: minmax(0, 1fr) auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 8px 6px;
+    min-height: 0;
   }
+  /* 地图占满剩余空间，不再有固定最小高度 */
+  .map-panel {
+    flex: 1 1 auto;
+    min-height: 0;
+    border-radius: 12px;
+  }
+  /* 信息区在地图下方独立滚动，绝不叠在地图上 */
   .side {
-    max-height: 42dvh;
+    flex: 0 0 auto;
+    height: 34dvh;
+    max-height: 34dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0 2px 4px 0;
+  }
+  .intro-card,
+  .detail-card {
+    padding: 12px;
+    border-radius: 12px;
+  }
+  .detail-illus {
+    max-height: 110px;
+  }
+  .spot-list h3 {
+    margin: 0 2px 6px;
+  }
+
+  .credits {
+    padding: 3px 10px 5px;
+    font-size: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* 天气窗口收小，不挡主要插画 */
+  .weather-window {
+    top: 8px;
+    right: 8px;
+    padding: 5px 9px 6px;
+    border-radius: 10px;
+    min-width: 0;
+    max-width: 46%;
+  }
+  .weather-window-title {
+    font-size: 10px;
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .weather-window svg {
+    width: 20px;
+    height: 20px;
+  }
+  .weather-temp {
+    font-size: 17px;
+  }
+  .weather-cond {
+    font-size: 11px;
+  }
+  .weather-window-meta {
+    font-size: 9.5px;
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .effects-toggle {
+    margin-top: 5px;
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  .pref-chip {
+    top: 8px;
+    left: 8px;
+    padding: 4px 10px;
+    font-size: 12.5px;
+    max-width: 40%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .pref-chip span {
+    font-size: 10px;
+  }
+
+  .zoom-controls {
+    right: 8px;
+    bottom: 8px;
+    gap: 6px;
+  }
+  .zoom-controls button {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
+  .zoom-level {
+    left: 8px;
+    bottom: 8px;
+    font-size: 11px;
+  }
+}
+
+/* 极窄手机：隐藏主题标签，保住标题与语言切换 */
+@media (max-width: 480px) {
+  .theme-chip {
+    display: none;
+  }
+}
+
+/* 手机横屏（高度很矮）：改回左右排列，地图与信息区并排 */
+@media (max-width: 880px) and (max-height: 520px) {
+  .layout {
+    flex-direction: row;
   }
   .map-panel {
-    min-height: 320px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .side {
+    flex: 0 0 300px;
+    width: 300px;
+    height: auto;
+    max-height: none;
+  }
+  .credits {
+    padding: 1px 10px 3px;
+  }
+}
+
+/* 触屏窄屏：无稳定悬停，隐藏悬停提示（详情区已含同样信息），关闭按钮加大到可点。
+   桌面宽度窗口即使支持触摸，也保留原悬停提示与关闭按钮样式。 */
+@media (pointer: coarse) and (max-width: 880px) {
+  .spot-tooltip {
+    display: none;
+  }
+  .close-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 }

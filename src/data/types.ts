@@ -11,6 +11,12 @@ export interface LocaleEntry {
   name?: string;
   description?: string;
   tags?: string[];
+  /** 亮点列表（可选，便于旅人快速了解核心看点） */
+  highlights?: string[];
+  /** 最佳到访季节（可选） */
+  bestSeason?: string;
+  /** 交通方式说明（可选） */
+  access?: string;
 }
 
 export interface Attraction {
@@ -91,6 +97,12 @@ export interface Airport {
   prefectureCode: number; // JIS X 0401 都道府县代码 1–47
   latitude: number;
   longitude: number;
+  /** 是否国际机场（可选，用于面板展示与标记样式） */
+  intl?: boolean;
+  /** 门户机场（略大标记）或地区机场 */
+  role?: 'gateway' | 'regional';
+  /** 附近景区 id 列表（可选，机场面板中展示） */
+  nearbySpotIds?: string[];
 }
 
 export function localizedAirportName(a: Airport, locale: Locale): string {
@@ -100,6 +112,20 @@ export function localizedAirportName(a: Airport, locale: Locale): string {
   if (locale === 'en') return a.nameEn;
   if (locale === 'zh') return a.name;
   return a.nameEn || a.name;
+}
+
+/** 亮点列表（未提供时返回空数组） */
+export function localizedHighlights(a: Attraction, locale: Locale): string[] {
+  return spotEntry(a, locale)?.highlights ?? [];
+}
+
+/** 单字段读取（bestSeason / access），未提供时返回空字符串 */
+export function localizedField(
+  a: Attraction,
+  locale: Locale,
+  field: 'bestSeason' | 'access',
+): string {
+  return spotEntry(a, locale)?.[field] ?? '';
 }
 
 /** 主题地图配置（架构预留）：当前仅 scenic 一个主题，切换 UI 暂不实现。 */

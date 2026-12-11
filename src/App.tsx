@@ -1,14 +1,14 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { attractions, prefectures } from './lib/geo';
 import { REGION_ORDER, regionOfSpot } from './lib/regions';
 import type { RegionTab } from './lib/regions';
 import { JapanMap } from './components/JapanMap';
 import { IllustrationScene } from './components/Illustration';
 import { WeatherIcon } from './components/WeatherEffects';
-import { UI, LOCALES_ORDER, LOCALE_NAMES, THEME_I18N, detectLocale, localizedCategory, localizedRegion } from './i18n/dict';
+import { UI, LOCALES_ORDER, LOCALE_NAMES, THEME_I18N, detectLocale, localizedCategory, localizedRegion, LANG_SELECT_LABEL, DETAIL_BTN_I18N, LOCALE_BCP47 } from './i18n/dict';
 import type { UIStrings } from './i18n/dict';
 import type { Locale } from './data/types';
-import { localizedDescription, localizedName, localizedTags } from './data/types';
+import { localizedDescription, localizedName, localizedTags, localizedHighlights, localizedField } from './data/types';
 import { localizedRegionIntro } from './lib/regionIntro';
 import { fetchAllWeather, weatherByPrefecture } from './lib/weather';
 import type { Condition, SpotWeather } from './lib/weather';
@@ -16,17 +16,16 @@ import themes from './data/themes.json';
 
 const prefOf = (code: number) => prefectures.find((p) => p.code === code);
 
+const META_LABELS: Record<string, { bestSeason: string; access: string }> = {
+  zh: { bestSeason: '最佳季节：', access: '交通方式：' },
+  en: { bestSeason: 'Best season: ', access: 'Access: ' },
+  ja: { bestSeason: 'ベストシーズン：', access: 'アクセス：' },
+};
+
 function condLabel(t: UIStrings, c: Condition): string {
   return c === 'clear' ? t.condClear : c === 'partly' ? t.condPartly : c === 'cloudy' ? t.condCloudy
   : c === 'fog' ? t.condFog : c === 'rain' ? t.condRain : c === 'snow' ? t.condSnow : t.condThunder;
 }
-
-/* 手机端「详情」按钮文案（桌面端不显示该按钮） */
-const DETAIL_BTN: Record<Locale, string> = {
-  zh: '详情', en: 'Details', ja: '詳細',
-  de: 'Details', fr: 'Détails', es: 'Detalles', pt: 'Detalhes',
-  ar: 'التفاصيل', ko: '상세', it: 'Dettagli', ru: 'Подробнее', th: 'รายละเอียด',
-};
 
 /* SEO：各语言的基础标题与描述（选中景区时动态拼接，见下方 useEffect） */
 const BASE_TITLE: Record<Locale, string> = {
@@ -63,9 +62,17 @@ export default function App() {
   const [focusNonce, setFocusNonce] = useState(0);
   const [locale, setLocale] = useState<Locale>(() => detectLocale());
   const [weatherById, setWeatherById] = useState<Record<string, SpotWeather>>({});
-  const [effectsOn, setEffectsOn] = useState(true);
+  /* Suggestion 12：系统开启「减少动态效果」时，天气特效默认关闭 */
+  const [effectsOn, setEffectsOn] = useState<boolean>(
+    () =>
+      typeof window === 'undefined' ||
+      !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches,
+  );
   const [activeRegion, setActiveRegion] = useState<RegionTab>('all');
   const [drawerOpen, setDrawerOpen] = useState(false);
+  /* Suggestion 31：抽屉焦点圈定 */
+  const drawerCloseRef = useRef<HTMLButtonElement | null>(null);
+  const lastFocusedRef = useRef<HTMLElement | null>(null);
   const [airportsOn, setAirportsOn] = useState(true);
 
   const t = UI[locale];
@@ -77,7 +84,7 @@ export default function App() {
       : attractions.filter((a) => regionOfSpot(a) === activeRegion);
 
   useEffect(() => {
-    document.documentElement.lang = locale === 'zh' ? 'zh-CN' : locale;
+    document.documentElement.lang = LOCALE_BCP47[locale];
     document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr';
     try {
       localStorage.setItem('atlas-lang', locale);
@@ -118,6 +125,16 @@ export default function App() {
     }
   }, [selectedId]);
 
+  /* Suggestion 4 / 52：监听 hashchange，支持前进/后退与外部 #spot= 深链 */
+  useEffect(() => {
+    const onHashChange = () => {
+      const m = /[#&]spot=([A-Za-z0-9_-]+)/.exec(window.location.hash);
+      if (m && attractions.some((a) => a.id === m[1])) setSelectedId(m[1]);
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
   useEffect(() => {
     let alive = true;
     fetchAllWeather(attractions)
@@ -132,14 +149,41 @@ export default function App() {
     };
   }, []);
 
+  /* Suggestion 31：抽屉焦点圈定 —— 打开时聚焦关闭按钮、Tab 循环、锁定背景滚动，关闭时恢复焦点 */
   useEffect(() => {
     if (!drawerOpen) return;
+    lastFocusedRef.current = document.activeElement as HTMLElement | null;
+    document.body.style.overflow = 'hidden';
+    drawerCloseRef.current?.focus();
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setDrawerOpen(false);
+      if (e.key === 'Escape') {
+        setDrawerOpen(false);
+        return;
+      }
+      if (e.key !== 'Tab') return;
+      const drawer = document.querySelector('.detail-drawer');
+      if (!drawer) return;
+      const focusables = Array.from(
+        drawer.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), select, input, textarea, [tabindex]:not([tabindex="-1"])',
+        ),
+      );
+      if (focusables.length === 0) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
     };
     window.addEventListener('keydown', onKey);
     return () => {
       window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = '';
+      lastFocusedRef.current?.focus?.();
     };
   }, [drawerOpen]);
 
@@ -148,11 +192,24 @@ export default function App() {
     setFocusNonce((n) => n + 1);
   };
 
+  /* Suggestion 1 / 3 / 53：切换语言时以 replaceState 写入 ?lang=，并保留 #spot= 深链 */
+  const changeLocale = (loc: Locale) => {
+    setLocale(loc);
+    const params = new URLSearchParams(window.location.search);
+    params.set('lang', loc);
+    window.history.replaceState(
+      null,
+      '',
+      `${window.location.pathname}?${params.toString()}${window.location.hash}`,
+    );
+  };
+
   /* 详情卡内容：桌面端显示在右侧栏顶部；手机端通过底部抽屉显示 */
   const detailCard = selected ? (
     <article className="detail-card">
       <button
         type="button"
+        ref={drawerCloseRef}
         className="close-btn"
         onClick={() => {
           setSelectedId(null);
@@ -176,10 +233,29 @@ export default function App() {
       </p>
       <h2>
         {localizedName(selected, locale)}
-        <span className="ja">{selected.nameJa}</span>
-        <span className="en-sm">{selected.nameEn}</span>
+        <span className="ja" lang="ja">{selected.nameJa}</span>
+        <span className="en-sm" lang="en">{selected.nameEn}</span>
       </h2>
       <p className="detail-desc">{localizedDescription(selected, locale)}</p>
+      {localizedHighlights(selected, locale).length > 0 && (
+        <ul className="detail-highlights">
+          {localizedHighlights(selected, locale).map((h) => (
+            <li key={h}>{h}</li>
+          ))}
+        </ul>
+      )}
+      {localizedField(selected, locale, 'bestSeason') && (
+        <p className="detail-meta">
+          <strong>{META_LABELS[locale]?.bestSeason ?? META_LABELS.en.bestSeason}</strong>
+          {localizedField(selected, locale, 'bestSeason')}
+        </p>
+      )}
+      {localizedField(selected, locale, 'access') && (
+        <p className="detail-meta">
+          <strong>{META_LABELS[locale]?.access ?? META_LABELS.en.access}</strong>
+          {localizedField(selected, locale, 'access')}
+        </p>
+      )}
       <ul className="tags">
         {localizedTags(selected, locale).map((tag) => (
           <li key={tag}>{tag}</li>
@@ -249,8 +325,8 @@ export default function App() {
           <select
             className="lang-select"
             value={locale}
-            onChange={(e) => setLocale(e.target.value as Locale)}
-            aria-label="Language"
+            onChange={(e) => changeLocale(e.target.value as Locale)}
+            aria-label={LANG_SELECT_LABEL[locale]}
           >
             {LOCALES_ORDER.map((loc) => (
               <option key={loc} value={loc}>
@@ -281,7 +357,8 @@ export default function App() {
         </section>
 
         <aside className="side">
-          {detailCard}
+          {/* Suggestion 37：手机端抽屉打开时不再重复渲染侧栏详情卡 */}
+          {!drawerOpen && detailCard}
 
           <nav className="spot-list" aria-label={t.navSpots}>
             <div className="list-head">
@@ -291,9 +368,11 @@ export default function App() {
                   key={r}
                   type="button"
                   role="tab"
+                  id={`region-tab-${r}`}
                   data-region={r}
                   className={activeRegion === r ? 'region-tab active' : 'region-tab'}
                   aria-selected={activeRegion === r}
+                  aria-controls="spot-panel"
                   onClick={() => setActiveRegion(r)}
                 >
                   {r === 'all' ? t.regionAll : localizedRegion(r, locale)}
@@ -309,7 +388,7 @@ export default function App() {
                     className="mobile-detail-btn"
                     onClick={() => setDrawerOpen(true)}
                   >
-                    {DETAIL_BTN[locale]}
+                    {DETAIL_BTN_I18N[locale]}
                   </button>
                 </>
               ) : (
@@ -317,6 +396,11 @@ export default function App() {
               )}
             </div>
             </div>
+            <div
+              id="spot-panel"
+              role="tabpanel"
+              aria-labelledby={`region-tab-${activeRegion}`}
+            >
             <p className="region-intro">
               {activeRegion === 'all'
                 ? t.introBody
@@ -328,11 +412,14 @@ export default function App() {
             {visibleSpots.map((a) => {
               const w = weatherById[a.id];
               return (
-                <button
+                <a
                   key={a.id}
-                  type="button"
+                  href={`#spot=${a.id}`}
                   className={a.id === selectedId ? 'spot-item active' : 'spot-item'}
-                  onClick={() => focusSpot(a.id)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    focusSpot(a.id);
+                  }}
                 >
                   <span className="spot-item-head">
                     <span className="spot-item-name">
@@ -348,9 +435,10 @@ export default function App() {
                   <span className="spot-item-meta">
                     {prefOf(a.prefectureCode)?.name} · {localizedCategory(a.category, locale)}
                   </span>
-                </button>
+                </a>
               );
             })}
+            </div>
           </nav>
         </aside>
       </main>

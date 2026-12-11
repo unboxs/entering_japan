@@ -1,0 +1,3 @@
+# Cloudflare Pages 重定向规则
+# 旧版 og:image 引用（og-image.svg）→ PNG 版本
+/og-image.svg /og-image.png 301

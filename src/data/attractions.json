@@ -49,7 +49,42 @@
       "さっぽろテレビ塔",
       "藻岩山の夜景",
       "新千歳空港"
-    ]
+    ],
+    "i18n": {
+      "zh": {
+        "highlights": [
+          "大通公园雪祭主会场",
+          "札幌电视塔展望台",
+          "藻岩山缆车夜景",
+          "狸小路商店街",
+          "汤咖喱与味噌拉面"
+        ],
+        "bestSeason": "2月（雪祭）与6–8月（凉爽夏季）",
+        "access": "新千岁机场乘JR快速列车约40分钟至札幌站"
+      },
+      "en": {
+        "highlights": [
+          "Odori Park, main Snow Festival site",
+          "Sapporo TV Tower observation deck",
+          "Mt. Moiwa ropeway night view",
+          "Tanukikoji shopping street",
+          "Soup curry and miso ramen"
+        ],
+        "bestSeason": "February (Snow Festival) and June–August (mild summer)",
+        "access": "About 40 minutes by JR rapid train from New Chitose Airport to Sapporo Station"
+      },
+      "ja": {
+        "highlights": [
+          "大通公園（雪まつり会場）",
+          "さっぽろテレビ塔の展望台",
+          "藻岩山ロープウェイの夜景",
+          "狸小路商店街",
+          "スープカレーと味噌ラーメン"
+        ],
+        "bestSeason": "2月（雪まつり）と6〜8月（涼しい夏）",
+        "access": "新千歳空港からJR快速で札幌駅まで約40分"
+      }
+    }
   },
   {
     "id": "furano",
@@ -101,7 +136,39 @@
       "十勝岳",
       "ファーム富田",
       "スキーリゾート"
-    ]
+    ],
+    "i18n": {
+      "zh": {
+        "highlights": [
+          "富田农场薰衣草田",
+          "四季彩之丘花田",
+          "十胜岳连峰展望",
+          "冬季粉雪滑雪场"
+        ],
+        "bestSeason": "6月下旬–8月上旬（薰衣草），12–3月（滑雪）",
+        "access": "札幌乘JR或巴士约2小时；多数旅人自驾串联美瑛"
+      },
+      "en": {
+        "highlights": [
+          "Farm Tomita lavender fields",
+          "Shikisai-no-Oka flower hills",
+          "Views of the Tokachidake range",
+          "Winter powder-snow skiing"
+        ],
+        "bestSeason": "Late June–early August (lavender); December–March (skiing)",
+        "access": "About 2 hours from Sapporo by JR train or bus; most travelers rent a car to combine with Biei"
+      },
+      "ja": {
+        "highlights": [
+          "ファーム富田のラベンダー畑",
+          "四季彩の丘",
+          "十勝岳連峰の眺望",
+          "冬のパウダースキー"
+        ],
+        "bestSeason": "6月下旬〜8月上旬（ラベンダー）、12〜3月（スキー）",
+        "access": "札幌からJRかバスで約2時間。美瑛と合わせてレンタカー利用が多い"
+      }
+    }
   },
   {
     "id": "matsushima",

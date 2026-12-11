@@ -6,11 +6,15 @@
   --shu: #c8543f;
   --line: #ddd2ba;
   --serif: 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
-  --sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Naskh Arabic', 'Segoe UI', Tahoma, system-ui, sans-serif;
 }
 
 * {
   box-sizing: border-box;
+}
+:focus-visible {
+  outline: 2px solid #33524e;
+  outline-offset: 2px;
 }
 html,
 body,
@@ -30,6 +34,18 @@ body {
   display: flex;
   flex-direction: column;
   height: 100dvh;
+}
+
+/* Suggestion 13：地图画布固定 LTR，避免 RTL（阿拉伯语）翻转经纬度与手势方向 */
+.map-panel {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* spot-item 现为指向 #spot= 深链的锚点，重置链接默认样式 */
+a.spot-item {
+  text-decoration: none;
+  color: inherit;
 }
 
 /* ---------- 区域简介 ---------- */
@@ -64,7 +80,7 @@ body {
   font-size: 12px;
   letter-spacing: 0.28em;
   color: var(--ink-soft);
-  margin-left: 14px;
+  margin-inline-start: 14px;
   font-family: var(--sans);
   font-weight: 500;
 }
@@ -113,7 +129,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding-right: 2px;
+  padding-inline-end: 2px;
 }
 
 /* ---------- 地图 ---------- */
@@ -754,7 +770,7 @@ body {
     text-overflow: ellipsis;
   }
   .topbar h1 .en {
-    margin-left: 8px;
+    margin-inline-start: 8px;
     letter-spacing: 0.12em;
   }
   .subtitle,
@@ -790,7 +806,8 @@ body {
   }
   /* 地图占满剩余空间，不再有固定最小高度 */
   .map-panel {
-    flex: 1 1 auto;
+    flex: 0 0 auto;
+    height: min(44vh, 360px);
     min-height: 0;
     border-radius: 12px;
   }
@@ -801,7 +818,8 @@ body {
     max-height: 34dvh;
     overflow-y: auto;
     overscroll-behavior: contain;
-    padding: 0 2px 4px 0;
+    padding-block: 0 4px;
+    padding-inline-end: 2px;
   }
   .intro-card,
   .detail-card {
@@ -888,7 +906,7 @@ body {
     overscroll-behavior: contain;
     background: var(--paper);
     border-radius: 18px 18px 0 0;
-    padding: 6px 14px calc(14px + env(safe-area-inset-bottom, 0px));
+    padding: 6px 14px max(12px, env(safe-area-inset-bottom, 0px));
     box-shadow: 0 -10px 30px rgba(51, 82, 78, 0.25);
     animation: drawer-up 0.22s ease;
   }
@@ -1049,6 +1067,7 @@ body {
   }
   .map-panel {
     flex: 1 1 auto;
+    height: auto;
     min-width: 0;
   }
   .side {

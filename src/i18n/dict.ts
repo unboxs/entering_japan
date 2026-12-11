@@ -615,6 +615,26 @@ const th: UIStrings = {
 
 export const UI: Record<Locale, UIStrings> = { zh, en, ja, de, fr, es, pt, ar, ko, it, ru, th };
 
+/* Suggestion 17：各语言完整 BCP-47 标签（<html lang> 与 hreflang 使用） */
+export const LOCALE_BCP47: Record<Locale, string> = {
+  zh: 'zh-CN', en: 'en', ja: 'ja', de: 'de', fr: 'fr', es: 'es',
+  pt: 'pt-BR', ar: 'ar', ko: 'ko', it: 'it', ru: 'ru', th: 'th',
+};
+
+/* Suggestion 18：语言选择下拉框的 aria-label（12 语言） */
+export const LANG_SELECT_LABEL: Record<Locale, string> = {
+  zh: '选择语言', en: 'Select language', ja: '言語を選択',
+  de: 'Sprache wählen', fr: 'Choisir la langue', es: 'Seleccionar idioma', pt: 'Selecionar idioma',
+  ar: 'اختر اللغة', ko: '언어 선택', it: 'Seleziona lingua', ru: 'Выбрать язык', th: 'เลือกภาษา',
+};
+
+/* Suggestion 50：手机端「详情」按钮文案（由 App 移入字典，12 语言） */
+export const DETAIL_BTN_I18N: Record<Locale, string> = {
+  zh: '详情', en: 'Details', ja: '詳細',
+  de: 'Details', fr: 'Détails', es: 'Detalles', pt: 'Detalhes',
+  ar: 'التفاصيل', ko: '상세', it: 'Dettagli', ru: 'Подробнее', th: 'รายละเอียด',
+};
+
 export const LOCALES_ORDER: Locale[] = ['zh', 'en', 'ja', 'de', 'fr', 'es', 'pt', 'ar', 'ko', 'it', 'ru', 'th'];
 
 export const LOCALE_NAMES: Record<Locale, string> = {
@@ -633,6 +653,13 @@ export const LOCALE_NAMES: Record<Locale, string> = {
 };
 
 export function detectLocale(): Locale {
+  /* Suggestion 3 / 52：优先级 ?lang= → localStorage → navigator → zh */
+  try {
+    const q = new URLSearchParams(window.location.search).get('lang');
+    if (q && q in UI) return q as Locale;
+  } catch {
+    /* ignore */
+  }
   try {
     const saved = localStorage.getItem('atlas-lang') as Locale | null;
     if (saved && saved in UI) return saved;
@@ -655,7 +682,7 @@ export function detectLocale(): Locale {
     if (lang.startsWith('ru')) return 'ru';
     if (lang.startsWith('th')) return 'th';
   }
-  return 'en';
+  return 'zh';
 }
 
 /** 景区 category 字段的本地化（key 为数据中的中文 category，未命中时回退原文） */

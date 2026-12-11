@@ -17,7 +17,10 @@
     },
     "prefectureCode": 13,
     "latitude": 35.5494,
-    "longitude": 139.7798
+    "longitude": 139.7798,
+    "intl": true,
+    "role": "gateway",
+    "nearbySpotIds": ["tokyo"]
   },
   {
     "iata": "NRT",
@@ -37,7 +40,10 @@
     },
     "prefectureCode": 12,
     "latitude": 35.772,
-    "longitude": 140.3929
+    "longitude": 140.3929,
+    "intl": true,
+    "role": "gateway",
+    "nearbySpotIds": ["tokyo"]
   },
   {
     "iata": "KIX",
@@ -57,7 +63,10 @@
     },
     "prefectureCode": 27,
     "latitude": 34.4273,
-    "longitude": 135.244
+    "longitude": 135.244,
+    "intl": true,
+    "role": "gateway",
+    "nearbySpotIds": ["osaka", "kyoto", "nara"]
   },
   {
     "iata": "ITM",
@@ -77,7 +86,10 @@
     },
     "prefectureCode": 27,
     "latitude": 34.7855,
-    "longitude": 135.4382
+    "longitude": 135.4382,
+    "intl": false,
+    "role": "regional",
+    "nearbySpotIds": ["osaka", "kyoto"]
   },
   {
     "iata": "CTS",
@@ -97,7 +109,10 @@
     },
     "prefectureCode": 1,
     "latitude": 42.7752,
-    "longitude": 141.6923
+    "longitude": 141.6923,
+    "intl": true,
+    "role": "gateway",
+    "nearbySpotIds": ["sapporo"]
   },
   {
     "iata": "FUK",
@@ -117,7 +132,10 @@
     },
     "prefectureCode": 40,
     "latitude": 33.5859,
-    "longitude": 130.451
+    "longitude": 130.451,
+    "intl": true,
+    "role": "gateway",
+    "nearbySpotIds": ["fukuoka"]
   },
   {
     "iata": "NGO",
@@ -137,7 +155,9 @@
     },
     "prefectureCode": 23,
     "latitude": 34.8582,
-    "longitude": 136.8054
+    "longitude": 136.8054,
+    "intl": true,
+    "role": "gateway"
   },
   {
     "iata": "OKA",
@@ -157,7 +177,10 @@
     },
     "prefectureCode": 47,
     "latitude": 26.1958,
-    "longitude": 127.6459
+    "longitude": 127.6459,
+    "intl": true,
+    "role": "gateway",
+    "nearbySpotIds": ["naha"]
   },
   {
     "iata": "KOJ",
@@ -177,7 +200,10 @@
     },
     "prefectureCode": 46,
     "latitude": 31.8034,
-    "longitude": 130.7186
+    "longitude": 130.7186,
+    "intl": true,
+    "role": "regional",
+    "nearbySpotIds": ["sakurajima"]
   },
   {
     "iata": "HIJ",
@@ -197,7 +223,9 @@
     },
     "prefectureCode": 34,
     "latitude": 34.4367,
-    "longitude": 132.9195
+    "longitude": 132.9195,
+    "intl": true,
+    "role": "regional"
   },
   {
     "iata": "SDJ",
@@ -217,6 +245,492 @@
     },
     "prefectureCode": 4,
     "latitude": 38.1396,
-    "longitude": 140.9178
+    "longitude": 140.9178,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "KMQ",
+    "name": "小松机场",
+    "nameEn": "Komatsu Airport",
+    "nameJa": "小松空港",
+    "i18n": {
+      "de": { "name": "Flughafen Komatsu" },
+      "fr": { "name": "Aéroport de Komatsu" },
+      "es": { "name": "Aeropuerto de Komatsu" },
+      "pt": { "name": "Aeroporto de Komatsu" },
+      "ar": { "name": "مطار كوماتسو" },
+      "ko": { "name": "고마쓰 공항" },
+      "it": { "name": "Aeroporto di Komatsu" },
+      "ru": { "name": "Комацу" },
+      "th": { "name": "ท่าอากาศยานโคมัตสึ" }
+    },
+    "prefectureCode": 17,
+    "latitude": 36.3936,
+    "longitude": 136.4073,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "TOY",
+    "name": "富山机场",
+    "nameEn": "Toyama Airport",
+    "nameJa": "富山空港",
+    "i18n": {
+      "de": { "name": "Flughafen Toyama" },
+      "fr": { "name": "Aéroport de Toyama" },
+      "es": { "name": "Aeropuerto de Toyama" },
+      "pt": { "name": "Aeroporto de Toyama" },
+      "ar": { "name": "مطار توياما" },
+      "ko": { "name": "도야마 공항" },
+      "it": { "name": "Aeroporto di Toyama" },
+      "ru": { "name": "Тояма" },
+      "th": { "name": "ท่าอากาศยานโทยามะ" }
+    },
+    "prefectureCode": 16,
+    "latitude": 36.6484,
+    "longitude": 137.1876,
+    "intl": false,
+    "role": "regional"
+  },
+  {
+    "iata": "KIJ",
+    "name": "新潟机场",
+    "nameEn": "Niigata Airport",
+    "nameJa": "新潟空港",
+    "i18n": {
+      "de": { "name": "Flughafen Niigata" },
+      "fr": { "name": "Aéroport de Niigata" },
+      "es": { "name": "Aeropuerto de Niigata" },
+      "pt": { "name": "Aeroporto de Niigata" },
+      "ar": { "name": "مطار نييغاتا" },
+      "ko": { "name": "니가타 공항" },
+      "it": { "name": "Aeroporto di Niigata" },
+      "ru": { "name": "Ниигата" },
+      "th": { "name": "ท่าอากาศยานนีงาตะ" }
+    },
+    "prefectureCode": 15,
+    "latitude": 37.9546,
+    "longitude": 139.1167,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "AOJ",
+    "name": "青森机场",
+    "nameEn": "Aomori Airport",
+    "nameJa": "青森空港",
+    "i18n": {
+      "de": { "name": "Flughafen Aomori" },
+      "fr": { "name": "Aéroport d’Aomori" },
+      "es": { "name": "Aeropuerto de Aomori" },
+      "pt": { "name": "Aeroporto de Aomori" },
+      "ar": { "name": "مطار أوموري" },
+      "ko": { "name": "아오모리 공항" },
+      "it": { "name": "Aeroporto di Aomori" },
+      "ru": { "name": "Аомори" },
+      "th": { "name": "ท่าอากาศยานอาโอโมริ" }
+    },
+    "prefectureCode": 2,
+    "latitude": 40.7348,
+    "longitude": 140.6912,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "AXT",
+    "name": "秋田机场",
+    "nameEn": "Akita Airport",
+    "nameJa": "秋田空港",
+    "i18n": {
+      "de": { "name": "Flughafen Akita" },
+      "fr": { "name": "Aéroport d’Akita" },
+      "es": { "name": "Aeropuerto de Akita" },
+      "pt": { "name": "Aeroporto de Akita" },
+      "ar": { "name": "مطار أكيتا" },
+      "ko": { "name": "아키타 공항" },
+      "it": { "name": "Aeroporto di Akita" },
+      "ru": { "name": "Акита" },
+      "th": { "name": "ท่าอากาศยานอากิตะ" }
+    },
+    "prefectureCode": 5,
+    "latitude": 39.6156,
+    "longitude": 140.2188,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "GAJ",
+    "name": "山形机场",
+    "nameEn": "Yamagata Airport",
+    "nameJa": "山形空港",
+    "i18n": {
+      "de": { "name": "Flughafen Yamagata" },
+      "fr": { "name": "Aéroport de Yamagata" },
+      "es": { "name": "Aeropuerto de Yamagata" },
+      "pt": { "name": "Aeroporto de Yamagata" },
+      "ar": { "name": "مطار ياماغاتا" },
+      "ko": { "name": "야마가타 공항" },
+      "it": { "name": "Aeroporto di Yamagata" },
+      "ru": { "name": "Ямагата" },
+      "th": { "name": "ท่าอากาศยานยามากาตะ" }
+    },
+    "prefectureCode": 6,
+    "latitude": 38.4122,
+    "longitude": 140.3714,
+    "intl": false,
+    "role": "regional"
+  },
+  {
+    "iata": "HNA",
+    "name": "花卷机场",
+    "nameEn": "Hanamaki Airport",
+    "nameJa": "花巻空港",
+    "i18n": {
+      "de": { "name": "Flughafen Hanamaki" },
+      "fr": { "name": "Aéroport de Hanamaki" },
+      "es": { "name": "Aeropuerto de Hanamaki" },
+      "pt": { "name": "Aeroporto de Hanamaki" },
+      "ar": { "name": "مطار هاناماكي" },
+      "ko": { "name": "하나마키 공항" },
+      "it": { "name": "Aeroporto di Hanamaki" },
+      "ru": { "name": "Ханамаки" },
+      "th": { "name": "ท่าอากาศยานฮานามากิ" }
+    },
+    "prefectureCode": 3,
+    "latitude": 39.4272,
+    "longitude": 141.1358,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "IBR",
+    "name": "茨城机场",
+    "nameEn": "Ibaraki Airport",
+    "nameJa": "茨城空港",
+    "i18n": {
+      "de": { "name": "Flughafen Ibaraki" },
+      "fr": { "name": "Aéroport d’Ibaraki" },
+      "es": { "name": "Aeropuerto de Ibaraki" },
+      "pt": { "name": "Aeroporto de Ibaraki" },
+      "ar": { "name": "مطار إيباراكي" },
+      "ko": { "name": "이바라키 공항" },
+      "it": { "name": "Aeroporto di Ibaraki" },
+      "ru": { "name": "Ибараки" },
+      "th": { "name": "ท่าอากาศยานอิบารากิ" }
+    },
+    "prefectureCode": 8,
+    "latitude": 36.18,
+    "longitude": 140.4189,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "FSZ",
+    "name": "静冈机场",
+    "nameEn": "Shizuoka Airport",
+    "nameJa": "静岡空港",
+    "i18n": {
+      "de": { "name": "Flughafen Shizuoka" },
+      "fr": { "name": "Aéroport de Shizuoka" },
+      "es": { "name": "Aeropuerto de Shizuoka" },
+      "pt": { "name": "Aeroporto de Shizuoka" },
+      "ar": { "name": "مطار شيزوكا" },
+      "ko": { "name": "시즈오카 공항" },
+      "it": { "name": "Aeroporto di Shizuoka" },
+      "ru": { "name": "Сидзуока" },
+      "th": { "name": "ท่าอากาศยานชิซุโอกะ" }
+    },
+    "prefectureCode": 22,
+    "latitude": 34.7964,
+    "longitude": 138.1906,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "NKM",
+    "name": "名古屋机场（小牧）",
+    "nameEn": "Nagoya Airfield (Komaki)",
+    "nameJa": "名古屋飛行場（小牧）",
+    "i18n": {
+      "de": { "name": "Flugplatz Nagoya (Komaki)" },
+      "fr": { "name": "Aérodrome de Nagoya (Komaki)" },
+      "es": { "name": "Aeródromo de Nagoya (Komaki)" },
+      "pt": { "name": "Aeródromo de Nagoya (Komaki)" },
+      "ar": { "name": "مطار ناغويا (كوماكي)" },
+      "ko": { "name": "나고야 공항(고마키)" },
+      "it": { "name": "Aeroporto di Nagoya (Komaki)" },
+      "ru": { "name": "Нагоя (Комаки)" },
+      "th": { "name": "ท่าอากาศยานนาโกยะ (โคมากิ)" }
+    },
+    "prefectureCode": 23,
+    "latitude": 35.2544,
+    "longitude": 136.9239,
+    "intl": false,
+    "role": "regional"
+  },
+  {
+    "iata": "UKB",
+    "name": "神户机场",
+    "nameEn": "Kobe Airport",
+    "nameJa": "神戸空港",
+    "i18n": {
+      "de": { "name": "Flughafen Kobe" },
+      "fr": { "name": "Aéroport de Kobe" },
+      "es": { "name": "Aeropuerto de Kobe" },
+      "pt": { "name": "Aeroporto de Kobe" },
+      "ar": { "name": "مطار كوبي" },
+      "ko": { "name": "고베 공항" },
+      "it": { "name": "Aeroporto di Kobe" },
+      "ru": { "name": "Кобе" },
+      "th": { "name": "ท่าอากาศยานโคเบะ" }
+    },
+    "prefectureCode": 28,
+    "latitude": 34.6333,
+    "longitude": 135.2244,
+    "intl": false,
+    "role": "regional"
+  },
+  {
+    "iata": "OKJ",
+    "name": "冈山机场",
+    "nameEn": "Okayama Airport",
+    "nameJa": "岡山空港",
+    "i18n": {
+      "de": { "name": "Flughafen Okayama" },
+      "fr": { "name": "Aéroport d’Okayama" },
+      "es": { "name": "Aeropuerto de Okayama" },
+      "pt": { "name": "Aeroporto de Okayama" },
+      "ar": { "name": "مطار أوكاياما" },
+      "ko": { "name": "오카야마 공항" },
+      "it": { "name": "Aeroporto di Okayama" },
+      "ru": { "name": "Окаяма" },
+      "th": { "name": "ท่าอากาศยานโอกายามะ" }
+    },
+    "prefectureCode": 33,
+    "latitude": 34.7569,
+    "longitude": 133.8547,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "TAK",
+    "name": "高松机场",
+    "nameEn": "Takamatsu Airport",
+    "nameJa": "高松空港",
+    "i18n": {
+      "de": { "name": "Flughafen Takamatsu" },
+      "fr": { "name": "Aéroport de Takamatsu" },
+      "es": { "name": "Aeropuerto de Takamatsu" },
+      "pt": { "name": "Aeroporto de Takamatsu" },
+      "ar": { "name": "مطار تاكاماتسو" },
+      "ko": { "name": "다카마쓰 공항" },
+      "it": { "name": "Aeroporto di Takamatsu" },
+      "ru": { "name": "Такамацу" },
+      "th": { "name": "ท่าอากาศยานทากามัตสึ" }
+    },
+    "prefectureCode": 37,
+    "latitude": 34.2142,
+    "longitude": 134.0142,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "MYJ",
+    "name": "松山机场",
+    "nameEn": "Matsuyama Airport",
+    "nameJa": "松山空港",
+    "i18n": {
+      "de": { "name": "Flughafen Matsuyama" },
+      "fr": { "name": "Aéroport de Matsuyama" },
+      "es": { "name": "Aeropuerto de Matsuyama" },
+      "pt": { "name": "Aeroporto de Matsuyama" },
+      "ar": { "name": "مطار ماتسوياما" },
+      "ko": { "name": "마쓰야마 공항" },
+      "it": { "name": "Aeroporto di Matsuyama" },
+      "ru": { "name": "Мацуяма" },
+      "th": { "name": "ท่าอากาศยานมัตสึยามะ" }
+    },
+    "prefectureCode": 38,
+    "latitude": 33.8272,
+    "longitude": 132.6997,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "KMJ",
+    "name": "熊本机场",
+    "nameEn": "Kumamoto Airport",
+    "nameJa": "熊本空港",
+    "i18n": {
+      "de": { "name": "Flughafen Kumamoto" },
+      "fr": { "name": "Aéroport de Kumamoto" },
+      "es": { "name": "Aeropuerto de Kumamoto" },
+      "pt": { "name": "Aeroporto de Kumamoto" },
+      "ar": { "name": "مطار كوماموتو" },
+      "ko": { "name": "구마모토 공항" },
+      "it": { "name": "Aeroporto di Kumamoto" },
+      "ru": { "name": "Кумамото" },
+      "th": { "name": "ท่าอากาศยานคุมาโมโตะ" }
+    },
+    "prefectureCode": 43,
+    "latitude": 32.8372,
+    "longitude": 130.8553,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "NGS",
+    "name": "长崎机场",
+    "nameEn": "Nagasaki Airport",
+    "nameJa": "長崎空港",
+    "i18n": {
+      "de": { "name": "Flughafen Nagasaki" },
+      "fr": { "name": "Aéroport de Nagasaki" },
+      "es": { "name": "Aeropuerto de Nagasaki" },
+      "pt": { "name": "Aeroporto de Nagasaki" },
+      "ar": { "name": "مطار ناغاساكي" },
+      "ko": { "name": "나가사키 공항" },
+      "it": { "name": "Aeroporto di Nagasaki" },
+      "ru": { "name": "Нагасаки" },
+      "th": { "name": "ท่าอากาศยานนางาซากิ" }
+    },
+    "prefectureCode": 42,
+    "latitude": 32.9169,
+    "longitude": 129.9136,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "KMI",
+    "name": "宫崎机场",
+    "nameEn": "Miyazaki Airport",
+    "nameJa": "宮崎空港",
+    "i18n": {
+      "de": { "name": "Flughafen Miyazaki" },
+      "fr": { "name": "Aéroport de Miyazaki" },
+      "es": { "name": "Aeropuerto de Miyazaki" },
+      "pt": { "name": "Aeroporto de Miyazaki" },
+      "ar": { "name": "مطار ميازاكي" },
+      "ko": { "name": "미야자키 공항" },
+      "it": { "name": "Aeroporto di Miyazaki" },
+      "ru": { "name": "Миядзаки" },
+      "th": { "name": "ท่าอากาศยานมิยาซากิ" }
+    },
+    "prefectureCode": 45,
+    "latitude": 31.8772,
+    "longitude": 131.4486,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "OIT",
+    "name": "大分机场",
+    "nameEn": "Oita Airport",
+    "nameJa": "大分空港",
+    "i18n": {
+      "de": { "name": "Flughafen Oita" },
+      "fr": { "name": "Aéroport d’Oita" },
+      "es": { "name": "Aeropuerto de Oita" },
+      "pt": { "name": "Aeroporto de Oita" },
+      "ar": { "name": "مطار أويتا" },
+      "ko": { "name": "오이타 공항" },
+      "it": { "name": "Aeroporto di Oita" },
+      "ru": { "name": "Оита" },
+      "th": { "name": "ท่าอากาศยานโออิตะ" }
+    },
+    "prefectureCode": 44,
+    "latitude": 33.4794,
+    "longitude": 131.7369,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "HSG",
+    "name": "佐贺机场",
+    "nameEn": "Saga Airport",
+    "nameJa": "佐賀空港",
+    "i18n": {
+      "de": { "name": "Flughafen Saga" },
+      "fr": { "name": "Aéroport de Saga" },
+      "es": { "name": "Aeropuerto de Saga" },
+      "pt": { "name": "Aeroporto de Saga" },
+      "ar": { "name": "مطار ساغا" },
+      "ko": { "name": "사가 공항" },
+      "it": { "name": "Aeroporto di Saga" },
+      "ru": { "name": "Сага" },
+      "th": { "name": "ท่าอากาศยานซางะ" }
+    },
+    "prefectureCode": 41,
+    "latitude": 33.1497,
+    "longitude": 130.2986,
+    "intl": false,
+    "role": "regional"
+  },
+  {
+    "iata": "ASJ",
+    "name": "奄美机场",
+    "nameEn": "Amami Airport",
+    "nameJa": "奄美空港",
+    "i18n": {
+      "de": { "name": "Flughafen Amami" },
+      "fr": { "name": "Aéroport d’Amami" },
+      "es": { "name": "Aeropuerto de Amami" },
+      "pt": { "name": "Aeroporto de Amami" },
+      "ar": { "name": "مطار أمامي" },
+      "ko": { "name": "아마미 공항" },
+      "it": { "name": "Aeroporto di Amami" },
+      "ru": { "name": "Амами" },
+      "th": { "name": "ท่าอากาศยานอามามิ" }
+    },
+    "prefectureCode": 46,
+    "latitude": 28.4308,
+    "longitude": 129.7125,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "MMY",
+    "name": "宫古机场",
+    "nameEn": "Miyako Airport",
+    "nameJa": "宮古空港",
+    "i18n": {
+      "de": { "name": "Flughafen Miyako" },
+      "fr": { "name": "Aéroport de Miyako" },
+      "es": { "name": "Aeropuerto de Miyako" },
+      "pt": { "name": "Aeroporto de Miyako" },
+      "ar": { "name": "مطار مياغاكو" },
+      "ko": { "name": "미야코 공항" },
+      "it": { "name": "Aeroporto di Miyako" },
+      "ru": { "name": "Мияко" },
+      "th": { "name": "ท่าอากาศยานมิยาโกะ" }
+    },
+    "prefectureCode": 47,
+    "latitude": 24.7831,
+    "longitude": 125.2947,
+    "intl": true,
+    "role": "regional"
+  },
+  {
+    "iata": "ISG",
+    "name": "石垣机场",
+    "nameEn": "Ishigaki Airport",
+    "nameJa": "石垣空港",
+    "i18n": {
+      "de": { "name": "Flughafen Ishigaki" },
+      "fr": { "name": "Aéroport d’Ishigaki" },
+      "es": { "name": "Aeropuerto de Ishigaki" },
+      "pt": { "name": "Aeroporto de Ishigaki" },
+      "ar": { "name": "مطار إشيغاكي" },
+      "ko": { "name": "이시가키 공항" },
+      "it": { "name": "Aeroporto di Ishigaki" },
+      "ru": { "name": "Исигаки" },
+      "th": { "name": "ท่าอากาศยานอิชิงากิ" }
+    },
+    "prefectureCode": 47,
+    "latitude": 24.3964,
+    "longitude": 124.2425,
+    "intl": true,
+    "role": "regional"
   }
 ]

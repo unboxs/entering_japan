@@ -1,0 +1,17 @@
+{
+  "name": "日本插画旅行图鉴 · Japan Illustrated Atlas",
+  "short_name": "Japan Atlas",
+  "description": "以日本 47 都道府县真实轮廓为底图的插画式旅行图鉴：31 处代表性景区按真实经纬度定位，附实时天气与主要机场位置。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e5",
+  "theme_color": "#f6f1e5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

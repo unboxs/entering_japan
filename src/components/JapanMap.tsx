@@ -292,6 +292,15 @@ export function JapanMap({
   const airportSel: Airport | null = selectedAirport
     ? airports.find((a) => a.iata === selectedAirport) ?? null
     : null;
+  const announceText = selectedSpot
+    ? locale === 'zh'
+      ? `已选择 ${localizedName(selectedSpot, locale)}`
+      : `Selected ${localizedName(selectedSpot, locale)}`
+    : airportSel
+      ? locale === 'zh'
+        ? `已选择 ${localizedAirportName(airportSel, locale)}`
+        : `Selected ${localizedAirportName(airportSel, locale)}`
+      : '';
   const tooltipPos = (() => {
     if (!hoverSpot) return null;
     const [wx, wy] = spotXY(hoverSpot);
@@ -394,7 +403,8 @@ export function JapanMap({
               .map((ap) => {
                 const [wx, wy] = spotXY(ap);
                 const active = ap.iata === hoverAirport || ap.iata === selectedAirport;
-                const r = (active ? 9 : 7.5) / Math.sqrt(k);
+                const base = ap.role === 'gateway' ? 9 : 7.5;
+                const r = (active ? base + 1.5 : base) / Math.sqrt(k);
                 const font = 12.5 / Math.sqrt(k);
                 const label =
                   k >= 3 ? `${ap.iata} · ${localizedAirportName(ap, locale)}` : ap.iata;
@@ -418,7 +428,7 @@ export function JapanMap({
                       }
                     }}
                   >
-                    <circle cx={wx} cy={wy} r={r * 1.8} fill="transparent" stroke="none" />
+                    <circle cx={wx} cy={wy} r={Math.max(r * 1.8, 22 / k)} fill="transparent" stroke="none" />
                     <circle
                       cx={wx}
                       cy={wy}
@@ -542,9 +552,27 @@ export function JapanMap({
           <div className="airport-panel-name">{localizedAirportName(airportSel, locale)}</div>
           <div className="airport-panel-meta">
             {t.airportBadge} ·{' '}
+            {airportSel.intl
+              ? locale === 'zh'
+                ? '国际'
+                : 'International'
+              : locale === 'zh'
+                ? '国内'
+                : 'Domestic'}{' '}
+            ·{' '}
             {prefectures.find((p) => p.code === airportSel.prefectureCode)?.name ?? ''} ·{' '}
             {airportSel.latitude.toFixed(2)}°N, {airportSel.longitude.toFixed(2)}°E
           </div>
+          {airportSel.nearbySpotIds?.length ? (
+            <div className="airport-panel-nearby">
+              {locale === 'zh' ? '附近景点：' : 'Nearby: '}
+              {airportSel.nearbySpotIds
+                .map((id) => attractions.find((a) => a.id === id))
+                .filter((a): a is Attraction => Boolean(a))
+                .map((a) => localizedName(a, locale))
+                .join(locale === 'zh' ? '、' : ', ')}
+            </div>
+          ) : null}
         </div>
       )}
 
@@ -603,13 +631,28 @@ export function JapanMap({
         </div>
       )}
 
+      <div
+        aria-live="polite"
+        role="status"
+        style={{
+          position: 'absolute',
+          width: 1,
+          height: 1,
+          overflow: 'hidden',
+          clip: 'rect(0 0 0 0)',
+          clipPath: 'inset(50%)',
+          whiteSpace: 'nowrap',
+        }}
+      >
+        {announceText}
+      </div>
       <div className="zoom-controls">
         <button
           type="button"
           onClick={onToggleAirports}
           aria-pressed={airportsOn}
           aria-label={airportsOn ? t.hideAirports : t.showAirports}
-          title={airportsOn ? t.hideAirports : t.showAirports}
+          title={`${airportsOn ? t.hideAirports : t.showAirports} (${airports.length})`}
           className={airportsOn ? 'airport-toggle on' : 'airport-toggle'}
         >
           ✈

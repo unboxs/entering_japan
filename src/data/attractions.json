@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "sapporo",
+    "name": "札幌",
+    "nameJa": "札幌",
+    "nameEn": "Sapporo",
+    "prefectureCode": 1,
+    "latitude": 43.0642,
+    "longitude": 141.3469,
+    "category": "城市与雪国",
+    "description": "北海道的门户，冬季是雪祭的舞台。夏季的大通公园绿意盎然，札幌电视塔与远处藻岩山构成经典天际线。",
+    "illustration": "sapporo",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 1,
+    "offset": [
+      0,
+      0
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "雪祭",
+      "大通公园",
+      "札幌电视塔"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Hokkaido's gateway city and stage of the winter Snow Festival. In summer Odori Park turns lush green, with the Sapporo TV Tower and distant Mt. Moiwa forming a classic skyline.",
+    "descriptionJa": "北海道の玄関口で、冬は雪まつりの舞台。夏の大通公園は緑にあふれ、さっぽろテレビ塔と遠くの藻岩山が絵になる景観を作ります。",
+    "tagsEn": [
+      "Snow Festival",
+      "Odori Park",
+      "Sapporo TV Tower"
+    ],
+    "tagsJa": [
+      "雪まつり",
+      "大通公園",
+      "さっぽろテレビ塔"
+    ]
+  },
+  {
+    "id": "furano",
+    "name": "富良野",
+    "nameJa": "富良野",
+    "nameEn": "Furano",
+    "prefectureCode": 1,
+    "latitude": 43.3421,
+    "longitude": 142.387,
+    "category": "自然田园",
+    "description": "七月薰衣草花田铺满丘陵，紫色花浪与远处十胜岳连峰相接，是北海道夏季最具代表性的风景。",
+    "illustration": "furano",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      -16,
+      8
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "薰衣草",
+      "四季彩之丘",
+      "十胜岳"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "In July, lavender fields blanket the hills — waves of purple meeting the distant Tokachidake range, the quintessential summer landscape of Hokkaido.",
+    "descriptionJa": "7月にはラベンダー畑が丘を覆い、紫の波が遠くの十勝岳連峰と接します。北海道の夏を象徴する風景です。",
+    "tagsEn": [
+      "Lavender fields",
+      "Shikisai-no-Oka",
+      "Mt. Tokachidake"
+    ],
+    "tagsJa": [
+      "ラベンダー畑",
+      "四季彩の丘",
+      "十勝岳"
+    ]
+  },
+  {
+    "id": "matsushima",
+    "name": "松岛",
+    "nameJa": "松島",
+    "nameEn": "Matsushima",
+    "prefectureCode": 4,
+    "latitude": 38.3719,
+    "longitude": 141.0616,
+    "category": "海岸美景",
+    "description": "仙台湾内松树覆盖的二百余座小岛散落海面，与天桥立、宫岛并称日本三景。乘船巡游是经典方式。",
+    "illustration": "matsushima",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      10,
+      -6
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "日本三景",
+      "巡游船",
+      "瑞巌寺"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "More than 200 pine-clad islands scattered across Sendai Bay — one of Japan's Three Views, alongside Ama-no-Hashidate and Miyajima. A sightseeing cruise is the classic way to enjoy it.",
+    "descriptionJa": "松に覆われた200余りの小島が仙台湾に点在し、天橋立・宮島と並ぶ日本三景の一つ。遊覧船で巡るのが定番です。",
+    "tagsEn": [
+      "Three Views of Japan",
+      "Sightseeing cruise",
+      "Zuigan-ji Temple"
+    ],
+    "tagsJa": [
+      "日本三景",
+      "遊覧船",
+      "瑞巌寺"
+    ]
+  },
+  {
+    "id": "tokyo",
+    "name": "东京",
+    "nameJa": "東京",
+    "nameEn": "Tokyo",
+    "prefectureCode": 13,
+    "latitude": 35.6895,
+    "longitude": 139.6917,
+    "category": "都市",
+    "description": "首都的城市群落。东京塔与现代高楼并列，浅草寺的提灯与涩谷的十字路口同在一张地图上。",
+    "illustration": "tokyo",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 1,
+    "offset": [
+      14,
+      -8
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "东京塔",
+      "浅草",
+      "涩谷"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "The capital's cityscape, where Tokyo Tower stands among modern skyscrapers. Senso-ji's giant lantern and Shibuya's scramble crossing share the same map.",
+    "descriptionJa": "首都の都市群。東京タワーと現代の高層ビルが並び、浅草寺の提灯と渋谷のスクランブル交差点が同じ地図の上にあります。",
+    "tagsEn": [
+      "Tokyo Tower",
+      "Asakusa",
+      "Shibuya"
+    ],
+    "tagsJa": [
+      "東京タワー",
+      "浅草",
+      "渋谷"
+    ]
+  },
+  {
+    "id": "kawaguchiko",
+    "name": "富士山·河口湖",
+    "nameJa": "富士山・河口湖",
+    "nameEn": "Mt. Fuji & Lake Kawaguchi",
+    "prefectureCode": 19,
+    "latitude": 35.5,
+    "longitude": 138.7653,
+    "category": "自然地标",
+    "description": "富士五湖中观赏富士山最经典的一湖。清晨无风时，雪冠与湖面倒影构成日本最具识别度的画面。",
+    "illustration": "fuji",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      -16,
+      2
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "富士五湖",
+      "逆富士",
+      "红叶回廊"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "The classic lake for viewing Mt. Fuji among the Five Lakes. On windless mornings, the snowcap and its reflection — the 'reverse Fuji' — create Japan's most iconic image.",
+    "descriptionJa": "富士五湖の中で富士山を眺める定番の湖。風のない朝には、雪冠と湖面の逆さ富士が日本を象徴する光景を作ります。",
+    "tagsEn": [
+      "Five Lakes of Fuji",
+      "Reverse Fuji",
+      "Momiji Corridor"
+    ],
+    "tagsJa": [
+      "富士五湖",
+      "逆さ富士",
+      "紅葉回廊"
+    ]
+  },
+  {
+    "id": "shirakawago",
+    "name": "白川乡",
+    "nameJa": "白川郷",
+    "nameEn": "Shirakawago",
+    "prefectureCode": 21,
+    "latitude": 36.2576,
+    "longitude": 136.9066,
+    "category": "山间村落",
+    "description": "合掌造茅草屋顶的山间村落，世界文化遗产。冬日积雪覆盖屋顶时，整座村庄像水彩画一样安静。",
+    "illustration": "shirakawago",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      0,
+      12
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "合掌造",
+      "世界遗产",
+      "合掌造集落"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "A mountain village of gassho-zukuri farmhouses with steep thatched roofs, a UNESCO World Heritage site. When snow settles on the roofs in winter, the whole village turns quiet as a watercolor.",
+    "descriptionJa": "急勾配の茅葺き屋根を持つ合掌造りの山里で、世界文化遺産。冬に屋根へ雪が積もると、村全体が水彩画のように静かになります。",
+    "tagsEn": [
+      "Gassho-zukuri",
+      "World Heritage",
+      "Gassho hamlet"
+    ],
+    "tagsJa": [
+      "合掌造り",
+      "世界遺産",
+      "合掌造り集落"
+    ]
+  },
+  {
+    "id": "kyoto",
+    "name": "京都",
+    "nameJa": "京都",
+    "nameEn": "Kyoto",
+    "prefectureCode": 26,
+    "latitude": 35.0116,
+    "longitude": 135.7681,
+    "category": "历史古都",
+    "description": "十一世纪起的千年古都。五重塔、红叶与寺院庭园交织，岚山竹林与清水寺分处城市东西两翼。",
+    "illustration": "kyoto",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 1,
+    "offset": [
+      -4,
+      -14
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "五重塔",
+      "岚山",
+      "清水寺"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "The thousand-year-old former capital. Five-story pagodas, autumn maples and temple gardens interweave, with the Arashiyama bamboo grove and Kiyomizu-dera anchoring the city's east and west.",
+    "descriptionJa": "千年の都。五重塔、紅葉、寺院の庭が織りなし、嵐山の竹林と清水寺が東西の両翼を担います。",
+    "tagsEn": [
+      "Five-story pagoda",
+      "Arashiyama",
+      "Kiyomizu-dera"
+    ],
+    "tagsJa": [
+      "五重塔",
+      "嵐山",
+      "清水寺"
+    ]
+  },
+  {
+    "id": "osaka",
+    "name": "大阪",
+    "nameJa": "大阪",
+    "nameEn": "Osaka",
+    "prefectureCode": 27,
+    "latitude": 34.6937,
+    "longitude": 135.5023,
+    "category": "都市与城迹",
+    "description": "关西的商业中心，大阪城居于护城河畔的公园高地。道顿堀的霓虹与环球影城让这座城市昼夜都热闹。",
+    "illustration": "osaka",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      -12,
+      10
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "大阪城",
+      "道顿堀",
+      "USJ"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Kansai's commercial center, with Osaka Castle rising on a park hill above its moat. Dotonbori's neon and Universal Studios Japan keep the city lively day and night.",
+    "descriptionJa": "関西の商業の中心。堀に面した公園の高台に大阪城がそびえます。道頓堀のネオンとユニバーサル・スタジオ・ジャパンが昼も夜も街をにぎわせます。",
+    "tagsEn": [
+      "Osaka Castle",
+      "Dotonbori",
+      "USJ"
+    ],
+    "tagsJa": [
+      "大阪城",
+      "道頓堀",
+      "USJ"
+    ]
+  },
+  {
+    "id": "nara",
+    "name": "奈良",
+    "nameJa": "奈良",
+    "nameEn": "Nara",
+    "prefectureCode": 29,
+    "latitude": 34.6851,
+    "longitude": 135.8048,
+    "category": "历史古都",
+    "description": "日本最早的常设首都。奈良公园的鹿群与东大寺大佛并存，石灯笼和五重塔藏在杉树之间。",
+    "illustration": "nara",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      12,
+      12
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "奈良鹿",
+      "东大寺",
+      "兴福寺"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Japan's first permanent capital. Free-roaming deer share Nara Park with the Great Buddha of Todai-ji, while stone lanterns and a five-story pagoda hide among the cedars.",
+    "descriptionJa": "日本初の常設の都。奈良公園の鹿たちが東大寺の大仏と共存し、石灯籠と五重塔が杉の間に隠れています。",
+    "tagsEn": [
+      "Nara deer",
+      "Todai-ji",
+      "Kofuku-ji"
+    ],
+    "tagsJa": [
+      "奈良の鹿",
+      "東大寺",
+      "興福寺"
+    ]
+  },
+  {
+    "id": "miyajima",
+    "name": "广岛·宫岛",
+    "nameJa": "宮島",
+    "nameEn": "Miyajima, Hiroshima",
+    "prefectureCode": 34,
+    "latitude": 34.2777,
+    "longitude": 132.32,
+    "category": "海岸美景",
+    "description": "弥山脚下的海上严岛神社大鸟居随潮汐涨落。若宫岛与广岛并称日本三景，是濑户内海的象征。",
+    "illustration": "miyajima",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      0,
+      -4
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "海上鸟居",
+      "严岛神社",
+      "弥山"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "The great torii of Itsukushima Shrine rises from the sea at the foot of Mt. Misen — floating at high tide, standing on mudflats at low tide. With Matsushima and Ama-no-Hashidate it completes Japan's Three Views.",
+    "descriptionJa": "弥山の麓、海上に立つ厳島神社の大鳥居。満潮には水に浮かび、干潮には干潟に立ちます。松島・天橋立と並ぶ日本三景の一つです。",
+    "tagsEn": [
+      "Floating torii",
+      "Itsukushima Shrine",
+      "Mt. Misen"
+    ],
+    "tagsJa": [
+      "海上鳥居",
+      "厳島神社",
+      "弥山"
+    ]
+  },
+  {
+    "id": "fukuoka",
+    "name": "福冈",
+    "nameJa": "福岡",
+    "nameEn": "Fukuoka",
+    "prefectureCode": 40,
+    "latitude": 33.5902,
+    "longitude": 130.4017,
+    "category": "都市与海湾",
+    "description": "九州门户，博多湾畔的福冈塔是白色帆形地标。屋台夜市与太宰府的梅花季构成另一面城市性格。",
+    "illustration": "fukuoka",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      0,
+      -2
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "福冈塔",
+      "博多湾",
+      "屋台"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Kyushu's gateway city, where the sail-shaped Fukuoka Tower marks Hakata Bay. Yatai food stalls and the plum blossoms of Dazaifu give the city another character.",
+    "descriptionJa": "九州の玄関口。博多湾畔の福岡タワーは帆型のランドマーク。屋台と太宰府の梅が、この街の別の顔を作ります。",
+    "tagsEn": [
+      "Fukuoka Tower",
+      "Hakata Bay",
+      "Yatai stalls"
+    ],
+    "tagsJa": [
+      "福岡タワー",
+      "博多湾",
+      "屋台"
+    ]
+  },
+  {
+    "id": "naha",
+    "name": "那霸",
+    "nameJa": "那覇",
+    "nameEn": "Naha, Okinawa",
+    "prefectureCode": 47,
+    "latitude": 26.2124,
+    "longitude": 127.6809,
+    "category": "海岛城市",
+    "description": "冲绳的县厅所在地。首里城的朱红城楼与红瓦屋顶、碧蓝海岸与老街并存，是南岛的入口。",
+    "illustration": "naha",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 1,
+    "offset": [
+      0,
+      -8
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "首里城",
+      "国际通",
+      "珊瑚海岸"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Okinawa's prefectural capital. The vermilion halls and red-tile roofs of Shuri Castle, a turquoise coast and old shopping streets — the gateway to the southern islands.",
+    "descriptionJa": "沖縄の県庁所在地。朱い首里城と赤瓦の屋根、青い海岸と昔ながらの商店街が並び、南の島々への玄関口です。",
+    "tagsEn": [
+      "Shuri Castle",
+      "Kokusai-dori",
+      "Coral coast"
+    ],
+    "tagsJa": [
+      "首里城",
+      "国際通り",
+      "珊瑚の海岸"
+    ]
+  },
+  {
+    "id": "biei",
+    "name": "美瑛",
+    "nameJa": "美瑛",
+    "nameEn": "Biei",
+    "prefectureCode": 1,
+    "latitude": 43.589,
+    "longitude": 142.473,
+    "category": "自然田园",
+    "description": "丘陵上拼布般的农田色块随季节变化，金黄的小麦、紫色的薰衣草与青池的钴蓝，构成北海道的田园明信片。",
+    "illustration": "biei",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      18,
+      -10
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "拼布之路",
+      "青池",
+      "白桦并木"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Patchwork fields roll over the hills in seasonal colors — golden wheat, purple lavender and the cobalt Blue Pond — a countryside postcard of Hokkaido.",
+    "descriptionJa": "丘の上にパッチワークのように広がる農地。金の小麦、紫のラベンダー、青い池が季節ごとに色を変える、北海道の田園絵葉書です。",
+    "tagsEn": [
+      "Patchwork Road",
+      "Blue Pond",
+      "Birch rows"
+    ],
+    "tagsJa": [
+      "パッチワークの路",
+      "青い池",
+      "白樺並木"
+    ]
+  },
+  {
+    "id": "towada",
+    "name": "十和田湖",
+    "nameJa": "十和田湖",
+    "nameEn": "Lake Towada",
+    "prefectureCode": 2,
+    "latitude": 40.47,
+    "longitude": 140.882,
+    "category": "自然湖泊",
+    "description": "火山口形成的双湖，御仓半岛如龙脊伸入湖心。奥入濑溪流穿过原始森林，是日本最壮观的溪流步道之一。",
+    "illustration": "towada",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      6,
+      -4
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "奥入濑溪流",
+      "御仓半岛",
+      "乙女之像"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "A twin-lake caldera lake; the Otome Peninsula stretches into the water like a dragon's spine. The Oirase Stream runs through primeval forest, one of Japan's finest gorge walks.",
+    "descriptionJa": "火口にできた双子のような湖で、乙女半島が竜の背のように湖へ伸びます。原生林を流れる奥入瀬渓流は日本屈指の渓流散策路です。",
+    "tagsEn": [
+      "Oirase Stream",
+      "Otome Peninsula",
+      "Maiden statue"
+    ],
+    "tagsJa": [
+      "奥入瀬渓流",
+      "乙女半島",
+      "乙女の像"
+    ]
+  },
+  {
+    "id": "hiraizumi",
+    "name": "平泉",
+    "nameJa": "平泉",
+    "nameEn": "Hiraizumi",
+    "prefectureCode": 3,
+    "latitude": 38.99,
+    "longitude": 141.11,
+    "category": "历史遗迹",
+    "description": "奥州藤原氏的都城，中尊寺金色堂是日本现存最古老的漆金建筑，平泉的寺院与庭园已被列为世界文化遗产。",
+    "illustration": "hiraizumi",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      12,
+      -8
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "中尊寺金色堂",
+      "毛越寺",
+      "世界遗产"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Capital of the Oshu Fujiwara clan; Chuson-ji's Golden Hall is Japan's oldest surviving lacquered-gold building. Hiraizumi's temples and gardens are a UNESCO World Heritage site.",
+    "descriptionJa": "奥州藤原氏の都。中尊寺金色堂は現存する日本最古の漆金建築で、平泉の寺院と庭園は世界文化遺産です。",
+    "tagsEn": [
+      "Chuson-ji Golden Hall",
+      "Motsu-ji Temple",
+      "World Heritage"
+    ],
+    "tagsJa": [
+      "中尊寺金色堂",
+      "毛越寺",
+      "世界遺産"
+    ]
+  },
+  {
+    "id": "akitadog",
+    "name": "秋田犬·大馆",
+    "nameJa": "秋田犬・大館",
+    "nameEn": "Akita Dog, Odate",
+    "prefectureCode": 5,
+    "latitude": 40.26,
+    "longitude": 140.56,
+    "category": "在地吉祥物",
+    "description": "日本犬的代表秋田犬发祥于大馆。卷尾、三角耳与红项圈是辨识特征，忠犬八公的故乡也在这里。",
+    "illustration": "akitadog",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      -14,
+      4
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "秋田犬",
+      "忠犬八公",
+      "大馆"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Odate is the birthplace of the Akita, Japan's emblematic native dog — curled tail, triangular ears and a red collar. Hachiko the faithful dog also came from here.",
+    "descriptionJa": "日本犬を代表する秋田犬のふるさと大館。巻き尾と三角の耳、赤い首輪が特徴で、忠犬ハチ公の出身地でもあります。",
+    "tagsEn": [
+      "Akita dog",
+      "Hachiko",
+      "Odate"
+    ],
+    "tagsJa": [
+      "秋田犬",
+      "忠犬ハチ公",
+      "大館"
+    ]
+  },
+  {
+    "id": "ginzan",
+    "name": "银山温泉",
+    "nameJa": "銀山温泉",
+    "nameEn": "Ginzan Onsen",
+    "prefectureCode": 6,
+    "latitude": 38.571,
+    "longitude": 140.523,
+    "category": "温泉街",
+    "description": "大正浪漫风的木造旅馆沿银山川两岸而建，夜晚灯笼亮起时如宫崎骏动画中的汤屋场景。",
+    "illustration": "ginzan",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      -16,
+      6
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "大正浪漫",
+      "温泉旅馆街",
+      "夜景"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Taisho-era wooden ryokan line both banks of the Ginzan River. When the lanterns light up at night, the street looks like the bathhouse from a Ghibli film.",
+    "descriptionJa": "大正浪漫の木造旅館が銀山川の両岸に並びます。夜に灯籠がともると、ジブリ映画の湯屋のような景色になります。",
+    "tagsEn": [
+      "Taisho romance",
+      "Ryokan street",
+      "Night lights"
+    ],
+    "tagsJa": [
+      "大正浪漫",
+      "旅館街",
+      "夜景"
+    ]
+  },
+  {
+    "id": "nikko",
+    "name": "日光东照宫",
+    "nameJa": "日光東照宮",
+    "nameEn": "Nikko Toshogu Shrine",
+    "prefectureCode": 9,
+    "latitude": 36.758,
+    "longitude": 139.621,
+    "category": "历史神社",
+    "description": "德川家康的陵寝，朱红与金饰交织的阳明门是日本国宝。眠猫、三猿雕刻与红叶季同为日光的标志。",
+    "illustration": "nikko",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      -4,
+      -6
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "东照宫",
+      "阳明门",
+      "眠猫"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Tokugawa Ieyasu's mausoleum, where the vermilion-and-gold Yomeimon Gate is a national treasure. The Sleeping Cat, the three wise monkeys and autumn maples complete Nikko.",
+    "descriptionJa": "徳川家康の霊廟。朱と金の陽明門は国宝で、眠り猫や三猿の彫刻、紅葉とともに日光を象徴します。",
+    "tagsEn": [
+      "Toshogu Shrine",
+      "Yomeimon Gate",
+      "Sleeping Cat"
+    ],
+    "tagsJa": [
+      "東照宮",
+      "陽明門",
+      "眠り猫"
+    ]
+  },
+  {
+    "id": "kamakura",
+    "name": "镰仓大佛",
+    "nameJa": "鎌倉大仏",
+    "nameEn": "Kamakura Great Buddha",
+    "prefectureCode": 14,
+    "latitude": 35.319,
+    "longitude": 139.551,
+    "category": "历史古都",
+    "description": "露天而坐的青铜大佛已有七百多年历史，松林与海风环抱。镰仓是湘南海岸与武家都城叠印之地。",
+    "illustration": "kamakura",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      -8,
+      10
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "镰仓大佛",
+      "长谷寺",
+      "江之岛"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "The outdoor bronze Great Buddha has sat here for over 700 years, embraced by pines and sea breeze. Kamakura layers a shogun's capital over the Shonan coast.",
+    "descriptionJa": "野外に坐す青銅の大仏は700年以上ここに座し、松林と海風に抱かれています。鎌倉は湘南の海岸と武家の都が重なる場所です。",
+    "tagsEn": [
+      "Great Buddha",
+      "Hase-dera",
+      "Enoshima"
+    ],
+    "tagsJa": [
+      "鎌倉大仏",
+      "長谷寺",
+      "江の島"
+    ]
+  },
+  {
+    "id": "tateyama",
+    "name": "立山黑部",
+    "nameJa": "立山黒部",
+    "nameEn": "Tateyama-Kurobe",
+    "prefectureCode": 16,
+    "latitude": 36.578,
+    "longitude": 137.623,
+    "category": "自然高山",
+    "description": "春季室堂的积雪回廊高达数米，雪墙夹道如白色峡谷。缆车、隧道巴士与黑部水库串联起北阿尔卑斯的纵贯。",
+    "illustration": "tateyama",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      18,
+      -6
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "雪之大谷",
+      "室堂",
+      "黑部水库"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "In spring, the snow corridor at Murodo towers metres high — a white canyon between snow walls. Cable cars, tunnel buses and the Kurobe Dam link the Northern Alps in one crossing.",
+    "descriptionJa": "春の室堂では、雪の壁に挟まれた「雪の大谷」が何メートルもそびえます。ロープウェイやトンネルバス、黒部ダムが北アルプスを縦断します。",
+    "tagsEn": [
+      "Snow Corridor",
+      "Murodo",
+      "Kurobe Dam"
+    ],
+    "tagsJa": [
+      "雪の大谷",
+      "室堂",
+      "黒部ダム"
+    ]
+  },
+  {
+    "id": "kanazawa",
+    "name": "金泽兼六园",
+    "nameJa": "兼六園",
+    "nameEn": "Kenrokuen, Kanazawa",
+    "prefectureCode": 17,
+    "latitude": 36.561,
+    "longitude": 136.656,
+    "category": "历史庭园",
+    "description": "日本三大庭园之一，冬日以绳索吊起的雪吊松最具辨识度。飞来峰的喷泉与古城遗址同在园内。",
+    "illustration": "kanazawa",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      -16,
+      -10
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "雪吊",
+      "飞来峰",
+      "近江町市场"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "One of Japan's Three Great Gardens; its signature is the rope-hung 'snow hangers' propping the pines in winter. The Kotoji lantern and castle remains stand together in the garden.",
+    "descriptionJa": "日本三名園の一つ。冬の雪吊り松が象徴的で、琴柱灯籠と城跡が園内に並びます。",
+    "tagsEn": [
+      "Snow hangers",
+      "Kotoji lantern",
+      "Omicho Market"
+    ],
+    "tagsJa": [
+      "雪吊り",
+      "琴柱灯籠",
+      "近江町市場"
+    ]
+  },
+  {
+    "id": "kamikochi",
+    "name": "上高地",
+    "nameJa": "上高地",
+    "nameEn": "Kamikochi",
+    "prefectureCode": 20,
+    "latitude": 36.246,
+    "longitude": 137.646,
+    "category": "自然山岳",
+    "description": "梓川清流穿过穗高连峰的怀抱，河童桥是经典观景点。春季新绿与秋季红叶的山色在湖面投下倒影。",
+    "illustration": "kamikochi",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      12,
+      12
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "梓川",
+      "穗高连峰",
+      "河童桥"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "The Azusa River runs clear through the embrace of the Hotaka peaks, with Kappabashi Bridge the classic viewpoint. Fresh spring green and autumn color reflect in the still water.",
+    "descriptionJa": "梓川の清流が穂高連峰の懐を流れ、河童橋が定番の展望点。春の新緑と秋の紅葉が静かな水面に映ります。",
+    "tagsEn": [
+      "Azusa River",
+      "Mt. Hotaka",
+      "Kappabashi Bridge"
+    ],
+    "tagsJa": [
+      "梓川",
+      "穂高連峰",
+      "河童橋"
+    ]
+  },
+  {
+    "id": "ise",
+    "name": "伊势神宫",
+    "nameJa": "伊勢神宮",
+    "nameEn": "Ise Jingu Shrine",
+    "prefectureCode": 24,
+    "latitude": 34.455,
+    "longitude": 136.719,
+    "category": "历史神社",
+    "description": "日本神社之宗，内宫的宇治桥与五十铃川在千年常绿林中每二十年以式年迁宫重建。",
+    "illustration": "ise",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      -8,
+      12
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "内宫",
+      "五十铃川",
+      "式年迁宫"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "The head shrine of Japanese Shinto; the Uji Bridge and the Isuzu River in the evergreen forest are rebuilt every twenty years in the Shikinen Sengu ritual.",
+    "descriptionJa": "日本神社界の総本山。常緑の森の中の宇治橋と五十鈴川は、20年ごとの式年遷宮で建て替わります。",
+    "tagsEn": [
+      "Inner Shrine",
+      "Isuzu River",
+      "Shikinen Sengu"
+    ],
+    "tagsJa": [
+      "内宮",
+      "五十鈴川",
+      "式年遷宮"
+    ]
+  },
+  {
+    "id": "nachi",
+    "name": "那智瀑布",
+    "nameJa": "那智の滝",
+    "nameEn": "Nachi Falls",
+    "prefectureCode": 30,
+    "latitude": 33.673,
+    "longitude": 135.889,
+    "category": "自然瀑布",
+    "description": "落差 133 米的生瀑从青山崖壁直泻池中，青岸渡寺的三重塔与瀑布同框是熊野古道的经典构图。",
+    "illustration": "nachi",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      8,
+      6
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "三重塔",
+      "熊野古道",
+      "青岸渡寺"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "A 133-metre fall drops straight from the green cliff into the pool below. Seiganto-ji's three-story pagoda framed with the falls is the classic view of the Kumano Kodo pilgrimage.",
+    "descriptionJa": "落差133メートルの那智の滝が青山の崖から池へ直落します。青岸渡寺の三重塔と滝の同框は熊野古道の定番構図です。",
+    "tagsEn": [
+      "Three-story pagoda",
+      "Kumano Kodo",
+      "Seiganto-ji"
+    ],
+    "tagsJa": [
+      "三重塔",
+      "熊野古道",
+      "青岸渡寺"
+    ]
+  },
+  {
+    "id": "tottori",
+    "name": "鸟取沙丘",
+    "nameJa": "鳥取砂丘",
+    "nameEn": "Tottori Sand Dunes",
+    "prefectureCode": 31,
+    "latitude": 35.541,
+    "longitude": 134.227,
+    "category": "自然地形",
+    "description": "绵延约 16 公里的日本最大沙丘群，骆驼漫步与滑沙是招牌体验，远处大山常年积雪为沙漠添了背景。",
+    "illustration": "tottori",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      0,
+      -4
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "沙丘",
+      "大山",
+      "沙之美术馆"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Japan's largest dune field stretches some 16 kilometres along the coast. Camel walks and sandboarding are signature experiences, with snow-capped Mt. Daisen watching from behind.",
+    "descriptionJa": "海岸沿いに約16キロ続く日本最大の砂丘群。ラクダ歩きやサンドボードが定番で、背後には雪を頂く大山が見えます。",
+    "tagsEn": [
+      "Sand dunes",
+      "Mt. Daisen",
+      "Sand Museum"
+    ],
+    "tagsJa": [
+      "鳥取砂丘",
+      "大山",
+      "砂の美術館"
+    ]
+  },
+  {
+    "id": "shodoshima",
+    "name": "小豆岛天使之路",
+    "nameJa": "小豆島・天使の散歩道",
+    "nameEn": "Angel Road, Shodoshima",
+    "prefectureCode": 37,
+    "latitude": 34.483,
+    "longitude": 134.185,
+    "category": "海岸自然",
+    "description": "退潮时海面下浮现的沙洲小径连接大小岛屿，仅在干潮前后数小时出现。牵手走过，据信能幸福降临。",
+    "illustration": "shodoshima",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      4,
+      10
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "天使之路",
+      "橄榄公园",
+      "寒霞溪"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "At low tide a sandbar path emerges connecting the islands, visible only for a few hours around ebb tide. Legend says lovers who cross hand in hand will be blessed with happiness.",
+    "descriptionJa": "干潮時にだけ海面下から姿を現す砂州の小径で、引き潮の数時間だけ現れます。手をつないで渡ると幸せになるといわれます。",
+    "tagsEn": [
+      "Angel Road",
+      "Olive Park",
+      "Kankakei Gorge"
+    ],
+    "tagsJa": [
+      "天使の散歩道",
+      "オリーブ公園",
+      "寒霞渓"
+    ]
+  },
+  {
+    "id": "takachiho",
+    "name": "高千穗峡",
+    "nameJa": "高千穂峡",
+    "nameEn": "Takachiho Gorge",
+    "prefectureCode": 45,
+    "latitude": 32.712,
+    "longitude": 131.31,
+    "category": "自然峡谷",
+    "description": "火山熔岩冷却形成的 V 字峡谷，翡翠色的五濑川与真名井瀑布相接。划一只小船，在岩壁间看瀑成帘。",
+    "illustration": "takachiho",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      12,
+      2
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "游船",
+      "真名井瀑布",
+      "天岩户"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "A V-shaped gorge cut through cooled lava rock, where the emerald Gokase River meets the Manai Falls. Paddle a small boat between the cliffs and gaze up at the falls like a curtain.",
+    "descriptionJa": "冷えた溶岩が刻んだV字峡谷。翡翠色の五ヶ瀬川と真名井の滝が出会います。小舟を漕いで岩壁の間から滝を眺めます。",
+    "tagsEn": [
+      "Rowboat",
+      "Manai Falls",
+      "Amanoiwato"
+    ],
+    "tagsJa": [
+      "貸しボート",
+      "真名井の滝",
+      "天岩戸"
+    ]
+  },
+  {
+    "id": "kumamoto",
+    "name": "熊本城·熊本熊",
+    "nameJa": "熊本城・くまモン",
+    "nameEn": "Kumamoto Castle & Kumamon",
+    "prefectureCode": 43,
+    "latitude": 32.806,
+    "longitude": 130.707,
+    "category": "城堡与吉祥物",
+    "description": "黑墙白檐的熊本城是日本三大名城之一，县吉祥物熊本熊以红腮与圆耳风靡全国，在熊本市内随处可见。",
+    "illustration": "kumamoto",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      6,
+      10
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "熊本熊",
+      "熊本城",
+      "武士之城"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目熊本熊题材原创矢量插画（熊本熊形象版权归熊本县）",
+      "license": "致敬性描绘 kumamon",
+      "url": ""
+    },
+    "descriptionEn": "Kumamoto Castle, with its black walls and white trim, is one of Japan's three great castles. Prefectural mascot Kumamon — round ears and red cheeks — is famous nationwide and all over the city.",
+    "descriptionJa": "黒壁白檐の熊本城は日本三大名城の一つ。県のマスコット・くまモンは丸い耳と赤い頬で全国的に人気があり、市内至る所で見かけます。",
+    "tagsEn": [
+      "Kumamon",
+      "Kumamoto Castle",
+      "Samurai castle"
+    ],
+    "tagsJa": [
+      "くまモン",
+      "熊本城",
+      "武士の城"
+    ]
+  },
+  {
+    "id": "beppu",
+    "name": "别府温泉",
+    "nameJa": "別府温泉",
+    "nameEn": "Beppu Onsen",
+    "prefectureCode": 44,
+    "latitude": 33.284,
+    "longitude": 131.496,
+    "category": "温泉街",
+    "description": "泉源数量与涌出量居日本首位。海地狱的钴蓝温泉与血池地狱的朱红池水蒸汽缭绕，是别府的地狱巡礼。",
+    "illustration": "beppu",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      10,
+      -6
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "地狱温泉",
+      "海地狱",
+      "砂蒸浴"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Beppu has Japan's greatest number and volume of hot springs. The cobalt Umi Jigoku and vermilion Chinoike Jigoku steam on the famous 'hell tour'.",
+    "descriptionJa": "源泉数と湧出量で日本一の別府。海地獄のコバルトブルーと血の池地獄の朱い池が蒸気を上げ、「地獄めぐり」の舞台です。",
+    "tagsEn": [
+      "Hell springs",
+      "Umi Jigoku",
+      "Sand baths"
+    ],
+    "tagsJa": [
+      "地獄温泉",
+      "海地獄",
+      "砂蒸し"
+    ]
+  },
+  {
+    "id": "sakurajima",
+    "name": "樱岛",
+    "nameJa": "桜島",
+    "nameEn": "Sakurajima, Kagoshima",
+    "prefectureCode": 46,
+    "latitude": 31.584,
+    "longitude": 130.657,
+    "category": "自然火山",
+    "description": "鹿儿岛湾中央仍在喷发的活火山，喷烟与熔岩流是日常风景。轮渡十五分钟即可登岛，遇上樱岛萝卜的话个头惊人。",
+    "illustration": "sakurajima",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 2,
+    "offset": [
+      -8,
+      6
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "活火山",
+      "樱岛渡轮",
+      "锦江湾"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "A still-erupting volcano in the middle of Kagoshima Bay, where ash plumes and lava flows are everyday scenery. A 15-minute ferry reaches the island — and try the giant Sakurajima radishes.",
+    "descriptionJa": "鹿児島湾の真ん中で今も噴火する活火山。噴煙と溶岩流は日常の風景で、フェリーで15分。巨大な桜島大根も名物です。",
+    "tagsEn": [
+      "Active volcano",
+      "Sakurajima Ferry",
+      "Kinko Bay"
+    ],
+    "tagsJa": [
+      "活火山",
+      "桜島フェリー",
+      "錦江湾"
+    ]
+  },
+  {
+    "id": "ishigaki",
+    "name": "石垣岛",
+    "nameJa": "石垣島",
+    "nameEn": "Ishigaki Island",
+    "prefectureCode": 47,
+    "latitude": 24.341,
+    "longitude": 124.156,
+    "category": "海岛自然",
+    "description": "八重山诸岛的门户，川平湾的祖母绿海水与珊瑚礁闻名。登岛望向西表岛的原始丛林，是南国离岛的据点。",
+    "illustration": "ishigaki",
+    "thumbnail": "",
+    "gallery": [],
+    "priority": 3,
+    "offset": [
+      0,
+      -6
+    ],
+    "parentId": null,
+    "children": [],
+    "tags": [
+      "川平湾",
+      "西表岛",
+      "珊瑚礁"
+    ],
+    "themes": [
+      "scenic"
+    ],
+    "source": {
+      "author": "本项目原创矢量插画",
+      "license": "Original",
+      "url": ""
+    },
+    "descriptionEn": "Gateway to the Yaeyama Islands; Kabira Bay's emerald sea and coral reefs are famed. From here, look across to the primeval jungle of Iriomote Island.",
+    "descriptionJa": "八重山諸島の玄関口。川平湾のエメラルド色の海とサンゴ礁が有名で、西表島の原始林を望む南の島々の拠点です。",
+    "tagsEn": [
+      "Kabira Bay",
+      "Iriomote Island",
+      "Coral reefs"
+    ],
+    "tagsJa": [
+      "川平湾",
+      "西表島",
+      "サンゴ礁"
+    ]
+  }
+]

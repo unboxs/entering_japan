@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
 import { attractions, prefectures } from './lib/geo';
+import { REGION_ORDER, regionOfSpot } from './lib/regions';
+import type { RegionTab } from './lib/regions';
 import { JapanMap } from './components/JapanMap';
 import { IllustrationScene } from './components/Illustration';
 import { WeatherIcon } from './components/WeatherEffects';
@@ -24,10 +26,15 @@ export default function App() {
   const [locale, setLocale] = useState<Locale>(() => detectLocale());
   const [weatherById, setWeatherById] = useState<Record<string, SpotWeather>>({});
   const [effectsOn, setEffectsOn] = useState(true);
+  const [activeRegion, setActiveRegion] = useState<RegionTab>('all');
 
   const t = UI[locale];
   const selected = attractions.find((a) => a.id === selectedId) ?? null;
   const selectedWeather = selected ? weatherById[selected.id] : undefined;
+  const visibleSpots =
+    activeRegion === 'all'
+      ? attractions
+      : attractions.filter((a) => regionOfSpot(a) === activeRegion);
 
   useEffect(() => {
     document.documentElement.lang = locale === 'zh' ? 'zh-CN' : locale;
@@ -181,10 +188,25 @@ export default function App() {
           )}
 
           <nav className="spot-list" aria-label={t.navSpots}>
+            <div className="region-tabs" role="tablist" aria-label={t.regionTabsLabel}>
+              {(['all', ...REGION_ORDER] as RegionTab[]).map((r) => (
+                <button
+                  key={r}
+                  type="button"
+                  role="tab"
+                  data-region={r}
+                  className={activeRegion === r ? 'region-tab active' : 'region-tab'}
+                  aria-selected={activeRegion === r}
+                  onClick={() => setActiveRegion(r)}
+                >
+                  {r === 'all' ? t.regionAll : localizedRegion(r, locale)}
+                </button>
+              ))}
+            </div>
             <h3>
-              {t.spotListTitle}（{attractions.length}）
+              {t.spotListTitle}（{visibleSpots.length}）
             </h3>
-            {attractions.map((a) => {
+            {visibleSpots.map((a) => {
               const w = weatherById[a.id];
               return (
                 <button

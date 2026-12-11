@@ -39,8 +39,9 @@ function Sapporo() {
   return (
     <>
       <Ground />
-      <path d="M-42 -2 L-18 -34 L-4 -20 L8 -38 L26 -18 L42 -2 Z" fill={SKY} opacity="0.75" />
-      <path d="M8 -38 L2 -30 L6 -28 L10 -31 L15 -27 L20 -31 Z" fill="#fbf7ec" />
+      <path d="M-42 -2 L-26 -32 L-10 -2 Z M8 -2 L24 -26 L40 -2 Z" fill={SKY} opacity="0.75" />
+      <path d="M-26 -32 L-30 -26 L-27 -24 L-26 -26.5 L-25 -24 L-22 -26 Z" fill="#fbf7ec" />
+      <path d="M24 -26 L21 -21.5 L22.5 -20 L24 -22 L25.5 -20 L27 -21.5 Z" fill="#fbf7ec" />
       <g fill={WALL}>
         <path d="M-6 0 L-2 -30 L2 -30 L6 0 Z" />
         <rect x="-7" y="-34" width="14" height="6" fill={PINE} />
@@ -49,8 +50,8 @@ function Sapporo() {
       </g>
       <Pine x={-22} y={0} s={1.15} />
       <Pine x={24} y={0} s={0.9} />
-      <ellipse cx="-30" cy="-1" rx="10" ry="3" fill="#fbf7ec" />
-      <ellipse cx="32" cy="-1" rx="9" ry="3" fill="#fbf7ec" />
+      <ellipse cx="-32" cy="-1" rx="10" ry="3" fill="#fbf7ec" />
+      <ellipse cx="34" cy="-1" rx="9" ry="3" fill="#fbf7ec" />
     </>
   );
 }
@@ -64,9 +65,9 @@ function Furano() {
       <path d="M-44 1 Q0 -5 44 1 L44 4 L-44 4 Z" fill="#b3a1cc" />
       <path d="M-30 -2 Q0 -7 30 -2 M-24 0 Q0 -4 24 0" fill="none" stroke="#7d6a9e" strokeWidth="1.4" />
       <g>
-        <rect x="14" y="-20" width="18" height="12" fill={SHU_L} />
-        <path d="M12 -20 L23 -28 L34 -20 Z" fill="#a8573f" />
-        <rect x="20" y="-14" width="6" height="6" fill={WALL} />
+        <rect x="14" y="-18" width="18" height="12" fill={SHU_L} />
+        <path d="M12 -18 L23 -26 L34 -18 Z" fill="#a8573f" />
+        <rect x="20" y="-12" width="6" height="6" fill={WALL} />
       </g>
       <circle cx="-30" cy="-34" r="6" fill="#dfa94e" stroke="none" opacity="0.9" />
     </>
@@ -86,7 +87,7 @@ function Matsushima() {
         <path d="M16 -9 L18 -3 L20 -9" fill={WOOD} />
         <ellipse cx="2" cy="-18" rx="9" ry="4.5" fill={PINE_D} />
       </g>
-      <path d="M-38 -2 Q-14 -14 8 -3" fill="none" stroke={SHU} strokeWidth="3" />
+      <path d="M-38 -2 Q-15 -14 8 -2" fill="none" stroke={SHU} strokeWidth="3" />
     </>
   );
 }
@@ -117,7 +118,7 @@ function Fuji() {
     <>
       <Ground />
       <path d="M-42 0 L-6 -44 L30 0 Z" fill="#7d9db3" />
-      <path d="M-6 -44 L-15 -32 L-10 -29 L-5 -32 L0 -28 L5 -31 L9 -34 Z" fill="#fbf7ec" />
+      <path d="M-6 -44 L-15 -32 L-10 -29 L-6 -32 L-2 -29 L3 -32 Z" fill="#fbf7ec" />
       <path d="M-14 -22 Q-6 -18 2 -22 M-8 -13 Q-2 -10 4 -13" fill="none" stroke={SKY} strokeWidth="2" opacity="0.8" />
       <ellipse cx="16" cy="-3" rx="24" ry="4" fill={WATER} stroke="none" opacity="0.85" />
       <path d="M22 -4 l4 -6 l4 6 Z" fill={SKY} />
@@ -172,7 +173,7 @@ function Kyoto() {
       <Ground />
       <PagodaTiers x={-8} tiers={5} base={0} w0={26} />
       <g>
-        <path d="M18 0 L20 -18 L22 -18 L24 0 Z" fill={WOOD} />
+        <path d="M19.5 0 L19.5 -18 L22.5 -18 L22.5 0 Z" fill={WOOD} />
         <ellipse cx="21" cy="-24" rx="13" ry="9" fill={SHU_L} />
         <ellipse cx="12" cy="-19" rx="8" ry="6" fill="#dfa94e" />
         <ellipse cx="30" cy="-19" rx="8" ry="6" fill={SHU} />
@@ -209,14 +210,21 @@ function Nara() {
       <Ground />
       <PagodaTiers x={-26} tiers={3} base={-2} w0={16} />
       <g>
-        <path d="M-4 -12 L14 -12 L16 -4 L-2 -4 Z" fill={WOOD} />
+        {/* 水平躯干（上下边水平） */}
+        <path d="M-4 -12 L14 -12 L14 -4 L-4 -4 Z" fill={WOOD} />
+        {/* 脖子从躯干前上方伸向右上，头部朝右 */}
         <path d="M10 -12 L16 -22 L22 -20 L16 -10 Z" fill={WOOD} />
         <ellipse cx="23" cy="-20" rx="5" ry="4" fill={WOOD} />
+        {/* 鹿角 */}
         <path d="M21 -24 L19 -28 M25 -24 L27 -28" stroke={INK} strokeWidth="1.6" fill="none" />
-        <path d="M-2 -4 L-3 0 M2 -4 L2 0 M12 -4 L12 0 M15 -4 L16 0" stroke={WOOD} strokeWidth="2.2" fill="none" />
+        {/* 四条竖直的腿，站在地面 y=0 */}
+        <path d="M-2 -4 L-2 0 M2 -4 L2 0 M12 -4 L12 0 M15 -4 L15 0" stroke={WOOD} strokeWidth="2.2" fill="none" />
+        {/* 尾巴 */}
         <path d="M-4 -9 L-7 -5" stroke={WOOD} strokeWidth="2" fill="none" />
+        {/* 白色斑点（奈良鹿特征） */}
         <circle cx="4" cy="-9" r="1.4" fill={WALL} stroke="none" />
         <circle cx="9" cy="-8" r="1.4" fill={WALL} stroke="none" />
+        {/* 眼睛 */}
         <circle cx="24" cy="-19" r="1.1" fill={INK} stroke="none" />
       </g>
       <g fill="#9db3ad">
@@ -238,7 +246,7 @@ function Miyajima() {
         <path d="M-16 -2 L-13 -22 L-10 -2 Z M6 -2 L9 -22 L12 -2 Z" fill={SHU} />
         <path d="M-22 -26 Q-2 -30 18 -26 L18 -22 Q-2 -25 -22 -22 Z" fill={SHU_L} />
         <path d="M-18 -16 Q-2 -18 14 -16 L14 -13 Q-2 -14 -18 -13 Z" fill={SHU} />
-        <rect x="-2" y="-18" width="4" height="16" fill={SHU_L} />
+        <rect x="-4" y="-18" width="4" height="16" fill={SHU_L} />
       </g>
       <path d="M22 -1 l6 -4 l6 4 Z" fill={WOOD} />
     </>
@@ -249,9 +257,12 @@ function Fukuoka() {
   return (
     <>
       <Ground />
-      <path d="M-6 0 L-2 -38 L10 -38 L14 0 Z" fill="#eef3f1" />
-      <path d="M-3 -30 L9 -30 M-2 -20 L11 -20" stroke={SKY} strokeWidth="1.8" fill="none" />
-      <path d="M-4 -38 Q4 -50 14 -40 L12 -34 Q4 -40 -2 -32 Z" fill={SKY} />
+      {/* 收分塔身（上窄下宽），以 x=0 左右对称 */}
+      <path d="M-8 0 L-4 -38 L4 -38 L8 0 Z" fill="#eef3f1" />
+      {/* 横向装饰线，随收分对称 */}
+      <path d="M-4.5 -30 L4.5 -30 M-5.5 -20 L5.5 -20" stroke={SKY} strokeWidth="1.8" fill="none" />
+      {/* 弧形观景顶，以 x=0 左右对称 */}
+      <path d="M-5 -38 Q0 -52 5 -38 Z" fill={SKY} />
       <path d="M-40 1 Q0 5 40 1 L40 5 L-40 5 Z" fill={SAND} stroke="none" />
       <Waves y={-2} />
       <path d="M24 -4 l5 -3 l5 3 Z" fill={SHU} />
@@ -318,7 +329,7 @@ function Hiraizumi() {
       <rect x="-14" y="-18" width="28" height="18" fill={WALL} />
       <path d="M-20 -18 L0 -28 L20 -18 Z" fill="#dfa94e" />
       <path d="M-8 -18 L-8 -4 M0 -18 L0 -4 M8 -18 L8 -4" stroke={SHU} strokeWidth="2" />
-      <ellipse cx="2" cy="-2" rx="20" ry="3.5" fill={WATER} stroke="none" opacity="0.8" />
+      <ellipse cx="0" cy="-2" rx="20" ry="3.5" fill={WATER} stroke="none" opacity="0.8" />
     </>
   );
 }
@@ -377,7 +388,7 @@ function Nikko() {
       <Pine x={-32} y={0} s={1.3} />
       <Pine x={32} y={0} s={1.15} />
       <g>
-        <path d="M-12 0 L-10 -26 L-6 -26 L-5 0 Z M6 0 L5 -26 L10 -26 L12 0 Z" fill={SHU} />
+        <path d="M-12 0 L-10 -26 L-6 -26 L-6 0 Z M6 0 L6 -26 L10 -26 L12 0 Z" fill={SHU} />
         <rect x="-15" y="-30" width="30" height="5" fill={SHU_L} />
         <path d="M-18 -30 L0 -40 L18 -30 Z" fill={ROOF} />
         <circle cx="-10" cy="-33" r="1.6" fill="#dfa94e" stroke="none" />
@@ -413,7 +424,7 @@ function Tateyama() {
       <path d="M-42 2 L-16 -30 L-8 -30 L-12 2 Z" fill="#fbf7ec" />
       <path d="M42 2 L16 -30 L8 -30 L12 2 Z" fill="#fbf7ec" />
       <path d="M-10 2 L-3 -26 L3 -26 L10 2 Z" fill="#cfe0e4" stroke="none" />
-      <rect x="-2" y="-6" width="5" height="4" fill={SHU_L} stroke="none" />
+      <rect x="-2.5" y="-6" width="5" height="4" fill={SHU_L} stroke="none" />
     </>
   );
 }
@@ -422,19 +433,22 @@ function Kanazawa() {
   return (
     <>
       <Ground />
-      <ellipse cx="-18" cy="-2" rx="16" ry="5" fill="#fbf7ec" />
+      <ellipse cx="-16" cy="-1" rx="17" ry="4" fill="#fbf7ec" stroke="none" />
       <g>
-        <path d="M-14 0 Q-12 -16 -8 -24" fill="none" stroke={WOOD} strokeWidth="3.5" />
-        <path d="M-14 0 L-24 -18 M-12 -12 L-20 -4 M-11 -16 L-2 -8" stroke={INK} strokeWidth="1.6" fill="none" />
-        <ellipse cx="-16" cy="-24" rx="13" ry="7" fill={PINE_D} />
-        <ellipse cx="-16" cy="-28" rx="10" ry="3.5" fill="#fbf7ec" stroke="none" />
-        <ellipse cx="-26" cy="-18" rx="8" ry="5" fill={PINE} />
+        <path d="M-16 0 L-15 -22" stroke={WOOD} strokeWidth="3.5" fill="none" />
+        <ellipse cx="-16" cy="-26" rx="13" ry="7" fill={PINE_D} />
+        <ellipse cx="-24" cy="-21" rx="8" ry="5" fill={PINE} />
+        <ellipse cx="-8" cy="-21" rx="8" ry="5" fill={PINE} />
+        <path d="M-28 -25 L-32 -1 M-4 -25 L0 -1" stroke={INK} strokeWidth="1.2" fill="none" />
       </g>
       <g fill="#9db3ad">
-        <rect x="16" y="-12" width="5" height="12" />
-        <path d="M14 -12 L23 -12 L18.5 -17 Z" />
+        <rect x="14" y="-4" width="6" height="4" />
+        <rect x="15" y="-14" width="4" height="10" />
+        <rect x="13" y="-19" width="8" height="5" />
+        <path d="M12 -19 L22 -19 L17 -24 Z" />
+        <circle cx="17" cy="-25.5" r="1.2" />
       </g>
-      <path d="M8 -26 L30 -26 L26 -30 L12 -30 Z" fill={ROOF} />
+      <ellipse cx="31" cy="0" rx="10" ry="3" fill={WATER} stroke="none" opacity="0.85" />
     </>
   );
 }
@@ -444,9 +458,10 @@ function Kamikochi() {
     <>
       <Ground />
       <path d="M-44 0 L-30 -30 L-18 -16 L-6 -38 L6 -20 L18 -34 L30 -14 L44 -24 L44 0 Z" fill={SKY} opacity="0.75" />
-      <path d="M-6 -38 L-10 -32 L-4 -30 L0 -33 Z M18 -34 L15 -29 L20 -28 Z" fill="#fbf7ec" />
-      <path d="M-6 2 Q-2 -14 4 -24" fill="none" stroke="#5fa8bf" strokeWidth="6" />
-      <path d="M-8 -10 Q0 -15 10 -10" fill="none" stroke={SHU} strokeWidth="2.6" />
+      <path d="M-6 -38 L-10 -33 L-7 -31 L-6 -33 L-5 -31 L-2 -33 Z" fill="#fbf7ec" />
+      <path d="M18 -34 L14 -30 L16 -28.5 L18 -31 L20 -28.5 L22 -30 Z" fill="#fbf7ec" />
+      <path d="M-5 2 Q-1 -10 3 -22" fill="none" stroke="#5fa8bf" strokeWidth="6" />
+      <path d="M-9 -10 Q0 -13 9 -10" fill="none" stroke={SHU} strokeWidth="2.6" />
       <Pine x={-26} y={0} s={1.25} />
       <Pine x={28} y={0} s={1} />
     </>
@@ -477,8 +492,8 @@ function Nachi() {
     <>
       <PagodaTiers x={-26} tiers={3} base={0} w0={15} />
       <path d="M6 0 Q10 -30 22 -44 L44 -44 L44 0 Z" fill={PINE_D} opacity="0.8" />
-      <path d="M14 -44 L12 -8 M20 -44 L19 -8 M26 -44 L26 -8" stroke="#eef3f1" strokeWidth="2.6" fill="none" />
-      <ellipse cx="18" cy="-2" rx="20" ry="4.5" fill={WATER} stroke="none" opacity="0.85" />
+      <path d="M14 -44 L14 -8 M20 -44 L20 -8 M26 -44 L26 -8" stroke="#eef3f1" strokeWidth="2.6" fill="none" />
+      <ellipse cx="20" cy="-2" rx="20" ry="4.5" fill={WATER} stroke="none" opacity="0.85" />
       <Pine x={-6} y={0} s={0.9} />
     </>
   );
@@ -488,11 +503,10 @@ function Tottori() {
   return (
     <>
       <Ground />
-      <path d="M-2 -34 L10 -22 L18 -26 L26 -18 L18 -14 L-12 -16 Z" fill={SKY} opacity="0.8" />
-      <path d="M-4 -25 L2 -20 L8 -24 Z" fill="#fbf7ec" stroke="none" />
       <path d="M-44 0 Q-18 -16 6 -10 T44 -2 L44 3 L-44 3 Z" fill={SAND} />
+      <path d="M-44 -5 Q-16 -13 10 -8 T44 -3" fill="none" stroke="#c9ae76" strokeWidth="1.6" />
       <path d="M-44 1 Q-6 -8 30 -2" fill="none" stroke="#c9ae76" strokeWidth="2" />
-      <circle cx="28" cy="-38" r="5.5" fill="#dfa94e" stroke="none" opacity="0.9" />
+      <circle cx="30" cy="-36" r="5.5" fill="#dfa94e" stroke="none" opacity="0.9" />
       <ellipse cx="-12" cy="-6" rx="2" ry="1.2" fill={INK} opacity="0.4" stroke="none" />
       <ellipse cx="-4" cy="-8" rx="2" ry="1.2" fill={INK} opacity="0.4" stroke="none" />
       <ellipse cx="4" cy="-9" rx="2" ry="1.2" fill={INK} opacity="0.4" stroke="none" />
@@ -520,11 +534,11 @@ function Takachiho() {
     <>
       <Ground />
       <path d="M-44 -40 L-16 -12 L-8 0 L-26 0 L-34 -16 Z" fill="#7d9b84" />
-      <path d="M44 -38 L18 -12 L10 0 L28 0 L36 -16 Z" fill="#6d8a74" />
+      <path d="M44 -40 L18 -12 L10 0 L28 0 L36 -16 Z" fill="#6d8a74" />
       <path d="M-30 -30 L-24 -12" stroke="#eef3f1" strokeWidth="2.2" fill="none" />
-      <path d="M-8 0 L-2 -8 L8 0 Z" fill="#57a98f" stroke="none" />
-      <path d="M-4 -3 L6 -3 L4 1 L-2 1 Z" fill={WOOD} />
-      <circle cx="1" cy="-6" r="2" fill={SHU} stroke="none" />
+      <path d="M-7 0 L0 -8 L7 0 Z" fill="#57a98f" stroke="none" />
+      <path d="M-5 -3 L5 -3 L3 1 L-3 1 Z" fill={WOOD} />
+      <circle cx="0" cy="-6" r="2" fill={SHU} stroke="none" />
       <Pine x={-34} y={-20} s={0.8} />
       <Pine x={34} y={-18} s={0.9} />
     </>
@@ -535,12 +549,12 @@ function Kumamoto() {
   return (
     <>
       <Ground />
-      <path d="M-34 0 L-28 -12 L-6 -12 L-2 0 Z" fill="#9db3ad" />
+      <path d="M-34 0 L-28 -12 L-8 -12 L-2 0 Z" fill="#9db3ad" />
       <g>
         <rect x="-26" y="-22" width="20" height="10" fill="#565d60" />
-        <rect x="-22" y="-31" width="14" height="9" fill={WALL} />
+        <rect x="-23" y="-31" width="14" height="9" fill={WALL} />
         <path d="M-29 -22 L-16 -28 L-3 -22 Z" fill={ROOF} />
-        <path d="M-24 -31 L-15 -36 L-6 -31 Z" fill={ROOF} />
+        <path d="M-25 -31 L-16 -36 L-7 -31 Z" fill={ROOF} />
       </g>
       <g>
         <ellipse cx="18" cy="-12" rx="11" ry="11" fill="#2b2b2e" />
@@ -579,10 +593,10 @@ function Sakurajima() {
   return (
     <>
       <Ground />
-      <path d="M-30 0 L-4 -32 L22 -32 L38 0 Z" fill="#8b9491" />
-      <path d="M-4 -32 L22 -32 L18 -27 L0 -27 Z" fill="#6e7773" />
-      <ellipse cx="16" cy="-38" rx="9" ry="4.5" fill="#b9c0bb" opacity="0.8" stroke="none" />
-      <ellipse cx="26" cy="-44" rx="12" ry="5" fill="#c9cfc9" opacity="0.65" stroke="none" />
+      <path d="M-32 0 L-9 -32 L9 -32 L32 0 Z" fill="#8b9491" />
+      <path d="M-9 -32 L9 -32 L5 -27 L-5 -27 Z" fill="#6e7773" />
+      <ellipse cx="0" cy="-37" rx="9" ry="4.5" fill="#b9c0bb" opacity="0.8" stroke="none" />
+      <ellipse cx="0" cy="-43" rx="12" ry="5" fill="#c9cfc9" opacity="0.65" stroke="none" />
       <path d="M-40 1 Q0 5 40 1 L40 5 L-40 5 Z" fill={WATER} stroke="none" />
       <Pine x={-32} y={0} s={0.9} />
     </>

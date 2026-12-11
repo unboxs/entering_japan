@@ -14,6 +14,8 @@ export interface UIStrings {
   legend2: string;
   legend3: string;
   spotListTitle: string;
+  regionAll: string;
+  regionTabsLabel: string;
   locateBtn: string;
   level2Btn: string;
   level2Title: string;
@@ -55,6 +57,8 @@ const zh: UIStrings = {
   legend2: '放大后：更多区域与名称',
   legend3: '深度放大：小景区逐一现身',
   spotListTitle: '代表性旅游区域',
+  regionAll: '全部',
+  regionTabsLabel: '按地理分区筛选',
   locateBtn: '在地图上定位',
   level2Btn: '进入小景区（第二层 · 规划中）',
   level2Title: '第二层小景区地图尚未开发',
@@ -96,6 +100,8 @@ const en: UIStrings = {
   legend2: 'Zoom in: more areas and names',
   legend3: 'Deep zoom: every little spot appears',
   spotListTitle: 'Scenic areas',
+  regionAll: 'All',
+  regionTabsLabel: 'Filter by region',
   locateBtn: 'Fly to this spot',
   level2Btn: 'Explore sub-areas (Layer 2 · planned)',
   level2Title: 'Layer 2 maps are not built yet',
@@ -137,6 +143,8 @@ const ja: UIStrings = {
   legend2: '拡大後：地域と地名が増えます',
   legend3: '深く拡大：細かなスポットが出現します',
   spotListTitle: '代表的な観光エリア',
+  regionAll: 'すべて',
+  regionTabsLabel: '地方区分で絞り込む',
   locateBtn: 'この場所へ移動',
   level2Btn: '細部エリアへ（第二層 · 予定中）',
   level2Title: '第二層マップはまだ開発中です',
@@ -228,7 +236,7 @@ export const REGION_I18N: Record<string, Record<Locale, string>> = {
   東北: { zh: '东北', en: 'Tohoku', ja: '東北' },
   関東: { zh: '关东', en: 'Kanto', ja: '関東' },
   中部: { zh: '中部', en: 'Chubu', ja: '中部' },
-  近畿: { zh: '近畿', en: 'Kansai', ja: '近畿' },
+  近畿: { zh: '关西', en: 'Kansai', ja: '近畿' },
   中国: { zh: '中国地方', en: 'Chugoku', ja: '中国地方' },
   四国: { zh: '四国', en: 'Shikoku', ja: '四国' },
   '九州・沖縄': { zh: '九州·冲绳', en: 'Kyushu & Okinawa', ja: '九州・沖縄' },

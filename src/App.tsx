@@ -20,6 +20,9 @@ function condLabel(t: UIStrings, c: Condition): string {
   : c === 'fog' ? t.condFog : c === 'rain' ? t.condRain : c === 'snow' ? t.condSnow : t.condThunder;
 }
 
+/* 手机端「详情」按钮文案（桌面端不显示该按钮） */
+const DETAIL_BTN: Record<Locale, string> = { zh: '详情', en: 'Details', ja: '詳細' };
+
 export default function App() {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [focusNonce, setFocusNonce] = useState(0);
@@ -27,6 +30,7 @@ export default function App() {
   const [weatherById, setWeatherById] = useState<Record<string, SpotWeather>>({});
   const [effectsOn, setEffectsOn] = useState(true);
   const [activeRegion, setActiveRegion] = useState<RegionTab>('all');
+  const [drawerOpen, setDrawerOpen] = useState(false);
 
   const t = UI[locale];
   const selected = attractions.find((a) => a.id === selectedId) ?? null;
@@ -59,10 +63,105 @@ export default function App() {
     };
   }, []);
 
+  useEffect(() => {
+    if (!drawerOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setDrawerOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [drawerOpen]);
+
   const focusSpot = (id: string) => {
     setSelectedId(id);
     setFocusNonce((n) => n + 1);
   };
+
+  /* 详情卡内容：桌面端显示在右侧栏顶部；手机端通过底部抽屉显示 */
+  const detailCard = selected ? (
+    <article className="detail-card">
+      <button
+        type="button"
+        className="close-btn"
+        onClick={() => {
+          setSelectedId(null);
+          setDrawerOpen(false);
+        }}
+        aria-label={t.closeLabel}
+      >
+        ×
+      </button>
+      <svg viewBox="-46 -62 92 70" className="detail-illus" aria-hidden>
+        <IllustrationScene kind={selected.illustration} />
+      </svg>
+      <p className="detail-cat">
+        {localizedCategory(selected.category, locale)} ·{' '}
+        {prefOf(selected.prefectureCode)?.name}
+        {prefOf(selected.prefectureCode) && (
+          <span className="detail-region">
+            （{localizedRegion(prefOf(selected.prefectureCode)!.region, locale)}）
+          </span>
+        )}
+      </p>
+      <h2>
+        {localizedName(selected, locale)}
+        <span className="ja">{selected.nameJa}</span>
+        <span className="en-sm">{selected.nameEn}</span>
+      </h2>
+      <p className="detail-desc">{localizedDescription(selected, locale)}</p>
+      <ul className="tags">
+        {localizedTags(selected, locale).map((tag) => (
+          <li key={tag}>{tag}</li>
+        ))}
+      </ul>
+      {selectedWeather ? (
+        <div className="detail-weather">
+          <WeatherIcon condition={selectedWeather.condition} size={26} />
+          <span className="detail-weather-main">
+            {condLabel(t, selectedWeather.condition)} {selectedWeather.tempC}°C
+          </span>
+          <span className="detail-weather-meta">
+            <span className="wind-arrow" style={{ transform: `rotate(${selectedWeather.windDir ?? 270}deg)` }} aria-hidden>
+              ↑
+            </span>
+            {t.wind} {selectedWeather.windKmh} km/h ·{' '}
+            {selectedWeather.source === 'live' ? t.sourceLive : t.sourceDemo}
+          </span>
+        </div>
+      ) : (
+        <div className="detail-weather detail-weather-empty">{t.weatherUnavailable}</div>
+      )}
+      <p className="coords">
+        {selected.latitude.toFixed(2)}°N, {selected.longitude.toFixed(2)}°E
+      </p>
+      <div className="detail-actions">
+        <button type="button" className="primary-btn" onClick={() => focusSpot(selected.id)}>
+          {t.locateBtn}
+        </button>
+        <button type="button" className="ghost-btn" disabled title={t.level2Title}>
+          {t.level2Btn}
+        </button>
+      </div>
+    </article>
+  ) : (
+    <article className="intro-card">
+      <h2>{t.introTitle}</h2>
+      <p>{t.introBody}</p>
+      <ul className="legend">
+        <li>
+          <span className="dot dot1" /> {t.legend1}
+        </li>
+        <li>
+          <span className="dot dot2" /> {t.legend2}
+        </li>
+        <li>
+          <span className="dot dot3" /> {t.legend3}
+        </li>
+      </ul>
+    </article>
+  );
 
   return (
     <div className="app">
@@ -112,82 +211,10 @@ export default function App() {
         </section>
 
         <aside className="side">
-          {selected ? (
-            <article className="detail-card">
-              <button type="button" className="close-btn" onClick={() => setSelectedId(null)} aria-label={t.closeLabel}>
-                ×
-              </button>
-              <svg viewBox="-46 -62 92 70" className="detail-illus" aria-hidden>
-                <IllustrationScene kind={selected.illustration} />
-              </svg>
-              <p className="detail-cat">
-                {localizedCategory(selected.category, locale)} ·{' '}
-                {prefOf(selected.prefectureCode)?.name}
-                {prefOf(selected.prefectureCode) && (
-                  <span className="detail-region">
-                    （{localizedRegion(prefOf(selected.prefectureCode)!.region, locale)}）
-                  </span>
-                )}
-              </p>
-              <h2>
-                {localizedName(selected, locale)}
-                <span className="ja">{selected.nameJa}</span>
-                <span className="en-sm">{selected.nameEn}</span>
-              </h2>
-              <p className="detail-desc">{localizedDescription(selected, locale)}</p>
-              <ul className="tags">
-                {localizedTags(selected, locale).map((tag) => (
-                  <li key={tag}>{tag}</li>
-                ))}
-              </ul>
-              {selectedWeather ? (
-                <div className="detail-weather">
-                  <WeatherIcon condition={selectedWeather.condition} size={26} />
-                  <span className="detail-weather-main">
-                    {condLabel(t, selectedWeather.condition)} {selectedWeather.tempC}°C
-                  </span>
-                  <span className="detail-weather-meta">
-                    <span className="wind-arrow" style={{ transform: `rotate(${selectedWeather.windDir ?? 270}deg)` }} aria-hidden>
-                      ↑
-                    </span>
-                    {t.wind} {selectedWeather.windKmh} km/h ·{' '}
-                    {selectedWeather.source === 'live' ? t.sourceLive : t.sourceDemo}
-                  </span>
-                </div>
-              ) : (
-                <div className="detail-weather detail-weather-empty">{t.weatherUnavailable}</div>
-              )}
-              <p className="coords">
-                {selected.latitude.toFixed(2)}°N, {selected.longitude.toFixed(2)}°E
-              </p>
-              <div className="detail-actions">
-                <button type="button" className="primary-btn" onClick={() => focusSpot(selected.id)}>
-                  {t.locateBtn}
-                </button>
-                <button type="button" className="ghost-btn" disabled title={t.level2Title}>
-                  {t.level2Btn}
-                </button>
-              </div>
-            </article>
-          ) : (
-            <article className="intro-card">
-              <h2>{t.introTitle}</h2>
-              <p>{t.introBody}</p>
-              <ul className="legend">
-                <li>
-                  <span className="dot dot1" /> {t.legend1}
-                </li>
-                <li>
-                  <span className="dot dot2" /> {t.legend2}
-                </li>
-                <li>
-                  <span className="dot dot3" /> {t.legend3}
-                </li>
-              </ul>
-            </article>
-          )}
+          {detailCard}
 
           <nav className="spot-list" aria-label={t.navSpots}>
+            <div className="list-head">
             <div className="region-tabs" role="tablist" aria-label={t.regionTabsLabel}>
               {(['all', ...REGION_ORDER] as RegionTab[]).map((r) => (
                 <button
@@ -202,6 +229,23 @@ export default function App() {
                   {r === 'all' ? t.regionAll : localizedRegion(r, locale)}
                 </button>
               ))}
+            </div>
+            <div className="mobile-detail-bar">
+              {selected ? (
+                <>
+                  <span className="mobile-detail-name">{localizedName(selected, locale)}</span>
+                  <button
+                    type="button"
+                    className="mobile-detail-btn"
+                    onClick={() => setDrawerOpen(true)}
+                  >
+                    {DETAIL_BTN[locale]}
+                  </button>
+                </>
+              ) : (
+                <span className="mobile-detail-name mobile-detail-empty">{t.introTitle}</span>
+              )}
+            </div>
             </div>
             <h3>
               {t.spotListTitle}（{visibleSpots.length}）
@@ -235,6 +279,25 @@ export default function App() {
           </nav>
         </aside>
       </main>
+
+      {selected && drawerOpen && (
+        <div
+          className="drawer-backdrop"
+          role="presentation"
+          onClick={() => setDrawerOpen(false)}
+        >
+          <div
+            className="detail-drawer"
+            role="dialog"
+            aria-modal="true"
+            aria-label={localizedName(selected, locale)}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="drawer-handle" aria-hidden />
+            {detailCard}
+          </div>
+        </div>
+      )}
 
       <footer className="credits">{t.credits}</footer>
     </div>

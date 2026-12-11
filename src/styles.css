@@ -619,6 +619,13 @@ body {
   color: #5f7a73;
 }
 
+/* ---------- 手机端详情抽屉与选中条：桌面端默认隐藏 ---------- */
+.mobile-detail-bar,
+.drawer-backdrop,
+.detail-drawer {
+  display: none;
+}
+
 /* ---------- 窄屏 ---------- */
 @media (max-width: 880px) {
   /* iPhone 安全区：仅窄屏生效，桌面保持原样 */
@@ -699,6 +706,105 @@ body {
   }
   .spot-list h3 {
     margin: 0 2px 6px;
+  }
+
+  /* 手机端：详情卡不再插在 tab 上方，改由底部抽屉显示 */
+  .side .intro-card,
+  .side .detail-card {
+    display: none;
+  }
+
+  /* 分区 tab + 详情按钮条固定在地图正下方（吸顶于信息区顶部），不随列表滚走 */
+  .list-head {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background: var(--paper);
+    padding: 4px 0 6px;
+    margin: 0 0 6px;
+  }
+
+  .mobile-detail-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 8px 12px;
+  }
+  .mobile-detail-name {
+    font-family: var(--serif);
+    font-size: 14px;
+    font-weight: 700;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .mobile-detail-empty {
+    color: var(--ink-soft);
+    font-weight: 500;
+    font-size: 12.5px;
+  }
+  .mobile-detail-btn {
+    flex: none;
+    min-height: 38px;
+    border: 1px solid var(--shu);
+    background: var(--shu);
+    color: #fff8ea;
+    border-radius: 999px;
+    padding: 8px 20px;
+    font-size: 13.5px;
+    font-family: var(--sans);
+    cursor: pointer;
+  }
+  .mobile-detail-btn:hover {
+    background: #b44a36;
+  }
+
+  /* 底部详情抽屉 */
+  .drawer-backdrop {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    background: rgba(51, 82, 78, 0.35);
+    z-index: 50;
+    align-items: flex-end;
+  }
+  .detail-drawer {
+    display: block;
+    width: 100%;
+    max-height: 78dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--paper);
+    border-radius: 18px 18px 0 0;
+    padding: 6px 14px calc(14px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -10px 30px rgba(51, 82, 78, 0.25);
+    animation: drawer-up 0.22s ease;
+  }
+  .detail-drawer .detail-card {
+    display: block;
+    box-shadow: none;
+  }
+  .drawer-handle {
+    width: 44px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--line);
+    margin: 4px auto 8px;
+  }
+  @keyframes drawer-up {
+    from {
+      transform: translateY(40%);
+      opacity: 0.5;
+    }
+    to {
+      transform: none;
+      opacity: 1;
+    }
   }
 
   /* 分区 tab：单行横向滚动，不把页面撑出横向滚动条 */

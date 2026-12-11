@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="日本插画旅行图鉴 Japan Illustrated Atlas">
+  <rect width="1200" height="630" fill="#f6f1e5"/>
+  <circle cx="1060" cy="80" r="210" fill="#eef3e9"/>
+  <circle cx="110" cy="570" r="170" fill="#f2cdbd" opacity="0.45"/>
+  <g fill="none" stroke="#87a294" stroke-width="3" opacity="0.55">
+    <ellipse cx="950" cy="320" rx="150" ry="225" transform="rotate(-14 950 320)"/>
+    <ellipse cx="810" cy="430" rx="70" ry="115" transform="rotate(-10 810 430)"/>
+    <ellipse cx="1090" cy="470" rx="45" ry="72" transform="rotate(-16 1090 470)"/>
+  </g>
+  <g fill="#c8543f">
+    <circle cx="920" cy="230" r="10"/>
+    <circle cx="985" cy="330" r="8"/>
+    <circle cx="860" cy="405" r="8"/>
+    <circle cx="1055" cy="450" r="7"/>
+  </g>
+  <text x="90" y="268" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="84" font-weight="700" fill="#33524e">日本插画旅行图鉴</text>
+  <text x="94" y="328" font-family="Verdana,Geneva,sans-serif" font-size="26" letter-spacing="10" fill="#5f7a73">JAPAN ILLUSTRATED ATLAS</text>
+  <text x="94" y="392" font-family="'Noto Sans SC','PingFang SC',sans-serif" font-size="24" fill="#5f7a73">47 都道府县 · 31 处代表性景区 · 实时天气 · 主要机场</text>
+  <rect x="94" y="420" width="72" height="6" rx="3" fill="#c8543f"/>
+</svg>

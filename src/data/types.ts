@@ -42,6 +42,21 @@ export function localizedTags(a: Attraction, locale: Locale): string[] {
   return a.tags;
 }
 
+/** 主要机场（真实经纬度定位，地图上以小圆点+飞机剪影标记，与景区插画区分） */
+export interface Airport {
+  iata: string;
+  name: string; // 中文名（主显示）
+  nameEn: string;
+  nameJa: string;
+  prefectureCode: number; // JIS X 0401 都道府县代码 1–47
+  latitude: number;
+  longitude: number;
+}
+
+export function localizedAirportName(a: Airport, locale: Locale): string {
+  return locale === 'ja' ? a.nameJa : locale === 'en' ? a.nameEn : a.name;
+}
+
 /** 主题地图配置（架构预留）：当前仅 scenic 一个主题，切换 UI 暂不实现。 */
 export interface AtlasTheme {
   id: string;

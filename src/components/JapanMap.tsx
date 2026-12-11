@@ -3,6 +3,7 @@ import {
   VIEW_BOX as VB,
   REGION_COLORS,
   DEFAULT_REGION_COLOR,
+  airports,
   attractions,
   clampPan,
   labelVisible,
@@ -12,8 +13,10 @@ import {
   spotXY,
   visibleAttractions,
 } from '../lib/geo';
-import type { Attraction, Locale } from '../data/types';
-import { localizedDescription, localizedName } from '../data/types';
+import type { Airport, Attraction, Locale } from '../data/types';
+import { localizedAirportName, localizedDescription, localizedName } from '../data/types';
+import { regionOfPrefecture } from '../lib/regions';
+import type { RegionTab } from '../lib/regions';
 import type { UIStrings } from '../i18n/dict';
 import { localizedRegion } from '../i18n/dict';
 import type { Condition, SpotWeather } from '../lib/weather';
@@ -28,6 +31,10 @@ interface View {
 const MIN_K = 0.8;
 const MAX_K = 14;
 const clampK = (k: number) => Math.min(MAX_K, Math.max(MIN_K, k));
+
+/** 飞机剪影（机头朝上，约 12.4×13.8 单位），缩放后填入机场圆点 */
+const PLANE_PATH =
+  'M0,-6 L1.3,-1.6 L6.2,0.9 L6.2,2.3 L1.3,0.9 L1,4.3 L3.1,5.7 L3.1,6.9 L0,6.1 L-3.1,6.9 L-3.1,5.7 L-1,4.3 L-1.3,0.9 L-6.2,2.3 L-6.2,0.9 L-1.3,-1.6 Z';
 
 /** 县域天气染色（仅降水类） */
 const PREF_TINT: Partial<Record<Condition, { fill: string; opacity: number }>> = {
@@ -57,6 +64,11 @@ interface Props {
   weatherByPref: Record<number, SpotWeather>;
   effectsOn: boolean;
   onToggleEffects: () => void;
+  /** 是否显示主要机场标记（默认开） */
+  airportsOn: boolean;
+  onToggleAirports: () => void;
+  /** 当前分区筛选：非 all 时隐藏区外机场 */
+  activeRegion: RegionTab;
 }
 
 export function JapanMap({
@@ -69,6 +81,9 @@ export function JapanMap({
   weatherByPref,
   effectsOn,
   onToggleEffects,
+  airportsOn,
+  onToggleAirports,
+  activeRegion,
 }: Props) {
   const wrapRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
@@ -78,6 +93,8 @@ export function JapanMap({
   const [hoverId, setHoverId] = useState<string | null>(null);
   const [hoverPref, setHoverPref] = useState<number | null>(null);
   const [pinnedPref, setPinnedPref] = useState<number | null>(null);
+  const [hoverAirport, setHoverAirport] = useState<string | null>(null);
+  const [selectedAirport, setSelectedAirport] = useState<string | null>(null);
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const moved = useRef(0);
   const pinch = useRef<{ dist: number; view: View; anchor: { x: number; y: number } } | null>(null);
@@ -272,6 +289,9 @@ export function JapanMap({
 
   const prefShown = hoverPref ?? pinnedPref;
   const prefInfo = prefShown ? prefectures.find((p) => p.code === prefShown) : null;
+  const airportSel: Airport | null = selectedAirport
+    ? airports.find((a) => a.iata === selectedAirport) ?? null
+    : null;
   const tooltipPos = (() => {
     if (!hoverSpot) return null;
     const [wx, wy] = spotXY(hoverSpot);
@@ -321,6 +341,7 @@ export function JapanMap({
             if (isClick()) {
               onSelect(null);
               setPinnedPref(null);
+              setSelectedAirport(null);
             }
           }}
         />
@@ -363,6 +384,72 @@ export function JapanMap({
               />
             );
           })}
+          {/* 第 1.8 层：主要机场（真实经纬度；小圆点+飞机剪影，先于景区渲染，景区插画在其上层可优先点击） */}
+          {airportsOn &&
+            airports
+              .filter(
+                (ap) =>
+                  activeRegion === 'all' || regionOfPrefecture(ap.prefectureCode) === activeRegion,
+              )
+              .map((ap) => {
+                const [wx, wy] = spotXY(ap);
+                const active = ap.iata === hoverAirport || ap.iata === selectedAirport;
+                const r = (active ? 9 : 7.5) / Math.sqrt(k);
+                const font = 12.5 / Math.sqrt(k);
+                const label =
+                  k >= 3 ? `${ap.iata} · ${localizedAirportName(ap, locale)}` : ap.iata;
+                return (
+                  <g
+                    key={`ap-${ap.iata}`}
+                    className="airport-marker"
+                    role="button"
+                    tabIndex={0}
+                    aria-label={`${ap.iata} ${localizedAirportName(ap, locale)}`}
+                    onPointerEnter={() => setHoverAirport(ap.iata)}
+                    onPointerLeave={() => setHoverAirport((c) => (c === ap.iata ? null : c))}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      if (isClick()) setSelectedAirport((c) => (c === ap.iata ? null : ap.iata));
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        setSelectedAirport(ap.iata);
+                      }
+                    }}
+                  >
+                    <circle cx={wx} cy={wy} r={r * 1.8} fill="transparent" stroke="none" />
+                    <circle
+                      cx={wx}
+                      cy={wy}
+                      r={r}
+                      fill={active ? '#c8543f' : '#33524e'}
+                      stroke="#fff8ea"
+                      strokeWidth={1.6 / Math.sqrt(k)}
+                    />
+                    <path
+                      d={PLANE_PATH}
+                      transform={`translate(${wx} ${wy}) scale(${r / 6.5})`}
+                      fill="#fff8ea"
+                    />
+                    {(k >= 1.7 || active) && (
+                      <text
+                        x={wx}
+                        y={wy + r + font}
+                        textAnchor="middle"
+                        fontSize={font}
+                        fontWeight={600}
+                        fill="#33524e"
+                        stroke="#f3ecd9"
+                        strokeWidth={3 / Math.sqrt(k)}
+                        style={{ paintOrder: 'stroke', pointerEvents: 'none' }}
+                      >
+                        {label}
+                      </text>
+                    )}
+                  </g>
+                );
+              })}
           {/* 第 2 层：景观插画（经纬度定位，屏幕尺寸随缩放根号增长） */}
           {visibleAttractions(k, selectedId).map((a) => {
             const [wx, wy] = spotXY(a);
@@ -441,6 +528,26 @@ export function JapanMap({
         </div>
       )}
 
+      {airportSel && (
+        <div className="airport-panel">
+          <button
+            type="button"
+            className="airport-close"
+            onClick={() => setSelectedAirport(null)}
+            aria-label={t.airportClose}
+          >
+            ×
+          </button>
+          <div className="airport-panel-code">{airportSel.iata}</div>
+          <div className="airport-panel-name">{localizedAirportName(airportSel, locale)}</div>
+          <div className="airport-panel-meta">
+            {t.airportBadge} ·{' '}
+            {prefectures.find((p) => p.code === airportSel.prefectureCode)?.name ?? ''} ·{' '}
+            {airportSel.latitude.toFixed(2)}°N, {airportSel.longitude.toFixed(2)}°E
+          </div>
+        </div>
+      )}
+
       {hoverSpot && tooltipPos && (
         <div className="spot-tooltip" style={{ left: tooltipPos.left, top: tooltipPos.top }}>
           <svg viewBox="-46 -62 92 70" className="tip-illus" aria-hidden>
@@ -497,6 +604,16 @@ export function JapanMap({
       )}
 
       <div className="zoom-controls">
+        <button
+          type="button"
+          onClick={onToggleAirports}
+          aria-pressed={airportsOn}
+          aria-label={airportsOn ? t.hideAirports : t.showAirports}
+          title={airportsOn ? t.hideAirports : t.showAirports}
+          className={airportsOn ? 'airport-toggle on' : 'airport-toggle'}
+        >
+          ✈
+        </button>
         <button type="button" onClick={() => zoomCenter(1.45)} aria-label={t.zoomIn}>
           +
         </button>

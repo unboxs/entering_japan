@@ -43,6 +43,10 @@ export interface UIStrings {
   condRain: string;
   condSnow: string;
   condThunder: string;
+  showAirports: string;
+  hideAirports: string;
+  airportBadge: string;
+  airportClose: string;
 }
 
 const zh: UIStrings = {
@@ -86,6 +90,10 @@ const zh: UIStrings = {
   condRain: '雨',
   condSnow: '雪',
   condThunder: '雷雨',
+  showAirports: '显示机场',
+  hideAirports: '隐藏机场',
+  airportBadge: '机场',
+  airportClose: '关闭机场信息',
 };
 
 const en: UIStrings = {
@@ -129,6 +137,10 @@ const en: UIStrings = {
   condRain: 'Rain',
   condSnow: 'Snow',
   condThunder: 'Thunderstorm',
+  showAirports: 'Show airports',
+  hideAirports: 'Hide airports',
+  airportBadge: 'Airport',
+  airportClose: 'Close airport info',
 };
 
 const ja: UIStrings = {
@@ -172,6 +184,10 @@ const ja: UIStrings = {
   condRain: '雨',
   condSnow: '雪',
   condThunder: '雷雨',
+  showAirports: '空港を表示',
+  hideAirports: '空港を非表示',
+  airportBadge: '空港',
+  airportClose: '空港情報を閉じる',
 };
 
 export const UI: Record<Locale, UIStrings> = { zh, en, ja };

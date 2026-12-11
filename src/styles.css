@@ -241,6 +241,66 @@ body {
   pointer-events: none;
 }
 
+/* ---------- 机场标记与信息卡 ---------- */
+.airport-marker {
+  cursor: pointer;
+  outline: none;
+}
+.airport-marker:focus-visible {
+  filter: drop-shadow(0 0 5px rgba(51, 82, 78, 0.8));
+}
+.airport-panel {
+  position: absolute;
+  top: 58px;
+  left: 14px;
+  z-index: 4;
+  max-width: 250px;
+  background: rgba(253, 250, 242, 0.95);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 8px 30px 9px 12px;
+  box-shadow: 0 6px 18px rgba(51, 82, 78, 0.14);
+}
+.airport-panel-code {
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--shu);
+}
+.airport-panel-name {
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 1px;
+}
+.airport-panel-meta {
+  font-size: 11px;
+  color: var(--ink-soft);
+  margin-top: 2px;
+}
+.airport-close {
+  position: absolute;
+  top: 4px;
+  right: 8px;
+  border: none;
+  background: none;
+  font-size: 17px;
+  line-height: 1;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.airport-close:hover {
+  color: var(--shu);
+}
+.zoom-controls .airport-toggle {
+  font-size: 16px;
+}
+.zoom-controls .airport-toggle.on {
+  border-color: var(--ink);
+  color: var(--ink);
+  background: #e8ede2;
+}
+
 /* ---------- 侧栏卡片 ---------- */
 .intro-card,
 .detail-card {
@@ -903,6 +963,28 @@ body {
     left: 8px;
     bottom: 8px;
     font-size: 11px;
+  }
+
+  .airport-panel {
+    top: 48px;
+    left: 8px;
+    max-width: 46%;
+    padding: 6px 26px 7px 10px;
+  }
+  .airport-panel-code {
+    font-size: 13px;
+  }
+  .airport-panel-name {
+    font-size: 11.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .airport-panel-meta {
+    font-size: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 }
 

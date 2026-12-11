@@ -1,0 +1,101 @@
+[
+  {
+    "iata": "HND",
+    "name": "东京羽田国际机场",
+    "nameEn": "Tokyo Haneda International Airport",
+    "nameJa": "東京国際空港（羽田）",
+    "prefectureCode": 13,
+    "latitude": 35.5494,
+    "longitude": 139.7798
+  },
+  {
+    "iata": "NRT",
+    "name": "东京成田国际机场",
+    "nameEn": "Narita International Airport",
+    "nameJa": "成田国際空港",
+    "prefectureCode": 12,
+    "latitude": 35.772,
+    "longitude": 140.3929
+  },
+  {
+    "iata": "KIX",
+    "name": "关西国际机场",
+    "nameEn": "Kansai International Airport",
+    "nameJa": "関西国際空港",
+    "prefectureCode": 27,
+    "latitude": 34.4273,
+    "longitude": 135.244
+  },
+  {
+    "iata": "ITM",
+    "name": "大阪伊丹机场",
+    "nameEn": "Osaka Itami Airport",
+    "nameJa": "大阪国際空港（伊丹）",
+    "prefectureCode": 27,
+    "latitude": 34.7855,
+    "longitude": 135.4382
+  },
+  {
+    "iata": "CTS",
+    "name": "新千岁机场",
+    "nameEn": "New Chitose Airport",
+    "nameJa": "新千歳空港",
+    "prefectureCode": 1,
+    "latitude": 42.7752,
+    "longitude": 141.6923
+  },
+  {
+    "iata": "FUK",
+    "name": "福冈机场",
+    "nameEn": "Fukuoka Airport",
+    "nameJa": "福岡空港",
+    "prefectureCode": 40,
+    "latitude": 33.5859,
+    "longitude": 130.451
+  },
+  {
+    "iata": "NGO",
+    "name": "中部国际机场（名古屋）",
+    "nameEn": "Chubu Centrair International Airport",
+    "nameJa": "中部国際空港（セントレア）",
+    "prefectureCode": 23,
+    "latitude": 34.8582,
+    "longitude": 136.8054
+  },
+  {
+    "iata": "OKA",
+    "name": "那霸机场",
+    "nameEn": "Naha Airport",
+    "nameJa": "那覇空港",
+    "prefectureCode": 47,
+    "latitude": 26.1958,
+    "longitude": 127.6459
+  },
+  {
+    "iata": "KOJ",
+    "name": "鹿儿岛机场",
+    "nameEn": "Kagoshima Airport",
+    "nameJa": "鹿児島空港",
+    "prefectureCode": 46,
+    "latitude": 31.8034,
+    "longitude": 130.7186
+  },
+  {
+    "iata": "HIJ",
+    "name": "广岛机场",
+    "nameEn": "Hiroshima Airport",
+    "nameJa": "広島空港",
+    "prefectureCode": 34,
+    "latitude": 34.4367,
+    "longitude": 132.9195
+  },
+  {
+    "iata": "SDJ",
+    "name": "仙台机场",
+    "nameEn": "Sendai Airport",
+    "nameJa": "仙台空港",
+    "prefectureCode": 4,
+    "latitude": 38.1396,
+    "longitude": 140.9178
+  }
+]

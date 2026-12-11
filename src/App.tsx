@@ -23,6 +23,18 @@ function condLabel(t: UIStrings, c: Condition): string {
 /* 手机端「详情」按钮文案（桌面端不显示该按钮） */
 const DETAIL_BTN: Record<Locale, string> = { zh: '详情', en: 'Details', ja: '詳細' };
 
+/* SEO：各语言的基础标题与描述（选中景区时动态拼接，见下方 useEffect） */
+const BASE_TITLE: Record<Locale, string> = {
+  zh: '日本插画旅行图鉴 · Japan Illustrated Atlas',
+  en: 'Japan Illustrated Atlas · 日本插画旅行图鉴',
+  ja: '日本イラスト旅行図鑑 · Japan Illustrated Atlas',
+};
+const BASE_DESC: Record<Locale, string> = {
+  zh: '以日本 47 都道府县真实轮廓为底图的插画式旅行图鉴：31 处代表性景区按真实经纬度定位，缩放地图逐步发现富良野、富士山、京都、白川乡、那霸等地，附实时天气与主要机场位置。',
+  en: 'An illustrated atlas of Japan built on the real outlines of all 47 prefectures: 31 signature spots placed at true coordinates, live weather, and major airports on the map.',
+  ja: '47都道府県の実際の輪郭をベースにしたイラスト旅行図鑑。31の代表的な観光地を実緯度経度で配置し、リアルタイム天気や主要空港も地図上で確認できます。',
+};
+
 export default function App() {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [focusNonce, setFocusNonce] = useState(0);
@@ -31,6 +43,7 @@ export default function App() {
   const [effectsOn, setEffectsOn] = useState(true);
   const [activeRegion, setActiveRegion] = useState<RegionTab>('all');
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [airportsOn, setAirportsOn] = useState(true);
 
   const t = UI[locale];
   const selected = attractions.find((a) => a.id === selectedId) ?? null;
@@ -48,6 +61,38 @@ export default function App() {
       /* ignore */
     }
   }, [locale]);
+
+  /* SEO：语言或选中景区变化时同步 document.title 与 meta description */
+  useEffect(() => {
+    const spot = selectedId ? attractions.find((a) => a.id === selectedId) : null;
+    document.title = spot
+      ? `${localizedName(spot, locale)}｜${BASE_TITLE[locale]}`
+      : BASE_TITLE[locale];
+    const desc = spot
+      ? `${localizedName(spot, locale)}（${spot.nameJa}）— ${localizedDescription(spot, locale).slice(0, 70)}…｜${BASE_TITLE[locale]}`
+      : BASE_DESC[locale];
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute('content', desc);
+  }, [locale, selectedId]);
+
+  /* 深链：载入时读取 #spot=<id>；选中变化时以 replaceState 同步（不产生历史记录） */
+  useEffect(() => {
+    const m = /[#&]spot=([A-Za-z0-9_-]+)/.exec(window.location.hash);
+    if (m && attractions.some((a) => a.id === m[1])) setSelectedId(m[1]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    const hash = selectedId ? `#spot=${selectedId}` : '';
+    if (window.location.hash !== hash) {
+      window.history.replaceState(
+        null,
+        '',
+        `${window.location.pathname}${window.location.search}${hash}`,
+      );
+    }
+  }, [selectedId]);
 
   useEffect(() => {
     let alive = true;
@@ -207,6 +252,9 @@ export default function App() {
             weatherByPref={weatherByPrefecture(attractions, weatherById)}
             effectsOn={effectsOn}
             onToggleEffects={() => setEffectsOn((v) => !v)}
+            airportsOn={airportsOn}
+            onToggleAirports={() => setAirportsOn((v) => !v)}
+            activeRegion={activeRegion}
           />
         </section>
 

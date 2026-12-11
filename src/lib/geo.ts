@@ -1,9 +1,13 @@
 import rawAttractions from '../data/attractions.json';
-import type { Attraction } from '../data/types';
+import rawAirports from '../data/airports.json';
+import type { Airport, Attraction } from '../data/types';
 import { lonLatToXY, ringsBounds, ringsToPath, prefectureFeatures, projectionParams } from '../nihonmap';
 
 /** 景区数据（JSON 管理，与地图组件分离，后续可替换为接口数据） */
 export const attractions = rawAttractions as unknown as Attraction[];
+
+/** 主要机场数据（真实经纬度，与景区共用同一投影 spotXY 定位） */
+export const airports = rawAirports as unknown as Airport[];
 
 export const prefectures = prefectureFeatures;
 

@@ -4,6 +4,17 @@
     "name": "东京羽田国际机场",
     "nameEn": "Tokyo Haneda International Airport",
     "nameJa": "東京国際空港（羽田）",
+    "i18n": {
+      "de": { "name": "Flughafen Tokio Haneda" },
+      "fr": { "name": "Aéroport international de Tokyo-Haneda" },
+      "es": { "name": "Aeropuerto Internacional de Tokio-Haneda" },
+      "pt": { "name": "Aeroporto Internacional de Tóquio-Haneda" },
+      "ar": { "name": "مطار طوكيو هانيدا الدولي" },
+      "ko": { "name": "도쿄 하네다 국제공항" },
+      "it": { "name": "Aeroporto di Tokyo-Haneda" },
+      "ru": { "name": "Токио Ханэда" },
+      "th": { "name": "ท่าอากาศยานนานาชาติโตเกียวฮาเนดะ" }
+    },
     "prefectureCode": 13,
     "latitude": 35.5494,
     "longitude": 139.7798
@@ -13,6 +24,17 @@
     "name": "东京成田国际机场",
     "nameEn": "Narita International Airport",
     "nameJa": "成田国際空港",
+    "i18n": {
+      "de": { "name": "Flughafen Tokio Narita" },
+      "fr": { "name": "Aéroport international de Narita" },
+      "es": { "name": "Aeropuerto Internacional de Narita" },
+      "pt": { "name": "Aeroporto Internacional de Narita" },
+      "ar": { "name": "مطار ناريتا الدولي" },
+      "ko": { "name": "나리타 국제공항" },
+      "it": { "name": "Aeroporto di Narita" },
+      "ru": { "name": "Нарита" },
+      "th": { "name": "ท่าอากาศยานนานาชาตินาริตะ" }
+    },
     "prefectureCode": 12,
     "latitude": 35.772,
     "longitude": 140.3929
@@ -22,6 +44,17 @@
     "name": "关西国际机场",
     "nameEn": "Kansai International Airport",
     "nameJa": "関西国際空港",
+    "i18n": {
+      "de": { "name": "Kansai Internationaler Flughafen" },
+      "fr": { "name": "Aéroport international du Kansai" },
+      "es": { "name": "Aeropuerto Internacional de Kansai" },
+      "pt": { "name": "Aeroporto Internacional de Kansai" },
+      "ar": { "name": "مطار كانساي الدولي" },
+      "ko": { "name": "간사이 국제공항" },
+      "it": { "name": "Aeroporto Internazionale del Kansai" },
+      "ru": { "name": "Кансай" },
+      "th": { "name": "ท่าอากาศยานนานาชาติคันไซ" }
+    },
     "prefectureCode": 27,
     "latitude": 34.4273,
     "longitude": 135.244
@@ -31,6 +64,17 @@
     "name": "大阪伊丹机场",
     "nameEn": "Osaka Itami Airport",
     "nameJa": "大阪国際空港（伊丹）",
+    "i18n": {
+      "de": { "name": "Flughafen Osaka Itami" },
+      "fr": { "name": "Aéroport d’Osaka-Itami" },
+      "es": { "name": "Aeropuerto de Osaka-Itami" },
+      "pt": { "name": "Aeroporto de Osaka-Itami" },
+      "ar": { "name": "مطار أوساكا إيتامي" },
+      "ko": { "name": "오사카 이타미 공항" },
+      "it": { "name": "Aeroporto di Osaka-Itami" },
+      "ru": { "name": "Осака Итами" },
+      "th": { "name": "ท่าอากาศยานโอซากะอิตามิ" }
+    },
     "prefectureCode": 27,
     "latitude": 34.7855,
     "longitude": 135.4382
@@ -40,6 +84,17 @@
     "name": "新千岁机场",
     "nameEn": "New Chitose Airport",
     "nameJa": "新千歳空港",
+    "i18n": {
+      "de": { "name": "Flughafen Neu-Chitose" },
+      "fr": { "name": "Aéroport de Shin-Chitose" },
+      "es": { "name": "Aeropuerto de Nueva Chitose" },
+      "pt": { "name": "Aeroporto de Nova Chitose" },
+      "ar": { "name": "مطار شيتوسي الجديد" },
+      "ko": { "name": "신치토세 공항" },
+      "it": { "name": "Aeroporto di Shin-Chitose" },
+      "ru": { "name": "Новый Титосэ" },
+      "th": { "name": "ท่าอากาศยานชิโตเซะใหม่" }
+    },
     "prefectureCode": 1,
     "latitude": 42.7752,
     "longitude": 141.6923
@@ -49,6 +104,17 @@
     "name": "福冈机场",
     "nameEn": "Fukuoka Airport",
     "nameJa": "福岡空港",
+    "i18n": {
+      "de": { "name": "Flughafen Fukuoka" },
+      "fr": { "name": "Aéroport de Fukuoka" },
+      "es": { "name": "Aeropuerto de Fukuoka" },
+      "pt": { "name": "Aeroporto de Fukuoka" },
+      "ar": { "name": "مطار فوكوكا" },
+      "ko": { "name": "후쿠오카 공항" },
+      "it": { "name": "Aeroporto di Fukuoka" },
+      "ru": { "name": "Фукуока" },
+      "th": { "name": "ท่าอากาศยานฟุกุโอกะ" }
+    },
     "prefectureCode": 40,
     "latitude": 33.5859,
     "longitude": 130.451
@@ -58,6 +124,17 @@
     "name": "中部国际机场（名古屋）",
     "nameEn": "Chubu Centrair International Airport",
     "nameJa": "中部国際空港（セントレア）",
+    "i18n": {
+      "de": { "name": "Chubu Centrair Internationaler Flughafen" },
+      "fr": { "name": "Aéroport international Chubu Centrair" },
+      "es": { "name": "Aeropuerto Internacional Chubu Centrair" },
+      "pt": { "name": "Aeroporto Internacional Chubu Centrair" },
+      "ar": { "name": "مطار تشوبو سينترير الدولي" },
+      "ko": { "name": "주부 센트레아 국제공항" },
+      "it": { "name": "Aeroporto Internazionale Chubu Centrair" },
+      "ru": { "name": "Тюбу Сентрейр" },
+      "th": { "name": "ท่าอากาศยานชูบุเซนแทร์" }
+    },
     "prefectureCode": 23,
     "latitude": 34.8582,
     "longitude": 136.8054
@@ -67,6 +144,17 @@
     "name": "那霸机场",
     "nameEn": "Naha Airport",
     "nameJa": "那覇空港",
+    "i18n": {
+      "de": { "name": "Flughafen Naha" },
+      "fr": { "name": "Aéroport de Naha" },
+      "es": { "name": "Aeropuerto de Naha" },
+      "pt": { "name": "Aeroporto de Naha" },
+      "ar": { "name": "مطار ناها" },
+      "ko": { "name": "나하 공항" },
+      "it": { "name": "Aeroporto di Naha" },
+      "ru": { "name": "Наха" },
+      "th": { "name": "ท่าอากาศยานนาฮะ" }
+    },
     "prefectureCode": 47,
     "latitude": 26.1958,
     "longitude": 127.6459
@@ -76,6 +164,17 @@
     "name": "鹿儿岛机场",
     "nameEn": "Kagoshima Airport",
     "nameJa": "鹿児島空港",
+    "i18n": {
+      "de": { "name": "Flughafen Kagoshima" },
+      "fr": { "name": "Aéroport de Kagoshima" },
+      "es": { "name": "Aeropuerto de Kagoshima" },
+      "pt": { "name": "Aeroporto de Kagoshima" },
+      "ar": { "name": "مطار كاغوشيما" },
+      "ko": { "name": "가고시마 공항" },
+      "it": { "name": "Aeroporto di Kagoshima" },
+      "ru": { "name": "Кагосима" },
+      "th": { "name": "ท่าอากาศยานคาโกชิมะ" }
+    },
     "prefectureCode": 46,
     "latitude": 31.8034,
     "longitude": 130.7186
@@ -85,6 +184,17 @@
     "name": "广岛机场",
     "nameEn": "Hiroshima Airport",
     "nameJa": "広島空港",
+    "i18n": {
+      "de": { "name": "Flughafen Hiroshima" },
+      "fr": { "name": "Aéroport d’Hiroshima" },
+      "es": { "name": "Aeropuerto de Hiroshima" },
+      "pt": { "name": "Aeroporto de Hiroshima" },
+      "ar": { "name": "مطار هيروشيما" },
+      "ko": { "name": "히로시마 공항" },
+      "it": { "name": "Aeroporto di Hiroshima" },
+      "ru": { "name": "Хиросима" },
+      "th": { "name": "ท่าอากาศยานฮิโรชิมะ" }
+    },
     "prefectureCode": 34,
     "latitude": 34.4367,
     "longitude": 132.9195
@@ -94,6 +204,17 @@
     "name": "仙台机场",
     "nameEn": "Sendai Airport",
     "nameJa": "仙台空港",
+    "i18n": {
+      "de": { "name": "Flughafen Sendai" },
+      "fr": { "name": "Aéroport de Sendai" },
+      "es": { "name": "Aeropuerto de Sendai" },
+      "pt": { "name": "Aeroporto de Sendai" },
+      "ar": { "name": "مطار سينداي" },
+      "ko": { "name": "센다이 공항" },
+      "it": { "name": "Aeroporto di Sendai" },
+      "ru": { "name": "Сэндай" },
+      "th": { "name": "ท่าอากาศยานเซนได" }
+    },
     "prefectureCode": 4,
     "latitude": 38.1396,
     "longitude": 140.9178

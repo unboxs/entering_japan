@@ -5,7 +5,7 @@ import type { RegionTab } from './lib/regions';
 import { JapanMap } from './components/JapanMap';
 import { IllustrationScene } from './components/Illustration';
 import { WeatherIcon } from './components/WeatherEffects';
-import { UI, LOCALES_ORDER, THEME_I18N, detectLocale, localizedCategory, localizedRegion } from './i18n/dict';
+import { UI, LOCALES_ORDER, LOCALE_NAMES, THEME_I18N, detectLocale, localizedCategory, localizedRegion } from './i18n/dict';
 import type { UIStrings } from './i18n/dict';
 import type { Locale } from './data/types';
 import { localizedDescription, localizedName, localizedTags } from './data/types';
@@ -21,18 +21,40 @@ function condLabel(t: UIStrings, c: Condition): string {
 }
 
 /* 手机端「详情」按钮文案（桌面端不显示该按钮） */
-const DETAIL_BTN: Record<Locale, string> = { zh: '详情', en: 'Details', ja: '詳細' };
+const DETAIL_BTN: Record<Locale, string> = {
+  zh: '详情', en: 'Details', ja: '詳細',
+  de: 'Details', fr: 'Détails', es: 'Detalles', pt: 'Detalhes',
+  ar: 'التفاصيل', ko: '상세', it: 'Dettagli', ru: 'Подробнее', th: 'รายละเอียด',
+};
 
 /* SEO：各语言的基础标题与描述（选中景区时动态拼接，见下方 useEffect） */
 const BASE_TITLE: Record<Locale, string> = {
   zh: '日本插画旅行图鉴 · Japan Illustrated Atlas',
   en: 'Japan Illustrated Atlas · 日本插画旅行图鉴',
   ja: '日本イラスト旅行図鑑 · Japan Illustrated Atlas',
+  de: 'Illustrierter Japan-Atlas · Japan Illustrated Atlas',
+  fr: 'Atlas illustré du Japon · Japan Illustrated Atlas',
+  es: 'Atlas ilustrado de Japón · Japan Illustrated Atlas',
+  pt: 'Atlas ilustrado do Japão · Japan Illustrated Atlas',
+  ar: 'أطلس اليابان المصوّر · Japan Illustrated Atlas',
+  ko: '일러스트 일본 여행 지도 · Japan Illustrated Atlas',
+  it: 'Atlante illustrato del Giappone · Japan Illustrated Atlas',
+  ru: 'Иллюстрированный атлас Японии · Japan Illustrated Atlas',
+  th: 'แอตลาสท่องเที่ยวญี่ปุ่นภาพประกอบ · Japan Illustrated Atlas',
 };
 const BASE_DESC: Record<Locale, string> = {
   zh: '以日本 47 都道府县真实轮廓为底图的插画式旅行图鉴：31 处代表性景区按真实经纬度定位，缩放地图逐步发现富良野、富士山、京都、白川乡、那霸等地，附实时天气与主要机场位置。',
   en: 'An illustrated atlas of Japan built on the real outlines of all 47 prefectures: 31 signature spots placed at true coordinates, live weather, and major airports on the map.',
   ja: '47都道府県の実際の輪郭をベースにしたイラスト旅行図鑑。31の代表的な観光地を実緯度経度で配置し、リアルタイム天気や主要空港も地図上で確認できます。',
+  de: 'Ein illustrierter Reiseatlas Japans auf den echten Umrissen aller 47 Präfekturen: 31 markante Orte an echten Koordinaten, mit Live-Wetter und wichtigsten Flughäfen.',
+  fr: 'Un atlas illustré du Japon sur les contours réels des 47 préfectures : 31 sites emblématiques positionnés par vraies coordonnées, météo en direct et principaux aéroports.',
+  es: 'Un atlas ilustrado de Japón sobre los contornos reales de las 47 prefecturas: 31 lugares emblemáticos en coordenadas reales, con tiempo en vivo y principales aeropuertos.',
+  pt: 'Um atlas ilustrado do Japão sobre os contornos reais das 47 prefeituras: 31 lugares marcantes em coordenadas reais, com clima ao vivo e principais aeroportos.',
+  ar: 'أطلس مصوّر لليابان مبني على الحدود الحقيقية للمحافظات الـ47: 31 موقعًا بارزًا بإحداثيات حقيقية، مع طقس مباشر وأهم المطارات على الخريطة.',
+  ko: '47개 도도부현의 실제 윤곽을 기반으로 한 일러스트 여행 지도: 31곳의 대표 명소를 실제 좌표에 배치하고 실시간 날씨와 주요 공항을 함께 제공합니다.',
+  it: 'Un atlante illustrato del Giappone sui contorni reali delle 47 prefetture: 31 luoghi simbolo in coordinate reali, con meteo in tempo reale e principali aeroporti.',
+  ru: 'Иллюстрированный атлас Японии на реальных контурах всех 47 префектур: 31 знаковое место по настоящим координатам, живая погода и основные аэропорты.',
+  th: 'แอตลาสท่องเที่ยวญี่ปุ่นภาพประกอบบนขอบเขตจริงของ 47 จังหวัด: 31 แหล่งเด่นวางตามพิกัดจริง พร้อมสภาพอากาศสดและสนามบินหลักบนแผนที่',
 };
 
 export default function App() {
@@ -55,6 +77,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = locale === 'zh' ? 'zh-CN' : locale;
+    document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr';
     try {
       localStorage.setItem('atlas-lang', locale);
     } catch {
@@ -222,20 +245,18 @@ export default function App() {
           <span className="theme-chip">
             {t.themeLabel}：{THEME_I18N[themes[0]?.id ?? 'scenic']?.[locale] ?? themes[0]?.name}
           </span>
-          <div className="lang-switch" role="group" aria-label="Language">
+          <select
+            className="lang-select"
+            value={locale}
+            onChange={(e) => setLocale(e.target.value as Locale)}
+            aria-label="Language"
+          >
             {LOCALES_ORDER.map((loc) => (
-              <button
-                key={loc}
-                type="button"
-                data-locale={loc}
-                className={loc === locale ? 'lang-btn active' : 'lang-btn'}
-                aria-pressed={loc === locale}
-                onClick={() => setLocale(loc)}
-              >
-                {loc === 'zh' ? '中文' : loc === 'en' ? 'EN' : '日本語'}
-              </button>
+              <option key={loc} value={loc}>
+                {LOCALE_NAMES[loc]}
+              </option>
             ))}
-          </div>
+          </select>
           <span className="hint">{t.hint}</span>
         </div>
       </header>

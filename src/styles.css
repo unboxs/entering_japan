@@ -516,29 +516,59 @@ body {
   text-align: center;
 }
 
-/* ---------- 语言切换 ---------- */
-.lang-switch {
-  display: inline-flex;
+/* ---------- 语言切换（下拉框） ---------- */
+.lang-select {
+  appearance: none;
+  -webkit-appearance: none;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--card);
-  padding: 3px;
-  gap: 2px;
-}
-.lang-btn {
-  border: none;
-  background: transparent;
-  color: var(--ink-soft);
+  color: var(--ink);
   font-size: 12.5px;
-  padding: 4px 11px;
-  border-radius: 999px;
-  cursor: pointer;
   font-family: var(--sans);
+  padding: 5px 26px 5px 12px;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2333524e' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
 }
-.lang-btn.active {
-  background: var(--ink);
-  color: #fdfaf2;
-  font-weight: 600;
+.lang-select:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* ---------- RTL（阿拉伯语） ---------- */
+[dir='rtl'] .lang-select {
+  padding: 5px 12px 5px 26px;
+  background-position: left 10px center;
+}
+[dir='rtl'] .topbar,
+[dir='rtl'] .layout,
+[dir='rtl'] .spot-item,
+[dir='rtl'] .detail-card,
+[dir='rtl'] .intro-card,
+[dir='rtl'] .credits {
+  text-align: right;
+}
+[dir='rtl'] .spot-item-name small,
+[dir='rtl'] .detail-card h2 .ja,
+[dir='rtl'] .detail-card h2 .en-sm {
+  margin-left: 0;
+  margin-right: 5px;
+}
+[dir='rtl'] .detail-card .close-btn {
+  left: 10px;
+  right: auto;
+}
+[dir='rtl'] .weather-window {
+  right: auto;
+  left: 14px;
+}
+[dir='rtl'] .tags {
+  padding-right: 0;
+}
+[dir='rtl'] .legend {
+  padding-right: 0;
 }
 
 /* ---------- 天气特效与窗口 ---------- */
@@ -729,9 +759,14 @@ body {
     padding: 4px 8px;
     white-space: nowrap;
   }
-  .lang-btn {
-    padding: 6px 10px;
+  .lang-select {
+    padding: 6px 24px 6px 10px;
     font-size: 12px;
+    background-position: right 8px center;
+  }
+  [dir='rtl'] .lang-select {
+    padding: 6px 10px 6px 24px;
+    background-position: left 8px center;
   }
 
   .layout {

@@ -1,0 +1,157 @@
+{
+  "sapporo": {
+    "de": { "name": "Sapporo" }, "fr": { "name": "Sapporo" }, "es": { "name": "Sapporo" },
+    "pt": { "name": "Sapporo" }, "it": { "name": "Sapporo" },
+    "ar": { "name": "سابورو" }, "ko": { "name": "삿포로" }, "ru": { "name": "Саппоро" }, "th": { "name": "ซัปโปโระ" }
+  },
+  "furano": {
+    "de": { "name": "Furano" }, "fr": { "name": "Furano" }, "es": { "name": "Furano" },
+    "pt": { "name": "Furano" }, "it": { "name": "Furano" },
+    "ar": { "name": "فورانو" }, "ko": { "name": "후라노" }, "ru": { "name": "Фурано" }, "th": { "name": "ฟูราโนะ" }
+  },
+  "biei": {
+    "de": { "name": "Biei" }, "fr": { "name": "Biei" }, "es": { "name": "Biei" },
+    "pt": { "name": "Biei" }, "it": { "name": "Biei" },
+    "ar": { "name": "بيئي" }, "ko": { "name": "비에이" }, "ru": { "name": "Биэ" }, "th": { "name": "บิเอ" }
+  },
+  "towada": {
+    "de": { "name": "Towada-See" }, "fr": { "name": "Lac Towada" }, "es": { "name": "Lago Towada" },
+    "pt": { "name": "Lago Towada" }, "it": { "name": "Lago Towada" },
+    "ar": { "name": "بحيرة توفادا" }, "ko": { "name": "토와다호" }, "ru": { "name": "Озеро Товада" }, "th": { "name": "ทะเลสาบโทวาดะ" }
+  },
+  "matsushima": {
+    "de": { "name": "Matsushima" }, "fr": { "name": "Matsushima" }, "es": { "name": "Matsushima" },
+    "pt": { "name": "Matsushima" }, "it": { "name": "Matsushima" },
+    "ar": { "name": "ماتسوشيما" }, "ko": { "name": "마쓰시마" }, "ru": { "name": "Мацусима" }, "th": { "name": "มัตสึชิมะ" }
+  },
+  "hiraizumi": {
+    "de": { "name": "Hiraizumi" }, "fr": { "name": "Hiraizumi" }, "es": { "name": "Hiraizumi" },
+    "pt": { "name": "Hiraizumi" }, "it": { "name": "Hiraizumi" },
+    "ar": { "name": "هيرايزومي" }, "ko": { "name": "히라이즈미" }, "ru": { "name": "Хирайдзуми" }, "th": { "name": "ฮิไรซูมิ" }
+  },
+  "ginzan": {
+    "de": { "name": "Ginzan Onsen" }, "fr": { "name": "Ginzan Onsen" }, "es": { "name": "Ginzan Onsen" },
+    "pt": { "name": "Ginzan Onsen" }, "it": { "name": "Ginzan Onsen" },
+    "ar": { "name": "غينزان أونسن" }, "ko": { "name": "긴잔 온천" }, "ru": { "name": "Гиндзан-онсэн" }, "th": { "name": "กินซังออนเซ็น" }
+  },
+  "akitadog": {
+    "de": { "name": "Akita-Inu (Odate)" }, "fr": { "name": "Chien Akita (Odate)" }, "es": { "name": "Perro Akita (Odate)" },
+    "pt": { "name": "Cão Akita (Odate)" }, "it": { "name": "Cane Akita (Odate)" },
+    "ar": { "name": "كلب أكيتا (أوداتي)" }, "ko": { "name": "아키타견 (오다테)" }, "ru": { "name": "Акита-ину (Одатэ)" }, "th": { "name": "สุนัขอากิตะ (โอดาเตะ)" }
+  },
+  "nikko": {
+    "de": { "name": "Nikko Toshogu" }, "fr": { "name": "Sanctuaire Toshogu de Nikko" }, "es": { "name": "Santuario Toshogu de Nikko" },
+    "pt": { "name": "Santuário Toshogu de Nikko" }, "it": { "name": "Santuario Toshogu di Nikko" },
+    "ar": { "name": "معبد نيكو توشوغو" }, "ko": { "name": "닛코 토쇼구" }, "ru": { "name": "Никко Тосёгу" }, "th": { "name": "นิกโก โทโชกุ" }
+  },
+  "kamakura": {
+    "de": { "name": "Großer Buddha von Kamakura" }, "fr": { "name": "Grand Bouddha de Kamakura" }, "es": { "name": "Gran Buda de Kamakura" },
+    "pt": { "name": "Grande Buda de Kamakura" }, "it": { "name": "Grande Budda di Kamakura" },
+    "ar": { "name": "داي بوتسو كاماكورا" }, "ko": { "name": "가마쿠라 대불" }, "ru": { "name": "Большой Будда Камакуры" }, "th": { "name": "พระพุทธรูปใหญ่คามากูระ" }
+  },
+  "tokyo": {
+    "de": { "name": "Tokio" }, "fr": { "name": "Tokyo" }, "es": { "name": "Tokio" },
+    "pt": { "name": "Tóquio" }, "it": { "name": "Tokyo" },
+    "ar": { "name": "طوكيو" }, "ko": { "name": "도쿄" }, "ru": { "name": "Токио" }, "th": { "name": "โตเกียว" }
+  },
+  "kawaguchiko": {
+    "de": { "name": "Mt. Fuji & Kawaguchiko" }, "fr": { "name": "Mont Fuji & Kawaguchiko" }, "es": { "name": "Monte Fuji y Kawaguchiko" },
+    "pt": { "name": "Monte Fuji e Kawaguchiko" }, "it": { "name": "Monte Fuji e Kawaguchiko" },
+    "ar": { "name": "جبل فوجي وبحيرة كاواغوتشي" }, "ko": { "name": "후지산·가와구치코" }, "ru": { "name": "Фудзи и озеро Кавагути" }, "th": { "name": "ภูเขาไฟฟูจิและทะเลสาบคาวางูจิโกะ" }
+  },
+  "shirakawago": {
+    "de": { "name": "Shirakawa-go" }, "fr": { "name": "Shirakawa-go" }, "es": { "name": "Shirakawa-go" },
+    "pt": { "name": "Shirakawa-go" }, "it": { "name": "Shirakawa-go" },
+    "ar": { "name": "شيراكاوا-غو" }, "ko": { "name": "시라카와고" }, "ru": { "name": "Сиракава-го" }, "th": { "name": "ชิรากาวะโกะ" }
+  },
+  "kamikochi": {
+    "de": { "name": "Kamikochi" }, "fr": { "name": "Kamikochi" }, "es": { "name": "Kamikochi" },
+    "pt": { "name": "Kamikochi" }, "it": { "name": "Kamikochi" },
+    "ar": { "name": "كاميكوتشي" }, "ko": { "name": "가미코치" }, "ru": { "name": "Камикоти" }, "th": { "name": "คามิโคจิ" }
+  },
+  "tateyama": {
+    "de": { "name": "Tateyama Kurobe" }, "fr": { "name": "Tateyama Kurobe" }, "es": { "name": "Tateyama Kurobe" },
+    "pt": { "name": "Tateyama Kurobe" }, "it": { "name": "Tateyama Kurobe" },
+    "ar": { "name": "تاتياما كوروبي" }, "ko": { "name": "다테야마 구로베" }, "ru": { "name": "Татеяма Куробэ" }, "th": { "name": "ทาเตยามะ คูโรเบะ" }
+  },
+  "kanazawa": {
+    "de": { "name": "Kenrokuen-Garten, Kanazawa" }, "fr": { "name": "Jardin Kenrokuen, Kanazawa" }, "es": { "name": "Jardín Kenrokuen, Kanazawa" },
+    "pt": { "name": "Jardim Kenrokuen, Kanazawa" }, "it": { "name": "Giardino Kenrokuen, Kanazawa" },
+    "ar": { "name": "حديقة كينروكوين، كانازاوا" }, "ko": { "name": "가나자와 겐로쿠엔" }, "ru": { "name": "Сад Кэнрокуэн, Канадзава" }, "th": { "name": "สวนเคนโรกุเอ็น คานาซาวะ" }
+  },
+  "kyoto": {
+    "de": { "name": "Kyoto" }, "fr": { "name": "Kyoto" }, "es": { "name": "Kioto" },
+    "pt": { "name": "Quioto" }, "it": { "name": "Kyoto" },
+    "ar": { "name": "كيوتو" }, "ko": { "name": "교토" }, "ru": { "name": "Киото" }, "th": { "name": "เกียวโต" }
+  },
+  "osaka": {
+    "de": { "name": "Osaka" }, "fr": { "name": "Osaka" }, "es": { "name": "Osaka" },
+    "pt": { "name": "Osaka" }, "it": { "name": "Osaka" },
+    "ar": { "name": "أوساكا" }, "ko": { "name": "오사카" }, "ru": { "name": "Осака" }, "th": { "name": "โอซากะ" }
+  },
+  "nara": {
+    "de": { "name": "Nara" }, "fr": { "name": "Nara" }, "es": { "name": "Nara" },
+    "pt": { "name": "Nara" }, "it": { "name": "Nara" },
+    "ar": { "name": "نارا" }, "ko": { "name": "나라" }, "ru": { "name": "Нара" }, "th": { "name": "นาระ" }
+  },
+  "ise": {
+    "de": { "name": "Ise Jingu" }, "fr": { "name": "Ise Jingu" }, "es": { "name": "Ise Jingu" },
+    "pt": { "name": "Ise Jingu" }, "it": { "name": "Ise Jingu" },
+    "ar": { "name": "معبد إيسه" }, "ko": { "name": "이세 신궁" }, "ru": { "name": "Исэ-дзингу" }, "th": { "name": "อิเซะจิงงู" }
+  },
+  "nachi": {
+    "de": { "name": "Nachi-Wasserfall" }, "fr": { "name": "Cascade de Nachi" }, "es": { "name": "Cascada de Nachi" },
+    "pt": { "name": "Cachoeira de Nachi" }, "it": { "name": "Cascata di Nachi" },
+    "ar": { "name": "شلال ناتشي" }, "ko": { "name": "나치 폭포" }, "ru": { "name": "Водопад Нати" }, "th": { "name": "น้ำตกนาจิ" }
+  },
+  "tottori": {
+    "de": { "name": "Sanddünen von Tottori" }, "fr": { "name": "Dunes de Tottori" }, "es": { "name": "Dunas de Tottori" },
+    "pt": { "name": "Dunas de Tottori" }, "it": { "name": "Dune di Tottori" },
+    "ar": { "name": "كثبان توتوري الرملية" }, "ko": { "name": "돗토리 사구" }, "ru": { "name": "Дюны Тоттори" }, "th": { "name": "เนินทรายโตตตริ" }
+  },
+  "shodoshima": {
+    "de": { "name": "Shodoshima Angel Road" }, "fr": { "name": "Angel Road, Shodoshima" }, "es": { "name": "Angel Road, Shodoshima" },
+    "pt": { "name": "Angel Road, Shodoshima" }, "it": { "name": "Angel Road, Shodoshima" },
+    "ar": { "name": "طريق الملاك، شودوشيما" }, "ko": { "name": "쇼도시마 엔젤 로드" }, "ru": { "name": "Сёдоcима, Дорога ангелов" }, "th": { "name": "เอนเจลโรด โชโดชิมะ" }
+  },
+  "miyajima": {
+    "de": { "name": "Hiroshima & Miyajima" }, "fr": { "name": "Hiroshima & Miyajima" }, "es": { "name": "Hiroshima y Miyajima" },
+    "pt": { "name": "Hiroshima e Miyajima" }, "it": { "name": "Hiroshima e Miyajima" },
+    "ar": { "name": "هيروشيما ومياجيما" }, "ko": { "name": "히로시마·미야지마" }, "ru": { "name": "Хиросима и Миядзима" }, "th": { "name": "ฮิโรชิมะและมิยาจิมะ" }
+  },
+  "takachiho": {
+    "de": { "name": "Takachiho-Schlucht" }, "fr": { "name": "Gorges de Takachiho" }, "es": { "name": "Garganta de Takachiho" },
+    "pt": { "name": "Garganta de Takachiho" }, "it": { "name": "Gola di Takachiho" },
+    "ar": { "name": "وادي تاكاتشيحو" }, "ko": { "name": "다카치호 협곡" }, "ru": { "name": "Ущелье Такатихо" }, "th": { "name": "หุบเขาทากาจิโฮะ" }
+  },
+  "kumamoto": {
+    "de": { "name": "Burg Kumamoto & Kumamon" }, "fr": { "name": "Château de Kumamoto & Kumamon" }, "es": { "name": "Castillo de Kumamoto y Kumamon" },
+    "pt": { "name": "Castelo de Kumamoto e Kumamon" }, "it": { "name": "Castello di Kumamoto & Kumamon" },
+    "ar": { "name": "قلعة كوماموتو وكومامون" }, "ko": { "name": "구마모토성과 쿠마몬" }, "ru": { "name": "Замок Кумамото и Кумамон" }, "th": { "name": "ปราสาทคูมาโมโตะและคุมามอน" }
+  },
+  "beppu": {
+    "de": { "name": "Beppu Onsen" }, "fr": { "name": "Beppu Onsen" }, "es": { "name": "Beppu Onsen" },
+    "pt": { "name": "Beppu Onsen" }, "it": { "name": "Beppu Onsen" },
+    "ar": { "name": "بينبو أونسن" }, "ko": { "name": "벳푸 온천" }, "ru": { "name": "Бэппу-онсэн" }, "th": { "name": "เบปปุออนเซ็น" }
+  },
+  "sakurajima": {
+    "de": { "name": "Sakurajima" }, "fr": { "name": "Sakurajima" }, "es": { "name": "Sakurajima" },
+    "pt": { "name": "Sakurajima" }, "it": { "name": "Sakurajima" },
+    "ar": { "name": "ساكوراجيما" }, "ko": { "name": "사쿠라지마" }, "ru": { "name": "Сакурадзима" }, "th": { "name": "ซากูราจิมะ" }
+  },
+  "fukuoka": {
+    "de": { "name": "Fukuoka" }, "fr": { "name": "Fukuoka" }, "es": { "name": "Fukuoka" },
+    "pt": { "name": "Fukuoka" }, "it": { "name": "Fukuoka" },
+    "ar": { "name": "فوكوكا" }, "ko": { "name": "후쿠오카" }, "ru": { "name": "Фукуока" }, "th": { "name": "ฟุกุโอกะ" }
+  },
+  "naha": {
+    "de": { "name": "Naha" }, "fr": { "name": "Naha" }, "es": { "name": "Naha" },
+    "pt": { "name": "Naha" }, "it": { "name": "Naha" },
+    "ar": { "name": "ناها" }, "ko": { "name": "나하" }, "ru": { "name": "Наха" }, "th": { "name": "นาฮะ" }
+  },
+  "ishigaki": {
+    "de": { "name": "Insel Ishigaki" }, "fr": { "name": "Île d’Ishigaki" }, "es": { "name": "Isla Ishigaki" },
+    "pt": { "name": "Ilha Ishigaki" }, "it": { "name": "Isola di Ishigaki" },
+    "ar": { "name": "جزيرة إيشيغاكي" }, "ko": { "name": "이시가키섬" }, "ru": { "name": "Остров Исигаки" }, "th": { "name": "เกาะอิชิงากิ" }
+  }
+}

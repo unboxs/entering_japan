@@ -218,6 +218,16 @@ export default function App() {
     setFocusNonce((n) => n + 1);
   };
 
+  /* 地图上点击景区时，下方分区 tab 跟随切换到该景区所属分区 */
+  const handleMapSelect = (id: string | null) => {
+    setSelectedId(id);
+    if (id) {
+      const spot = attractions.find((a) => a.id === id);
+      const region = spot ? regionOfSpot(spot) : undefined;
+      if (region) setActiveRegion(region as RegionTab);
+    }
+  };
+
   /* Suggestion 1 / 3 / 53：切换语言时以 replaceState 写入 ?lang=，并保留 #spot= 深链 */
   const changeLocale = (loc: Locale) => {
     setLocale(loc);
@@ -369,7 +379,7 @@ export default function App() {
           <JapanMap
             selectedId={selectedId}
             focusNonce={focusNonce}
-            onSelect={setSelectedId}
+            onSelect={handleMapSelect}
             locale={locale}
             t={t}
             weatherById={weatherById}

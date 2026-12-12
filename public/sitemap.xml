@@ -1,80 +1,80 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://entering-japan.pages.dev/</loc>
+    <loc>https://entering-japan.kdns.fr/</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <!-- 各语言版本（?lang=，与 index.html 的 hreflang 一一对应） -->
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=zh</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=zh</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=en</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=en</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=ja</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=ja</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=de</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=de</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=fr</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=fr</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=es</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=es</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=pt</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=pt</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=ar</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=ar</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=ko</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=ko</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=it</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=it</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=ru</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=ru</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://entering-japan.pages.dev/?lang=th</loc>
+    <loc>https://entering-japan.kdns.fr/?lang=th</loc>
     <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>

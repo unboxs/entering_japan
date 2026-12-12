@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://entering-japan.pages.dev/sitemap.xml
+Sitemap: https://entering-japan.kdns.fr/sitemap.xml

@@ -77,7 +77,7 @@ interface Particle {
 }
 
 /**
- * 地图窗口天气特效层（Canvas）：雨丝（随风倾斜）、飘雪、流风线、雷电闪光、晴日光尘。
+ * 地图窗口天气特效层（Canvas）：雨丝（随风倾斜）、飘雪、阵风流线与飘尘、雷电闪光、晴日光尘。
  * 强度由天气决定；prefers-reduced-motion 时不渲染。
  */
 export function WeatherEffects({
@@ -132,6 +132,14 @@ export function WeatherEffects({
       x: Math.random() * 1200,
       y: Math.random() * 800,
       s: 0.6 + Math.random() * 1.6,
+      v: 0.6 + Math.random() * 1.4,
+      ph: Math.random() * Math.PI * 2,
+    }));
+    // 飘尘粒子（仅晴/多云/阴使用）：随风去向飘动的小点
+    const dust: Particle[] = Array.from({ length: 34 }, () => ({
+      x: Math.random() * 1200,
+      y: Math.random() * 800,
+      s: 0.5 + Math.random() * 1.1,
       v: 0.6 + Math.random() * 1.4,
       ph: Math.random() * Math.PI * 2,
     }));
@@ -206,24 +214,46 @@ export function WeatherEffects({
           ctx.fill();
         }
       } else {
-        // 晴/多云/阴：流风线 + 微尘；风大时流线更明显
-        ctx.strokeStyle = `rgba(95,122,115,${0.10 + wind * 0.22})`;
-        ctx.lineWidth = 1.4;
+        // 晴/多云/阴：长阵风流线 + 飘尘，沿真实风去向流动，明显区别于雨的短斜线
+        ctx.strokeStyle = `rgba(95,122,115,${0.08 + wind * 0.20})`;
+        ctx.lineWidth = 1.2;
         ctx.beginPath();
         for (const p of parts) {
-          const sp = (1.2 + wind * 7) * p.v;
+          const sp = (1.6 + wind * 8) * p.v;
           p.x += wx * sp;
-          p.y += wy * sp * 0.65 + Math.sin(frame * 0.03 + p.ph) * 0.35;
-          if (p.x > W + 40 || p.x < -40 || p.y > H + 30 || p.y < -30) {
-            p.x = wx > 0 ? -30 : W + 30;
+          p.y += wy * sp * 0.5 + Math.sin(frame * 0.02 + p.ph) * 0.5;
+          if (p.x > W + 180 || p.x < -180 || p.y > H + 80 || p.y < -80) {
+            p.x = wx > 0 ? -170 : W + 170;
             if (Math.abs(wx) < 0.3) p.x = Math.random() * W;
             p.y = Math.random() * H;
           }
-          const len = 14 + wind * 46;
+          const len = 90 + wind * 170 + p.s * 40;
+          const sway = Math.sin(frame * 0.03 + p.ph) * (6 + wind * 12);
           ctx.moveTo(p.x, p.y);
-          ctx.quadraticCurveTo(p.x + (wx * len) / 2, p.y + (wy * len) / 2 - 2, p.x + wx * len, p.y + wy * len * 0.65);
+          ctx.bezierCurveTo(
+            p.x + (wx * len) / 3,
+            p.y + (wy * len) / 6 + sway,
+            p.x + (wx * len * 2) / 3,
+            p.y + (wy * len) / 3 - sway,
+            p.x + wx * len,
+            p.y + (wy * len) * 0.5,
+          );
         }
         ctx.stroke();
+        // 飘尘：随风去向飘动、带轻微起伏的小点
+        ctx.fillStyle = `rgba(120,140,130,${0.16 + wind * 0.26})`;
+        for (const p of dust) {
+          const sp = (1.2 + wind * 6) * p.v;
+          p.x += wx * sp;
+          p.y += wy * sp * 0.5 + Math.sin(frame * 0.04 + p.ph) * 0.8;
+          if (p.x > W + 12) p.x = -8;
+          if (p.x < -12) p.x = W + 8;
+          if (p.y > H + 10) p.y = -6;
+          if (p.y < -10) p.y = H + 6;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.s * 0.9, 0, Math.PI * 2);
+          ctx.fill();
+        }
         if (condition === 'clear') {
           const g = ctx.createRadialGradient(W * 0.82, H * 0.08, 10, W * 0.82, H * 0.08, 260);
           g.addColorStop(0, 'rgba(255,244,200,0.28)');

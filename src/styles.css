@@ -657,21 +657,64 @@ a.spot-item {
   font-size: 12px;
   line-height: 1;
 }
-.effects-toggle {
+/* ---------- 地图开关（switch 样式）：天气特效 + 温度制式 ---------- */
+.map-switches {
   pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
   margin-top: 8px;
-  font-size: 11px;
-  padding: 4px 10px;
-  border-radius: 999px;
+}
+.map-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   border: 1px solid var(--line);
   background: var(--card);
   color: var(--ink-soft);
-  cursor: pointer;
+  border-radius: 999px;
+  padding: 3px 10px 3px 4px;
+  font-size: 11px;
   font-family: var(--sans);
+  cursor: pointer;
+  line-height: 1;
 }
-.effects-toggle:hover {
+.map-switch:hover {
   border-color: var(--shu);
   color: var(--shu);
+}
+.map-switch-track {
+  position: relative;
+  width: 28px;
+  height: 16px;
+  flex: none;
+  border-radius: 999px;
+  background: #d8d2c0;
+  transition: background 0.18s ease;
+}
+.map-switch-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fdfaf2;
+  box-shadow: 0 1px 3px rgba(51, 82, 78, 0.35);
+  transition: transform 0.18s ease;
+}
+.map-switch.on {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.map-switch.on .map-switch-track {
+  background: var(--ink);
+}
+.map-switch.on .map-switch-knob {
+  transform: translateX(12px);
+}
+.map-switch-text {
+  white-space: nowrap;
 }
 .tip-weather {
   display: inline-flex;
@@ -994,10 +1037,24 @@ a.spot-item {
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  .effects-toggle {
+  .map-switches {
     margin-top: 5px;
+    gap: 4px;
+  }
+  .map-switch {
     font-size: 10px;
-    padding: 4px 8px;
+    padding: 2px 8px 2px 3px;
+  }
+  .map-switch-track {
+    width: 24px;
+    height: 14px;
+  }
+  .map-switch-knob {
+    width: 10px;
+    height: 10px;
+  }
+  .map-switch.on .map-switch-knob {
+    transform: translateX(10px);
   }
 
   .pref-chip {

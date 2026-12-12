@@ -14,6 +14,7 @@ import { fetchAllWeather, weatherByPrefecture } from './lib/weather';
 import type { Condition, SpotWeather } from './lib/weather';
 import themes from './data/themes.json';
 
+export type TempUnit = 'C' | 'F';
 const prefOf = (code: number) => prefectures.find((p) => p.code === code);
 
 const META_LABELS: Record<string, { bestSeason: string; access: string }> = {
@@ -21,6 +22,26 @@ const META_LABELS: Record<string, { bestSeason: string; access: string }> = {
   en: { bestSeason: 'Best season: ', access: 'Access: ' },
   ja: { bestSeason: 'ベストシーズン：', access: 'アクセス：' },
 };
+
+/** 华氏度国家/地区（浏览器系统信息 → 默认温度制式） */
+const FAHRENHEIT_REGIONS = new Set([
+  'US', 'BS', 'BZ', 'KY', 'PW', 'FM', 'MH', 'LR', 'MM',
+]);
+
+/** 根据浏览器语言（含地区后缀）推断默认温度制式 */
+export function detectTempUnit(): TempUnit {
+  const langs = [navigator.language, ...(navigator.languages ?? [])]
+    .map((l) => (l || '').toUpperCase())
+    .filter(Boolean);
+  for (const lang of langs) {
+    const region = lang.split('-').pop() ?? '';
+    if (FAHRENHEIT_REGIONS.has(region)) return 'F';
+  }
+  return 'C';
+}
+
+/** 摄氏 → 华氏 */
+export const cToF = (c: number) => Math.round((c * 9) / 5 + 32);
 
 function condLabel(t: UIStrings, c: Condition): string {
   return c === 'clear' ? t.condClear : c === 'partly' ? t.condPartly : c === 'cloudy' ? t.condCloudy
@@ -61,6 +82,7 @@ export default function App() {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [focusNonce, setFocusNonce] = useState(0);
   const [locale, setLocale] = useState<Locale>(() => detectLocale());
+  const [tempUnit, setTempUnit] = useState<TempUnit>(() => detectTempUnit());
   const [weatherById, setWeatherById] = useState<Record<string, SpotWeather>>({});
   /* Suggestion 12：系统开启「减少动态效果」时，天气特效默认关闭 */
   const [effectsOn, setEffectsOn] = useState<boolean>(
@@ -76,6 +98,10 @@ export default function App() {
   const [airportsOn, setAirportsOn] = useState(true);
 
   const t = UI[locale];
+  /** 按当前制式格式化温度（含单位） */
+  const fmtTemp = (c: number) => (tempUnit === 'C' ? `${c}°C` : `${cToF(c)}°F`);
+  const fmtTempShort = (c: number) => (tempUnit === 'C' ? `${c}°` : `${cToF(c)}°`);
+
   const selected = attractions.find((a) => a.id === selectedId) ?? null;
   const selectedWeather = selected ? weatherById[selected.id] : undefined;
   const visibleSpots =
@@ -265,7 +291,7 @@ export default function App() {
         <div className="detail-weather">
           <WeatherIcon condition={selectedWeather.condition} size={26} />
           <span className="detail-weather-main">
-            {condLabel(t, selectedWeather.condition)} {selectedWeather.tempC}°C
+            {condLabel(t, selectedWeather.condition)} {fmtTemp(selectedWeather.tempC)}
           </span>
           <span className="detail-weather-meta">
             <span className="wind-arrow" style={{ transform: `rotate(${selectedWeather.windDir ?? 270}deg)` }} aria-hidden>
@@ -350,6 +376,8 @@ export default function App() {
             weatherByPref={weatherByPrefecture(attractions, weatherById)}
             effectsOn={effectsOn}
             onToggleEffects={() => setEffectsOn((v) => !v)}
+            tempUnit={tempUnit}
+            onToggleTempUnit={() => setTempUnit((u) => (u === 'C' ? 'F' : 'C'))}
             airportsOn={airportsOn}
             onToggleAirports={() => setAirportsOn((v) => !v)}
             activeRegion={activeRegion}
@@ -426,9 +454,9 @@ export default function App() {
                       {localizedName(a, locale)} <small>{a.nameJa}</small>
                     </span>
                     {w && (
-                      <span className="spot-weather-chip" title={`${condLabel(t, w.condition)} ${w.tempC}°C`}>
+                      <span className="spot-weather-chip" title={`${condLabel(t, w.condition)} ${fmtTemp(w.tempC)}`}>
                         <WeatherIcon condition={w.condition} size={15} />
-                        {w.tempC}°
+                        {fmtTempShort(w.tempC)}
                       </span>
                     )}
                   </span>

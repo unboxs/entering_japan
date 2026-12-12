@@ -2,6 +2,14 @@
  * 统一风格景观插画（矢量、透明背景）。美术规范：
  * 米白 / 青绿 / 朱红 / 浅蓝 / 暖黄，统一墨线描边、接地柔影、归一化画幅（约 88×62，地面 y=0）。
  * 通过 attractions.json 的 illustration 键引用，后续可替换为同风格位图而不动地图代码。
+ *
+ * 拟真修订：对照真实景观照片提取要素，修正歪斜/失真——
+ *  - 富士山改为左右对称的圆锥形，雪帽呈锯齿状下缘（锯齿左右严格镜像）；
+ *  - 札幌电视塔改为对称格构塔；
+ *  - 松岛改为多座覆盖松树的小岛 + 福浦桥；
+ *  - 东京塔改为对称格构双曲塔身；
+ *  - 大阪城改为石垣上四重檐天守（层叠收分、左右对称）；
+ *  - 福冈塔保持对称；奈良鹿姿态修正为水平躯干、四腿落地。
  */
 const INK = '#3d5a52';
 const PINE = '#5e8c6a';
@@ -27,7 +35,7 @@ const Pine = ({ x = 0, y = 0, s = 1 }: { x?: number; y?: number; s?: number }) =
     <ellipse cx="6" cy="-12" rx="7" ry="5" fill={PINE} />
   </g>
 );
-
+/** 水面波纹 */
 const Waves = ({ y = 0, color = WATER }: { y?: number; color?: string }) => (
   <g transform={`translate(0 ${y})`} fill="none" stroke={color} strokeWidth="2">
     <path d="M-40 0 q6 -4 12 0 t12 0 t12 0 t12 0" />
@@ -39,14 +47,17 @@ function Sapporo() {
   return (
     <>
       <Ground />
-      <path d="M-42 -2 L-26 -32 L-10 -2 Z M8 -2 L24 -26 L40 -2 Z" fill={SKY} opacity="0.75" />
-      <path d="M-26 -32 L-30 -26 L-27 -24 L-26 -26.5 L-25 -24 L-22 -26 Z" fill="#fbf7ec" />
-      <path d="M24 -26 L21 -21.5 L22.5 -20 L24 -22 L25.5 -20 L27 -21.5 Z" fill="#fbf7ec" />
+      {/* 手稻山连峰：对称圆缓山形 */}
+      <path d="M-44 -2 Q-30 -26 -16 -2 Z M10 -2 Q26 -22 42 -2 Z" fill={SKY} opacity="0.75" />
+      <path d="M-30 -18 Q-26 -24 -22 -18 Q-26 -21 -30 -18 Z" fill="#fbf7ec" stroke="none" />
+      <path d="M22 -14 Q26 -19 30 -14 Q26 -16.5 22 -14 Z" fill="#fbf7ec" stroke="none" />
+      {/* 札幌电视塔：对称格构塔，上窄下宽 */}
       <g fill={WALL}>
-        <path d="M-6 0 L-2 -30 L2 -30 L6 0 Z" />
-        <rect x="-7" y="-34" width="14" height="6" fill={PINE} />
-        <path d="M0 -34 L0 -46 M-2 -43 L2 -43" stroke={INK} strokeWidth="2" fill="none" />
-        <path d="M-4 -22 L4 -22 M-5 -14 L5 -14 M-6 -6 L6 -6" stroke={PINE_D} strokeWidth="1.6" fill="none" />
+        <path d="M-7 0 L-3 -30 L3 -30 L7 0 Z" />
+        <path d="M-7 0 L3 -30 M7 0 L-3 -30 M-5 -10 L5 -10 M-4 -20 L4 -20" stroke={PINE_D} strokeWidth="1.4" fill="none" />
+        <rect x="-8" y="-36" width="16" height="6" fill={PINE} />
+        <rect x="-5" y="-42" width="10" height="6" fill={PINE_D} />
+        <path d="M0 -42 L0 -52 M-2.5 -49 L2.5 -49" stroke={INK} strokeWidth="2" fill="none" />
       </g>
       <Pine x={-22} y={0} s={1.15} />
       <Pine x={24} y={0} s={0.9} />
@@ -66,7 +77,7 @@ function Furano() {
       <path d="M-30 -2 Q0 -7 30 -2 M-24 0 Q0 -4 24 0" fill="none" stroke="#7d6a9e" strokeWidth="1.4" />
       <g>
         <rect x="14" y="-18" width="18" height="12" fill={SHU_L} />
-        <path d="M12 -18 L23 -26 L34 -18 Z" fill="#a8573f" />
+        <path d="M12 -18 L23 -27 L34 -18 Z" fill="#a8573f" />
         <rect x="20" y="-12" width="6" height="6" fill={WALL} />
       </g>
       <circle cx="-30" cy="-34" r="6" fill="#dfa94e" stroke="none" opacity="0.9" />
@@ -78,16 +89,24 @@ function Matsushima() {
   return (
     <>
       <Ground />
-      <path d="M-42 0 Q0 4 42 0 L42 5 L-42 5 Z" fill={WATER} stroke="none" />
-      <Waves y={2} />
+      {/* 松岛湾：多座覆盖松树的小岛 + 双拱桥 */}
+      <path d="M-42 0 Q0 4 42 0 L42 6 L-42 6 Z" fill={WATER} stroke="none" />
+      <Waves y={3} />
       <g>
-        <ellipse cx="-22" cy="-12" rx="14" ry="6" fill={PINE_D} />
-        <path d="M-24 -12 L-22 -4 L-20 -12" fill={WOOD} />
-        <ellipse cx="18" cy="-9" rx="11" ry="5" fill={PINE} />
-        <path d="M16 -9 L18 -3 L20 -9" fill={WOOD} />
-        <ellipse cx="2" cy="-18" rx="9" ry="4.5" fill={PINE_D} />
+        {/* 岛：下部为岩基，上部为松林冠层 */}
+        <path d="M-34 -2 Q-22 -8 -10 -2 Z" fill="#8a8f88" />
+        <ellipse cx="-22" cy="-9" rx="12" ry="6" fill={PINE_D} />
+        <ellipse cx="-27" cy="-12" rx="6" ry="4" fill={PINE} />
+        <ellipse cx="-16" cy="-12" rx="6" ry="4" fill={PINE} />
+        <path d="M-34 -2 Q-22 0 -10 -2" fill="none" stroke={INK} strokeWidth="1.2" />
+        <path d="M8 -2 Q18 -7 28 -2 Z" fill="#8a8f88" />
+        <ellipse cx="18" cy="-8" rx="9" ry="4.5" fill={PINE} />
+        <ellipse cx="14" cy="-10.5" rx="4.5" ry="3" fill={PINE_D} />
+        <ellipse cx="22" cy="-10.5" rx="4.5" ry="3" fill={PINE_D} />
       </g>
-      <path d="M-38 -2 Q-15 -14 8 -2" fill="none" stroke={SHU} strokeWidth="3" />
+      {/* 福浦桥：低平木桥 */}
+      <path d="M-8 -1 Q0 -4 8 -1" fill="none" stroke={WOOD} strokeWidth="2.4" />
+      <path d="M-4 -2.5 L-4 0 M0 -3 L0 0 M4 -2.5 L4 0" stroke={WOOD} strokeWidth="1.4" fill="none" />
     </>
   );
 }
@@ -102,10 +121,14 @@ function Tokyo() {
         <rect x="24" y="-30" width="11" height="30" />
         <rect x="34" y="-20" width="8" height="20" />
       </g>
+      {/* 东京塔：对称格构，双曲收分 */}
       <g>
-        <path d="M-8 0 L0 -40 L8 0 M-5 -12 L5 -12 M-3 -24 L3 -24" fill="none" stroke={SHU_L} strokeWidth="2.6" />
+        <path d="M-9 0 Q-4 -22 -2.5 -38 M9 0 Q4 -22 2.5 -38" fill="none" stroke={SHU_L} strokeWidth="2.6" />
+        <path d="M-7.5 -8 L7.5 -8 M-5.5 -18 L5.5 -18 M-4 -28 L4 -28" stroke={SHU_L} strokeWidth="1.8" fill="none" />
+        <path d="M-7.5 -8 L5.5 -18 M7.5 -8 L-5.5 -18 M-5.5 -18 L4 -28 M5.5 -18 L-4 -28" stroke={SHU_L} strokeWidth="1.2" fill="none" />
         <rect x="-6" y="-42" width="12" height="4" fill={SHU} />
-        <path d="M0 -42 L0 -50" stroke={INK} strokeWidth="2" />
+        <rect x="-3.5" y="-46" width="7" height="4" fill={SHU} />
+        <path d="M0 -46 L0 -54" stroke={INK} strokeWidth="2" />
       </g>
       <Pine x={-18} y={0} s={0.8} />
       <path d="M26 -2 q4 -3 8 0 t8 0" fill="none" stroke={WATER} strokeWidth="2" />
@@ -117,13 +140,17 @@ function Fuji() {
   return (
     <>
       <Ground />
-      <path d="M-42 0 L-6 -44 L30 0 Z" fill="#7d9db3" />
-      <path d="M-6 -44 L-15 -32 L-10 -29 L-6 -32 L-2 -29 L3 -32 Z" fill="#fbf7ec" />
-      <path d="M-14 -22 Q-6 -18 2 -22 M-8 -13 Q-2 -10 4 -13" fill="none" stroke={SKY} strokeWidth="2" opacity="0.8" />
-      <ellipse cx="16" cy="-3" rx="24" ry="4" fill={WATER} stroke="none" opacity="0.85" />
-      <path d="M22 -4 l4 -6 l4 6 Z" fill={SKY} />
-      <Pine x={-30} y={0} s={1.2} />
-      <Pine x={34} y={0} s={0.85} />
+      {/* 富士山：以 x=0 左右对称的圆锥形山体 */}
+      <path d="M-40 0 L-7 -44 L7 -44 L40 0 Z" fill="#7d9db3" />
+      {/* 雪帽：下缘呈锯齿状，左右对称 */}
+      <path d="M-7 -44 L7 -44 L13 -33 L9 -30 L5 -33 L1 -29 L-1 -29 L-5 -33 L-9 -30 L-13 -33 Z" fill="#fbf7ec" />
+      {/* 山体纵向沟壑，左右对称 */}
+      <path d="M-4 -28 L-14 -6 M4 -28 L14 -6 M-1 -30 L-4 -8 M1 -30 L4 -8" stroke={SKY} strokeWidth="1.6" fill="none" opacity="0.8" />
+      {/* 河口湖 */}
+      <ellipse cx="0" cy="-2" rx="30" ry="3.5" fill={WATER} stroke="none" opacity="0.85" />
+      <path d="M20 -3 l4 -5 l4 5 Z" fill={SKY} />
+      <Pine x={-32} y={0} s={1.2} />
+      <Pine x={33} y={0} s={0.85} />
     </>
   );
 }
@@ -187,16 +214,21 @@ function Osaka() {
   return (
     <>
       <Ground />
-      <path d="M-22 0 L-16 -14 L16 -14 L22 0 Z" fill="#9db3ad" />
+      {/* 大阪城：石垣（下宽上窄梯形）+ 四重檐天守，全部以 x=0 对称 */}
+      <path d="M-24 0 L-17 -13 L17 -13 L24 0 Z" fill="#9db3ad" />
+      <path d="M-20 -4 L20 -4 M-18.5 -8 L18.5 -8" stroke={INK} strokeWidth="1" fill="none" opacity="0.5" />
       <g>
-        <rect x="-13" y="-24" width="26" height="10" fill={WALL} />
-        <rect x="-10" y="-33" width="20" height="9" fill={WALL} />
-        <rect x="-7" y="-41" width="14" height="8" fill={WALL} />
-        <path d="M-16 -24 L0 -30 L16 -24 Z" fill={PINE} />
-        <path d="M-13 -33 L0 -38 L13 -33 Z" fill={PINE} />
-        <path d="M-10 -41 L0 -46 L10 -41 Z" fill={PINE_D} />
-        <circle cx="-4" cy="-44" r="1.6" fill="#dfa94e" stroke="none" />
-        <circle cx="4" cy="-44" r="1.6" fill="#dfa94e" stroke="none" />
+        <rect x="-13" y="-22" width="26" height="9" fill={WALL} />
+        <rect x="-11" y="-30" width="22" height="8" fill={WALL} />
+        <rect x="-9" y="-38" width="18" height="8" fill={WALL} />
+        <rect x="-7" y="-45" width="14" height="7" fill={WALL} />
+        <path d="M-17 -22 L0 -28 L17 -22 Z" fill={PINE} />
+        <path d="M-15 -30 L0 -35.5 L15 -30 Z" fill={PINE} />
+        <path d="M-13 -38 L0 -43 L13 -38 Z" fill={PINE_D} />
+        <path d="M-11 -45 L0 -50 L11 -45 Z" fill={PINE_D} />
+        <path d="M0 -50 L0 -55" stroke={INK} strokeWidth="1.8" fill="none" />
+        <circle cx="-4" cy="-41.5" r="1.4" fill="#dfa94e" stroke="none" />
+        <circle cx="4" cy="-41.5" r="1.4" fill="#dfa94e" stroke="none" />
       </g>
       <path d="M-40 -1 Q0 3 40 -1 L40 4 L-40 4 Z" fill={WATER} stroke="none" />
       <Pine x={-28} y={-2} s={1.1} />

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import type { TempUnit } from '../App';
 import {
   VIEW_BOX as VB,
   REGION_COLORS,
@@ -64,6 +65,9 @@ interface Props {
   weatherByPref: Record<number, SpotWeather>;
   effectsOn: boolean;
   onToggleEffects: () => void;
+  /** 温度制式：摄氏 / 华氏 */
+  tempUnit: TempUnit;
+  onToggleTempUnit: () => void;
   /** 是否显示主要机场标记（默认开） */
   airportsOn: boolean;
   onToggleAirports: () => void;
@@ -81,6 +85,8 @@ export function JapanMap({
   weatherByPref,
   effectsOn,
   onToggleEffects,
+  tempUnit,
+  onToggleTempUnit,
   airportsOn,
   onToggleAirports,
   activeRegion,
@@ -99,6 +105,9 @@ export function JapanMap({
   const moved = useRef(0);
   const pinch = useRef<{ dist: number; view: View; anchor: { x: number; y: number } } | null>(null);
   const animId = useRef(0);
+
+  /** 按当前制式格式化温度 */
+  const fmtTemp = (c: number) => (tempUnit === 'C' ? `${c}°C` : `${Math.round((c * 9) / 5 + 32)}°F`);
 
   /** 当前可见区域（未缩放的 viewBox 坐标系，含 meet 留白扩大的部分） */
   const visibleRect = () => {
@@ -589,7 +598,7 @@ export function JapanMap({
             {weatherById[hoverSpot.id] && (
               <small className="tip-weather">
                 <WeatherIcon condition={weatherById[hoverSpot.id].condition} size={14} />
-                {condLabel(weatherById[hoverSpot.id].condition)} {weatherById[hoverSpot.id].tempC}°C
+                {condLabel(weatherById[hoverSpot.id].condition)} {fmtTemp(weatherById[hoverSpot.id].tempC)}
               </small>
             )}
             <small className="tip-action">{t.clickToOpen}</small>
@@ -606,7 +615,7 @@ export function JapanMap({
             <>
               <div className="weather-window-main">
                 <WeatherIcon condition={focusWeather.condition} size={34} />
-                <span className="weather-temp">{focusWeather.tempC}°C</span>
+                <span className="weather-temp">{fmtTemp(focusWeather.tempC)}</span>
                 <span className="weather-cond">{condLabel(focusWeather.condition)}</span>
               </div>
               <div className="weather-window-meta">
@@ -620,14 +629,34 @@ export function JapanMap({
           ) : (
             <div className="weather-window-meta">{t.weatherUnavailable}</div>
           )}
-          <button
-            type="button"
-            className="effects-toggle"
-            onClick={onToggleEffects}
-            aria-pressed={effectsOn}
-          >
-            {effectsOn ? t.effectsOn : t.effectsOff}
-          </button>
+          <div className="map-switches">
+            <button
+              type="button"
+              className={effectsOn ? 'map-switch on' : 'map-switch'}
+              role="switch"
+              aria-checked={effectsOn}
+              onClick={onToggleEffects}
+              aria-label={t.effectsToggleLabel}
+            >
+              <span className="map-switch-track" aria-hidden>
+                <span className="map-switch-knob" />
+              </span>
+              <span className="map-switch-text">{effectsOn ? t.effectsOn : t.effectsOff}</span>
+            </button>
+            <button
+              type="button"
+              className={tempUnit === 'F' ? 'map-switch on' : 'map-switch'}
+              role="switch"
+              aria-checked={tempUnit === 'F'}
+              onClick={onToggleTempUnit}
+              aria-label={t.tempUnitLabel}
+            >
+              <span className="map-switch-track" aria-hidden>
+                <span className="map-switch-knob" />
+              </span>
+              <span className="map-switch-text">{tempUnit === 'C' ? '°C' : '°F'}</span>
+            </button>
+          </div>
         </div>
       )}
 

@@ -813,9 +813,9 @@ a.spot-item {
   }
   /* 信息区在地图下方独立滚动，绝不叠在地图上 */
   .side {
-    flex: 0 0 auto;
-    height: 34dvh;
-    max-height: 34dvh;
+    flex: 1 1 auto;
+    min-height: 0;
+    height: auto;
     overflow-y: auto;
     overscroll-behavior: contain;
     padding-block: 0 4px;
